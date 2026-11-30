@@ -2,7 +2,7 @@
   "10.1186/s12903-026-09758-6": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-01",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09758-6?error=cookies_not_supported&code=e3086b12-74cd-4e1e-96cf-80d2457c9470",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09758-6?error=cookies_not_supported&code=5a3ce518-7cc7-4c47-89f2-9c9b744e3806",
     "publisher_dates": [
       [
         "dc.date",
@@ -39,7 +39,7 @@
   "10.1186/s12903-026-09694-5": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-01",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09694-5?error=cookies_not_supported&code=6bec3150-142f-42c2-9881-63200c170f8c",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09694-5?error=cookies_not_supported&code=8ce7b2dc-ee7a-40c1-bdff-4b770a8d3888",
     "publisher_dates": [
       [
         "dc.date",
@@ -76,7 +76,7 @@
   "10.1186/s12903-026-09749-7": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-01",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09749-7?error=cookies_not_supported&code=f9d8e991-051e-447b-877e-4ce9cf7aeee9",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09749-7?error=cookies_not_supported&code=b51fd2cc-791a-4bfe-b165-de177f6ae292",
     "publisher_dates": [
       [
         "dc.date",
@@ -111,24 +111,9 @@
     ]
   },
   "10.1186/s12903-026-09754-w": {
-    "status": "pubmed_date_match",
-    "crossref_online_date": "2026-09-01",
-    "reason": "HTTP Error 502: Bad Gateway",
-    "pubmed": {
-      "status": "date_match",
-      "dates": [
-        {
-          "source": "ArticleDate:Electronic",
-          "date": "2026-09-01"
-        }
-      ],
-      "pmid": "43079397"
-    }
-  },
-  "10.1186/s12903-026-09741-1": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-01",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09741-1?error=cookies_not_supported&code=27199fa7-2bb3-4a1c-95b8-07b151b6bc18",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09754-w?error=cookies_not_supported&code=3ccd8ce4-b819-47e7-be06-64f734223fe4",
     "publisher_dates": [
       [
         "dc.date",
@@ -148,7 +133,7 @@
       ],
       [
         "citation_firstpage",
-        "1787"
+        "2393"
       ],
       [
         "datePublished",
@@ -162,7 +147,7 @@
       ]
     ]
   },
-  "10.1186/s12903-026-09787-1": {
+  "10.1186/s12903-026-09741-1": {
     "status": "pubmed_date_match",
     "crossref_online_date": "2026-09-01",
     "reason": "HTTP Error 502: Bad Gateway",
@@ -174,13 +159,50 @@
           "date": "2026-09-01"
         }
       ],
-      "pmid": "43086890"
+      "pmid": "42773438"
     }
+  },
+  "10.1186/s12903-026-09787-1": {
+    "status": "publisher_date_match",
+    "crossref_online_date": "2026-09-01",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09787-1?error=cookies_not_supported&code=55e6bde6-1043-46a7-9b51-5a7a0ed8186b",
+    "publisher_dates": [
+      [
+        "dc.date",
+        "2026-09-01"
+      ],
+      [
+        "prism.publicationdate",
+        "2026-09-01"
+      ],
+      [
+        "citation_publication_date",
+        "2026/12"
+      ],
+      [
+        "citation_online_date",
+        "2026/09/01"
+      ],
+      [
+        "citation_firstpage",
+        "2415"
+      ],
+      [
+        "datePublished",
+        "2026-09-01T00:00:00Z"
+      ]
+    ],
+    "evidence": [
+      [
+        "citation_online_date",
+        "2026/09/01"
+      ]
+    ]
   },
   "10.1186/s12903-026-09759-5": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-01",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09759-5?error=cookies_not_supported&code=09fe73a5-a28d-4db5-8b35-9b9a99d7bf9f",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09759-5?error=cookies_not_supported&code=d604f5a5-99f1-4169-a167-b005cfb60e79",
     "publisher_dates": [
       [
         "dc.date",
@@ -217,7 +239,7 @@
   "10.1186/s12903-026-09518-6": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-02",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09518-6?error=cookies_not_supported&code=52d87c49-7c1b-4166-a910-230b9c71cf4b",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09518-6?error=cookies_not_supported&code=3e11971c-131d-4f9c-aca9-ac37f6db88ef",
     "publisher_dates": [
       [
         "dc.date",
@@ -254,7 +276,7 @@
   "10.1186/s12903-026-09506-w": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-02",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09506-w?error=cookies_not_supported&code=04b77675-1fbe-43cc-97c1-09bd7bb34820",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09506-w?error=cookies_not_supported&code=95a6360f-4bb5-4711-9348-44347e9dee3c",
     "publisher_dates": [
       [
         "dc.date",
@@ -283,7 +305,7 @@
   "10.1186/s12903-026-09786-2": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-02",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09786-2?error=cookies_not_supported&code=58ef5282-5f07-4a26-9d32-24531132db3d",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09786-2?error=cookies_not_supported&code=ee18adf1-01a6-4564-88ba-a76851f928dd",
     "publisher_dates": [
       [
         "dc.date",
@@ -320,7 +342,7 @@
   "10.1186/s12903-026-09782-6": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-02",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09782-6?error=cookies_not_supported&code=31e34023-e1a7-467f-8bc9-08698baa7dff",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09782-6?error=cookies_not_supported&code=f96c066c-4344-4775-ae95-5d53707a1eb1",
     "publisher_dates": [
       [
         "dc.date",
@@ -355,46 +377,24 @@
     ]
   },
   "10.1186/s12903-026-09703-7": {
-    "status": "publisher_date_match",
+    "status": "pubmed_date_match",
     "crossref_online_date": "2026-09-02",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09703-7?error=cookies_not_supported&code=c431066b-859c-42a4-b4a6-b16fb9c84457",
-    "publisher_dates": [
-      [
-        "dc.date",
-        "2026-09-02"
+    "reason": "HTTP Error 502: Bad Gateway",
+    "pubmed": {
+      "status": "date_match",
+      "dates": [
+        {
+          "source": "ArticleDate:Electronic",
+          "date": "2026-09-02"
+        }
       ],
-      [
-        "prism.publicationdate",
-        "2026-09-02"
-      ],
-      [
-        "citation_publication_date",
-        "2026/12"
-      ],
-      [
-        "citation_online_date",
-        "2026/09/02"
-      ],
-      [
-        "citation_firstpage",
-        "2408"
-      ],
-      [
-        "datePublished",
-        "2026-09-02T00:00:00Z"
-      ]
-    ],
-    "evidence": [
-      [
-        "citation_online_date",
-        "2026/09/02"
-      ]
-    ]
+      "pmid": "43086875"
+    }
   },
   "10.1186/s12903-026-09767-5": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-02",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09767-5?error=cookies_not_supported&code=59eefc06-7312-436a-b08e-2cd3a10541cc",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09767-5?error=cookies_not_supported&code=cc21be6a-8c42-4301-b55c-ff67a1f21f14",
     "publisher_dates": [
       [
         "dc.date",
@@ -429,17 +429,38 @@
     ]
   },
   "10.1186/s12903-026-09377-1": {
-    "status": "unavailable",
+    "status": "publisher_date_match",
     "crossref_online_date": "2026-09-02",
-    "reason": "HTTP Error 502: Bad Gateway",
-    "pubmed": {
-      "status": "not_indexed"
-    }
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09377-1?error=cookies_not_supported&code=f21121ec-bb79-4825-a282-1db208542e13",
+    "publisher_dates": [
+      [
+        "dc.date",
+        "2026-09-02"
+      ],
+      [
+        "prism.publicationdate",
+        "2026-09-02"
+      ],
+      [
+        "citation_online_date",
+        "2026/09/02"
+      ],
+      [
+        "datePublished",
+        "2026-09-02T00:00:00Z"
+      ]
+    ],
+    "evidence": [
+      [
+        "citation_online_date",
+        "2026/09/02"
+      ]
+    ]
   },
   "10.1186/s12903-026-09773-7": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-02",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09773-7?error=cookies_not_supported&code=e1adeb17-3c50-4de5-bfc3-3035a8a7cbf0",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09773-7?error=cookies_not_supported&code=47477ddb-944e-4278-beaf-e26862c6f25f",
     "publisher_dates": [
       [
         "dc.date",
@@ -476,7 +497,7 @@
   "10.1186/s12903-026-09785-3": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-02",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09785-3?error=cookies_not_supported&code=4236b5db-5d03-450f-a634-bc61ce0ecf00",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09785-3?error=cookies_not_supported&code=0ecd7fbb-4439-45cc-86af-3b47c34453ab",
     "publisher_dates": [
       [
         "dc.date",
@@ -513,7 +534,7 @@
   "10.1186/s12903-026-09718-0": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-02",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09718-0?error=cookies_not_supported&code=dd2fc70f-d1ad-4339-bef0-3ef8c0dc80b4",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09718-0?error=cookies_not_supported&code=bd20ccb8-47c4-4048-bf51-d68e97193327",
     "publisher_dates": [
       [
         "dc.date",
@@ -550,7 +571,7 @@
   "10.1186/s12903-026-09791-5": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-02",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09791-5?error=cookies_not_supported&code=4bf9ca6f-03a9-4485-912e-7f6493c2cfbf",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09791-5?error=cookies_not_supported&code=339489cd-cf50-46d8-b157-ebca356cb952",
     "publisher_dates": [
       [
         "dc.date",
@@ -579,7 +600,7 @@
   "10.1186/s12903-026-09788-0": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-02",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09788-0?error=cookies_not_supported&code=52b6227d-c661-4ed2-8619-5130230ef942",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09788-0?error=cookies_not_supported&code=f2ddaec3-71a1-441c-b6f7-e6b93c694aa1",
     "publisher_dates": [
       [
         "dc.date",
@@ -616,7 +637,7 @@
   "10.1186/s12903-026-09357-5": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-02",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09357-5?error=cookies_not_supported&code=882d5dd4-aae1-4ef9-8009-9f333e80a40d",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09357-5?error=cookies_not_supported&code=7746e702-d1a6-40a5-a004-bf0f2c4ba331",
     "publisher_dates": [
       [
         "dc.date",
@@ -653,7 +674,7 @@
   "10.1186/s12903-026-09468-z": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-03",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09468-z?error=cookies_not_supported&code=273903fa-ebe9-411e-be3d-192e6ba94e22",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09468-z?error=cookies_not_supported&code=4d16bcdd-3e81-4492-9d44-bd02081ab5c5",
     "publisher_dates": [
       [
         "dc.date",
@@ -690,7 +711,7 @@
   "10.1186/s12903-026-09721-5": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-03",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09721-5?error=cookies_not_supported&code=2186c655-adb4-427b-8b4d-73fd152bd23f",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09721-5?error=cookies_not_supported&code=5046fb1e-373e-4d08-b132-abfb5bf13c55",
     "publisher_dates": [
       [
         "dc.date",
@@ -727,7 +748,7 @@
   "10.1186/s12903-026-09691-8": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-03",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09691-8?error=cookies_not_supported&code=9d18387f-2e68-4a99-b600-da888d1ff787",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09691-8?error=cookies_not_supported&code=0f35f4c3-5967-40d6-b227-a045082aa012",
     "publisher_dates": [
       [
         "dc.date",
@@ -764,7 +785,7 @@
   "10.1186/s12903-026-09802-5": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-03",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09802-5?error=cookies_not_supported&code=b64fea3d-22a6-412d-9a1b-e8492ace5bcc",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09802-5?error=cookies_not_supported&code=a74b397b-7bd9-488d-b010-f07c0175ca97",
     "publisher_dates": [
       [
         "dc.date",
@@ -801,7 +822,7 @@
   "10.1186/s12903-026-09743-z": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-03",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09743-z?error=cookies_not_supported&code=7cc946af-8af6-4aff-b791-3f6b567e0088",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09743-z?error=cookies_not_supported&code=a718c436-2ed1-4326-84a5-fc21b998f44e",
     "publisher_dates": [
       [
         "dc.date",
@@ -838,7 +859,7 @@
   "10.1186/s12903-026-09804-3": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-03",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09804-3?error=cookies_not_supported&code=61e38baa-1da3-4d5e-8b6a-741d86c8c456",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09804-3?error=cookies_not_supported&code=147d28f8-216a-4740-a872-2d6f4a64aad2",
     "publisher_dates": [
       [
         "dc.date",
@@ -875,7 +896,7 @@
   "10.1186/s12903-026-09798-y": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-03",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09798-y?error=cookies_not_supported&code=79013bb7-4cc8-41fe-95b1-aee7bba5503f",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09798-y?error=cookies_not_supported&code=a2a9907b-418f-4553-b808-81ae816e46ac",
     "publisher_dates": [
       [
         "dc.date",
@@ -912,7 +933,7 @@
   "10.1186/s12903-026-09697-2": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-03",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09697-2?error=cookies_not_supported&code=35462e62-10aa-43ed-9b26-5fefb0ea9552",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09697-2?error=cookies_not_supported&code=628f3a6e-99d7-4baa-93f4-b90246e14b41",
     "publisher_dates": [
       [
         "dc.date",
@@ -949,7 +970,7 @@
   "10.1186/s12903-026-09781-7": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-03",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09781-7?error=cookies_not_supported&code=b7e1be0f-dd6f-4a81-8185-3ac8228c08fa",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09781-7?error=cookies_not_supported&code=def08d1d-1bc1-4c07-b7e5-65eb2e5677dd",
     "publisher_dates": [
       [
         "dc.date",
@@ -986,7 +1007,7 @@
   "10.1186/s12903-026-09768-4": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-03",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09768-4?error=cookies_not_supported&code=ec0ea1a4-a1de-4da3-aedf-629e2b4add1a",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09768-4?error=cookies_not_supported&code=bc76ef0b-c599-4ffa-af73-b9c8d85a0ca7",
     "publisher_dates": [
       [
         "dc.date",
@@ -1023,7 +1044,7 @@
   "10.1186/s12903-026-09533-7": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-03",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09533-7?error=cookies_not_supported&code=9a6b0e3a-3f73-4431-b9d5-13cc08c3126f",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09533-7?error=cookies_not_supported&code=5e38ca4a-8b1a-4da8-a5f7-eac658d2f37a",
     "publisher_dates": [
       [
         "dc.date",
@@ -1060,7 +1081,7 @@
   "10.1186/s12903-026-09750-0": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-03",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09750-0?error=cookies_not_supported&code=fe010e34-c53e-4a75-8ed3-a6538a217462",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09750-0?error=cookies_not_supported&code=beabf1e4-b5c9-4269-aae1-d8c6179f3a4e",
     "publisher_dates": [
       [
         "dc.date",
@@ -1095,120 +1116,54 @@
     ]
   },
   "10.1186/s12903-026-09766-6": {
-    "status": "publisher_date_match",
+    "status": "pubmed_date_match",
     "crossref_online_date": "2026-09-03",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09766-6?error=cookies_not_supported&code=10f9f323-ba7b-4aba-bf70-8859f927eb4a",
-    "publisher_dates": [
-      [
-        "dc.date",
-        "2026-09-03"
+    "reason": "HTTP Error 502: Bad Gateway",
+    "pubmed": {
+      "status": "date_match",
+      "dates": [
+        {
+          "source": "ArticleDate:Electronic",
+          "date": "2026-09-03"
+        }
       ],
-      [
-        "prism.publicationdate",
-        "2026-09-03"
-      ],
-      [
-        "citation_publication_date",
-        "2026/12"
-      ],
-      [
-        "citation_online_date",
-        "2026/09/03"
-      ],
-      [
-        "citation_firstpage",
-        "2409"
-      ],
-      [
-        "datePublished",
-        "2026-09-03T00:00:00Z"
-      ]
-    ],
-    "evidence": [
-      [
-        "citation_online_date",
-        "2026/09/03"
-      ]
-    ]
+      "pmid": "43086782"
+    }
   },
   "10.1186/s12903-026-09737-x": {
-    "status": "publisher_date_match",
+    "status": "pubmed_date_match",
     "crossref_online_date": "2026-09-03",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09737-x?error=cookies_not_supported&code=a7d18aae-e663-4929-92eb-5dd27aeeb65c",
-    "publisher_dates": [
-      [
-        "dc.date",
-        "2026-09-03"
+    "reason": "HTTP Error 502: Bad Gateway",
+    "pubmed": {
+      "status": "date_match",
+      "dates": [
+        {
+          "source": "ArticleDate:Electronic",
+          "date": "2026-09-03"
+        }
       ],
-      [
-        "prism.publicationdate",
-        "2026-09-03"
-      ],
-      [
-        "citation_publication_date",
-        "2026/12"
-      ],
-      [
-        "citation_online_date",
-        "2026/09/03"
-      ],
-      [
-        "citation_firstpage",
-        "2418"
-      ],
-      [
-        "datePublished",
-        "2026-09-03T00:00:00Z"
-      ]
-    ],
-    "evidence": [
-      [
-        "citation_online_date",
-        "2026/09/03"
-      ]
-    ]
+      "pmid": "43086912"
+    }
   },
   "10.1186/s12903-026-09777-3": {
-    "status": "publisher_date_match",
+    "status": "pubmed_date_match",
     "crossref_online_date": "2026-09-03",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09777-3?error=cookies_not_supported&code=0abdf0b9-6a43-4698-a3a3-8b424cc35c91",
-    "publisher_dates": [
-      [
-        "dc.date",
-        "2026-09-03"
+    "reason": "HTTP Error 502: Bad Gateway",
+    "pubmed": {
+      "status": "date_match",
+      "dates": [
+        {
+          "source": "ArticleDate:Electronic",
+          "date": "2026-09-03"
+        }
       ],
-      [
-        "prism.publicationdate",
-        "2026-09-03"
-      ],
-      [
-        "citation_publication_date",
-        "2026/12"
-      ],
-      [
-        "citation_online_date",
-        "2026/09/03"
-      ],
-      [
-        "citation_firstpage",
-        "1702"
-      ],
-      [
-        "datePublished",
-        "2026-09-03T00:00:00Z"
-      ]
-    ],
-    "evidence": [
-      [
-        "citation_online_date",
-        "2026/09/03"
-      ]
-    ]
+      "pmid": "42723033"
+    }
   },
   "10.1186/s12903-026-09812-3": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-04",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09812-3?error=cookies_not_supported&code=6cf3e8e4-9b26-4a3b-a94b-5fc03199dfb0",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09812-3?error=cookies_not_supported&code=1709350f-9705-4cb9-82a1-3bd967ff9eaa",
     "publisher_dates": [
       [
         "dc.date",
@@ -1245,7 +1200,7 @@
   "10.1186/s12903-026-09771-9": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-04",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09771-9?error=cookies_not_supported&code=282233a5-96f7-4a5c-a310-54affe48406e",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09771-9?error=cookies_not_supported&code=03b4982f-f6f7-4c69-b738-8af9792208e1",
     "publisher_dates": [
       [
         "dc.date",
@@ -1282,7 +1237,7 @@
   "10.1186/s12903-026-09757-7": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-04",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09757-7?error=cookies_not_supported&code=130e9daf-26a2-421d-8046-b2c38b4b307c",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09757-7?error=cookies_not_supported&code=28ca29fd-0e46-40a7-8196-1b57d57bccee",
     "publisher_dates": [
       [
         "dc.date",
@@ -1319,7 +1274,7 @@
   "10.1186/s12903-026-09717-1": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-04",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09717-1?error=cookies_not_supported&code=a0f3dc50-8fa9-4b51-aadc-9d9fd45f0e78",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09717-1?error=cookies_not_supported&code=b7ffa030-cf24-4421-979a-4d5e9de2d99d",
     "publisher_dates": [
       [
         "dc.date",
@@ -1356,7 +1311,7 @@
   "10.1186/s12903-026-09751-z": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-04",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09751-z?error=cookies_not_supported&code=bdefd1ee-5d26-45d7-9174-23ca99c9b271",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09751-z?error=cookies_not_supported&code=37ae73aa-dbed-4bcc-a838-6d7941a6c577",
     "publisher_dates": [
       [
         "dc.date",
@@ -1393,7 +1348,7 @@
   "10.1186/s12903-026-09814-1": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-04",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09814-1?error=cookies_not_supported&code=f9b87958-d87c-4337-bfda-c60db6c7790a",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09814-1?error=cookies_not_supported&code=077dc0bd-3086-409b-b851-d0c874c2941b",
     "publisher_dates": [
       [
         "dc.date",
@@ -1430,7 +1385,7 @@
   "10.1186/s12903-026-09755-9": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-04",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09755-9?error=cookies_not_supported&code=f016446b-56ee-440c-af12-1b440cead226",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09755-9?error=cookies_not_supported&code=68c9b423-7a54-4f52-bdb8-23bbc2cc7f6c",
     "publisher_dates": [
       [
         "dc.date",
@@ -1467,7 +1422,7 @@
   "10.1186/s12903-026-09794-2": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-04",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09794-2?error=cookies_not_supported&code=300660f2-269b-412d-8a5c-f26a612386ab",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09794-2?error=cookies_not_supported&code=5dbddf8e-7584-438a-915d-27a846f993ab",
     "publisher_dates": [
       [
         "dc.date",
@@ -1504,7 +1459,7 @@
   "10.1186/s12903-026-09675-8": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-05",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09675-8?error=cookies_not_supported&code=0f176c4b-a017-4b0f-8956-93b309b02077",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09675-8?error=cookies_not_supported&code=df8079d6-1dbd-4774-9c43-47440a99bd11",
     "publisher_dates": [
       [
         "dc.date",
@@ -1541,7 +1496,7 @@
   "10.1186/s12903-026-09682-9": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-05",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09682-9?error=cookies_not_supported&code=9d396c8d-d529-4f21-b5ac-a716d9a91fce",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09682-9?error=cookies_not_supported&code=0b15ca73-c791-4d42-9d7d-8cffee2df027",
     "publisher_dates": [
       [
         "dc.date",
@@ -1578,7 +1533,7 @@
   "10.1186/s12903-026-09815-0": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-05",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09815-0?error=cookies_not_supported&code=97efdaee-31f2-4c99-85f2-e9bca138cf62",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09815-0?error=cookies_not_supported&code=5873d9f5-5f89-4512-a612-fb629a86834c",
     "publisher_dates": [
       [
         "dc.date",
@@ -1615,7 +1570,7 @@
   "10.1186/s12903-026-09792-4": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-05",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09792-4?error=cookies_not_supported&code=9cfd38a5-35c2-4104-be56-265da248b577",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09792-4?error=cookies_not_supported&code=41fca193-feb7-44cf-ba16-a7133576ca95",
     "publisher_dates": [
       [
         "dc.date",
@@ -1652,7 +1607,7 @@
   "10.1186/s12903-026-09825-y": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-05",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09825-y?error=cookies_not_supported&code=1d2c4616-af1d-4ae4-84c3-41602c7c16cd",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09825-y?error=cookies_not_supported&code=c1c60c6a-9fea-4da4-9955-6bfd5ae9a878",
     "publisher_dates": [
       [
         "dc.date",
@@ -1689,7 +1644,7 @@
   "10.1186/s12903-026-09808-z": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-05",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09808-z?error=cookies_not_supported&code=95c570e7-2d72-4b1a-b78c-7ab53bbc449f",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09808-z?error=cookies_not_supported&code=904ded7f-c039-43a6-823c-8584da7f63df",
     "publisher_dates": [
       [
         "dc.date",
@@ -1724,24 +1679,46 @@
     ]
   },
   "10.1186/s12903-026-09479-w": {
-    "status": "pubmed_date_match",
+    "status": "publisher_date_match",
     "crossref_online_date": "2026-09-05",
-    "reason": "HTTP Error 502: Bad Gateway",
-    "pubmed": {
-      "status": "date_match",
-      "dates": [
-        {
-          "source": "ArticleDate:Electronic",
-          "date": "2026-09-05"
-        }
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09479-w?error=cookies_not_supported&code=efa98777-c6f0-421d-9793-5a1be41dacc5",
+    "publisher_dates": [
+      [
+        "dc.date",
+        "2026-09-05"
       ],
-      "pmid": "43099523"
-    }
+      [
+        "prism.publicationdate",
+        "2026-09-05"
+      ],
+      [
+        "citation_publication_date",
+        "2026/12"
+      ],
+      [
+        "citation_online_date",
+        "2026/09/05"
+      ],
+      [
+        "citation_firstpage",
+        "2438"
+      ],
+      [
+        "datePublished",
+        "2026-09-05T00:00:00Z"
+      ]
+    ],
+    "evidence": [
+      [
+        "citation_online_date",
+        "2026/09/05"
+      ]
+    ]
   },
   "10.1186/s12903-026-09796-0": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-05",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09796-0?error=cookies_not_supported&code=ea97ef63-03e9-41b2-8751-e3171d274f87",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09796-0?error=cookies_not_supported&code=2a52c3a3-2bdf-4930-abb6-74b28bba4133",
     "publisher_dates": [
       [
         "dc.date",
@@ -1778,7 +1755,7 @@
   "10.1186/s12903-026-07835-4": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-05",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-07835-4?error=cookies_not_supported&code=c5b3bc62-8fab-4f90-a9bd-3140e9349841",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-07835-4?error=cookies_not_supported&code=88a5b309-357f-434e-9d76-f78b6ac9d448",
     "publisher_dates": [
       [
         "dc.date",
@@ -1815,7 +1792,7 @@
   "10.1186/s12903-026-09827-w": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-05",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09827-w?error=cookies_not_supported&code=5130eae7-940c-4bf9-b95c-5be11a848109",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09827-w?error=cookies_not_supported&code=a844c248-de5b-4b9e-8bbe-db505deb3487",
     "publisher_dates": [
       [
         "dc.date",
@@ -1852,7 +1829,7 @@
   "10.1186/s12903-026-09739-9": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-05",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09739-9?error=cookies_not_supported&code=c9588f70-83fd-4831-ae1a-df66f78eee7e",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09739-9?error=cookies_not_supported&code=9fddbfb3-8d16-49ff-b7aa-da29770ce1a9",
     "publisher_dates": [
       [
         "dc.date",
@@ -1881,7 +1858,7 @@
   "10.1186/s12903-026-09795-1": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-07",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09795-1?error=cookies_not_supported&code=58734baf-00b0-4105-8cae-68dd57ed4d2d",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09795-1?error=cookies_not_supported&code=a0d90deb-bab0-441f-8e98-3939aeceb6bf",
     "publisher_dates": [
       [
         "dc.date",
@@ -1918,7 +1895,7 @@
   "10.1186/s12903-026-09489-8": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-07",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09489-8?error=cookies_not_supported&code=5cb92c7f-e558-4598-84fd-05e4b2568249",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09489-8?error=cookies_not_supported&code=69f0c6c3-f68c-4fb1-be32-91d85f599447",
     "publisher_dates": [
       [
         "dc.date",
@@ -1947,7 +1924,7 @@
   "10.1186/s12903-026-09740-2": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-07",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09740-2?error=cookies_not_supported&code=7c6232f1-4486-4a45-886b-c3f9857095a7",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09740-2?error=cookies_not_supported&code=43a50fca-489a-405f-9943-df537b09ab40",
     "publisher_dates": [
       [
         "dc.date",
@@ -1984,7 +1961,7 @@
   "10.1186/s12903-026-09729-x": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-07",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09729-x?error=cookies_not_supported&code=8b5ff0af-26e3-4ac9-94fd-3bd30b4c1dfe",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09729-x?error=cookies_not_supported&code=65c964d8-436c-489c-ab52-4af789867043",
     "publisher_dates": [
       [
         "dc.date",
@@ -2013,7 +1990,7 @@
   "10.1186/s12903-026-08731-7": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-07",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-08731-7?error=cookies_not_supported&code=83cc4d16-8330-4235-9da2-e00b287c0234",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-08731-7?error=cookies_not_supported&code=c3e546fa-d72d-434a-a78d-0968c57de970",
     "publisher_dates": [
       [
         "dc.date",
@@ -2042,7 +2019,7 @@
   "10.1186/s12903-026-09807-0": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-07",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09807-0?error=cookies_not_supported&code=45404c76-1310-44d7-b753-77f528e293a4",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09807-0?error=cookies_not_supported&code=e17a95fd-bc5e-487f-ac87-b3ecef1fdff3",
     "publisher_dates": [
       [
         "dc.date",
@@ -2079,7 +2056,7 @@
   "10.1186/s12903-026-09723-3": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-08",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09723-3?error=cookies_not_supported&code=8f24e24b-6338-4822-bca6-a2bc8e41c7cc",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09723-3?error=cookies_not_supported&code=c2007d92-36c2-4bb4-86ab-57a216b2ecc0",
     "publisher_dates": [
       [
         "dc.date",
@@ -2108,7 +2085,7 @@
   "10.1186/s12903-026-09439-4": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-08",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09439-4?error=cookies_not_supported&code=d45e8d6c-6bf4-47a4-b065-01d69d28138a",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09439-4?error=cookies_not_supported&code=50a06359-8375-44de-ac57-ea3d81a707c5",
     "publisher_dates": [
       [
         "dc.date",
@@ -2145,7 +2122,7 @@
   "10.1186/s12903-026-09801-6": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-08",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09801-6?error=cookies_not_supported&code=4815722c-20e3-4cbd-993c-278674cd69b0",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09801-6?error=cookies_not_supported&code=651be1f9-367e-46fc-8e36-27cae4f95eab",
     "publisher_dates": [
       [
         "dc.date",
@@ -2182,7 +2159,7 @@
   "10.1186/s12903-026-09774-6": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-08",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09774-6?error=cookies_not_supported&code=bbeaa9e1-294b-4f0a-8a2e-396f1ac2225c",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09774-6?error=cookies_not_supported&code=c79fe01e-3697-4092-920b-e2309c9919c4",
     "publisher_dates": [
       [
         "dc.date",
@@ -2209,24 +2186,46 @@
     ]
   },
   "10.1186/s12903-026-09841-y": {
-    "status": "pubmed_date_match",
+    "status": "publisher_date_match",
     "crossref_online_date": "2026-09-09",
-    "reason": "HTTP Error 502: Bad Gateway",
-    "pubmed": {
-      "status": "date_match",
-      "dates": [
-        {
-          "source": "ArticleDate:Electronic",
-          "date": "2026-09-09"
-        }
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09841-y?error=cookies_not_supported&code=3a93039a-bf3b-4c3f-ad50-622da0fbfe66",
+    "publisher_dates": [
+      [
+        "dc.date",
+        "2026-09-09"
       ],
-      "pmid": "42786482"
-    }
+      [
+        "prism.publicationdate",
+        "2026-09-09"
+      ],
+      [
+        "citation_publication_date",
+        "2026/12"
+      ],
+      [
+        "citation_online_date",
+        "2026/09/09"
+      ],
+      [
+        "citation_firstpage",
+        "1810"
+      ],
+      [
+        "datePublished",
+        "2026-09-09T00:00:00Z"
+      ]
+    ],
+    "evidence": [
+      [
+        "citation_online_date",
+        "2026/09/09"
+      ]
+    ]
   },
   "10.1186/s12903-026-09819-w": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-09",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09819-w?error=cookies_not_supported&code=f46592ae-3385-4693-ad28-92d2ec3490b2",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09819-w?error=cookies_not_supported&code=ec7e2913-d314-4ed1-ad00-5ba1e3ef0fb0",
     "publisher_dates": [
       [
         "dc.date",
@@ -2263,7 +2262,7 @@
   "10.1186/s12903-026-09733-1": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-09",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09733-1?error=cookies_not_supported&code=8415742a-514a-4890-9526-8e21ece9544c",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09733-1?error=cookies_not_supported&code=574c9286-5d97-459b-9f9b-00896dbb2330",
     "publisher_dates": [
       [
         "dc.date",
@@ -2300,7 +2299,7 @@
   "10.1186/s12903-026-09847-6": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-09",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09847-6?error=cookies_not_supported&code=97250cfe-d3b5-48be-bb9a-95dca9ad5d21",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09847-6?error=cookies_not_supported&code=8fface1c-ea81-4d59-9811-eeb5cc86f7da",
     "publisher_dates": [
       [
         "dc.date",
@@ -2329,7 +2328,7 @@
   "10.1186/s12903-026-09431-y": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-09",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09431-y?error=cookies_not_supported&code=8d4b1f77-82a4-4b4f-8b57-aa3adc91b858",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09431-y?error=cookies_not_supported&code=f3996e6c-c007-42b0-9cc4-e9bb9615ecfc",
     "publisher_dates": [
       [
         "dc.date",
@@ -2366,7 +2365,7 @@
   "10.1186/s12903-026-09653-0": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-09",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09653-0?error=cookies_not_supported&code=0f9321c6-eed7-4f99-bd38-69284d390070",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09653-0?error=cookies_not_supported&code=c057de34-df0d-4093-a306-d020e4d8d951",
     "publisher_dates": [
       [
         "dc.date",
@@ -2403,7 +2402,7 @@
   "10.1186/s12903-026-09835-w": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-09",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09835-w?error=cookies_not_supported&code=eb32324d-4031-4486-98e2-a320340771d9",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09835-w?error=cookies_not_supported&code=02294e6b-43fe-40a0-ae6c-a5ab1e0f5b58",
     "publisher_dates": [
       [
         "dc.date",
@@ -2440,7 +2439,7 @@
   "10.1186/s12903-026-09763-9": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-09",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09763-9?error=cookies_not_supported&code=906b2073-6b7f-4cca-96da-6581dcd52cf0",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09763-9?error=cookies_not_supported&code=3a1d8d67-d38f-428d-babb-57f405639883",
     "publisher_dates": [
       [
         "dc.date",
@@ -2477,7 +2476,7 @@
   "10.1186/s12903-026-09833-y": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-09",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09833-y?error=cookies_not_supported&code=4bc02f05-82c6-492d-b672-8fdd28efdeb9",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09833-y?error=cookies_not_supported&code=88cf9252-a980-4140-9e3b-ae471a91357a",
     "publisher_dates": [
       [
         "dc.date",
@@ -2514,7 +2513,7 @@
   "10.1186/s12903-026-09822-1": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-09",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09822-1?error=cookies_not_supported&code=80c382c3-d18c-418f-a402-d3b456e9c567",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09822-1?error=cookies_not_supported&code=8ea27b2f-3771-4c99-a681-50f2f0268a3a",
     "publisher_dates": [
       [
         "dc.date",
@@ -2543,7 +2542,7 @@
   "10.1186/s12903-026-09874-3": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-10",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09874-3?error=cookies_not_supported&code=14b029b6-ce07-4167-8e06-b8f6ae9c0fdc",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09874-3?error=cookies_not_supported&code=bd046062-371f-4c30-8ef1-9fa384fc273e",
     "publisher_dates": [
       [
         "dc.date",
@@ -2572,7 +2571,7 @@
   "10.1186/s12903-026-09879-y": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-10",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09879-y?error=cookies_not_supported&code=c9acd904-5533-40d8-b0df-d683e8b725f5",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09879-y?error=cookies_not_supported&code=90666140-dbb9-4ca7-bb98-d81f1676161a",
     "publisher_dates": [
       [
         "dc.date",
@@ -2601,7 +2600,7 @@
   "10.1186/s12903-026-09797-z": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-10",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09797-z?error=cookies_not_supported&code=ddaca9d3-f684-44d3-bd76-4a578ab2ad57",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09797-z?error=cookies_not_supported&code=08064279-3436-4d62-83c8-623a9f99a2c9",
     "publisher_dates": [
       [
         "dc.date",
@@ -2630,7 +2629,7 @@
   "10.1186/s12903-026-09844-9": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-10",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09844-9?error=cookies_not_supported&code=662f5870-4aa8-45dc-b851-1293837189e7",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09844-9?error=cookies_not_supported&code=cc137ae9-7fc6-4b99-aabd-3fc9d7a01b14",
     "publisher_dates": [
       [
         "dc.date",
@@ -2657,38 +2656,17 @@
     ]
   },
   "10.1186/s12903-026-09642-3": {
-    "status": "publisher_date_match",
+    "status": "unavailable",
     "crossref_online_date": "2026-09-10",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09642-3?error=cookies_not_supported&code=19f55a03-533f-4d5b-92e8-a4fc5e1ca286",
-    "publisher_dates": [
-      [
-        "dc.date",
-        "2026-09-10"
-      ],
-      [
-        "prism.publicationdate",
-        "2026-09-10"
-      ],
-      [
-        "citation_online_date",
-        "2026/09/10"
-      ],
-      [
-        "datePublished",
-        "2026-09-10T00:00:00Z"
-      ]
-    ],
-    "evidence": [
-      [
-        "citation_online_date",
-        "2026/09/10"
-      ]
-    ]
+    "reason": "HTTP Error 502: Bad Gateway",
+    "pubmed": {
+      "status": "not_indexed"
+    }
   },
   "10.1186/s12903-026-09839-6": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-10",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09839-6?error=cookies_not_supported&code=05c1dfea-0663-4c20-aaef-baa86117fffb",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09839-6?error=cookies_not_supported&code=c5a16039-4b5e-4ec7-91ec-1698fb15af99",
     "publisher_dates": [
       [
         "dc.date",
@@ -2715,38 +2693,17 @@
     ]
   },
   "10.1186/s12903-026-09641-4": {
-    "status": "publisher_date_match",
+    "status": "unavailable",
     "crossref_online_date": "2026-09-10",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09641-4?error=cookies_not_supported&code=f87b75e5-9507-4baa-bbe6-1facbf693a3f",
-    "publisher_dates": [
-      [
-        "dc.date",
-        "2026-09-10"
-      ],
-      [
-        "prism.publicationdate",
-        "2026-09-10"
-      ],
-      [
-        "citation_online_date",
-        "2026/09/10"
-      ],
-      [
-        "datePublished",
-        "2026-09-10T00:00:00Z"
-      ]
-    ],
-    "evidence": [
-      [
-        "citation_online_date",
-        "2026/09/10"
-      ]
-    ]
+    "reason": "HTTP Error 502: Bad Gateway",
+    "pubmed": {
+      "status": "not_indexed"
+    }
   },
   "10.1186/s12903-026-09765-7": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-10",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09765-7?error=cookies_not_supported&code=a251284c-b7db-4ec0-b411-f3c7fa7e16d1",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09765-7?error=cookies_not_supported&code=e0918311-9997-48b2-8f9c-4388d295df7c",
     "publisher_dates": [
       [
         "dc.date",
@@ -2775,7 +2732,7 @@
   "10.1186/s12903-026-09850-x": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-10",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09850-x?error=cookies_not_supported&code=d50b8e7c-6033-496e-8651-7addf72e3d5f",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09850-x?error=cookies_not_supported&code=a53c17c7-c8e7-4118-9b3c-68b9fe4c7a09",
     "publisher_dates": [
       [
         "dc.date",
@@ -2804,7 +2761,7 @@
   "10.1186/s12903-026-09876-1": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-10",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09876-1?error=cookies_not_supported&code=10766e08-2595-4f7b-b046-7c6a90e62816",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09876-1?error=cookies_not_supported&code=f2cb99ff-b0f4-4e3c-a3c0-d59366988c72",
     "publisher_dates": [
       [
         "dc.date",
@@ -2841,7 +2798,7 @@
   "10.1186/s12903-026-09811-4": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-10",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09811-4?error=cookies_not_supported&code=74398551-f192-4776-b01a-a5fc9e3c9b54",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09811-4?error=cookies_not_supported&code=90a90678-103d-44e0-b609-98ab5f4b41b0",
     "publisher_dates": [
       [
         "dc.date",
@@ -2868,38 +2825,17 @@
     ]
   },
   "10.1186/s12903-026-09859-2": {
-    "status": "publisher_date_match",
+    "status": "unavailable",
     "crossref_online_date": "2026-09-10",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09859-2?error=cookies_not_supported&code=9b732709-07c2-4b1c-a4f3-2f834237a585",
-    "publisher_dates": [
-      [
-        "dc.date",
-        "2026-09-10"
-      ],
-      [
-        "prism.publicationdate",
-        "2026-09-10"
-      ],
-      [
-        "citation_online_date",
-        "2026/09/10"
-      ],
-      [
-        "datePublished",
-        "2026-09-10T00:00:00Z"
-      ]
-    ],
-    "evidence": [
-      [
-        "citation_online_date",
-        "2026/09/10"
-      ]
-    ]
+    "reason": "HTTP Error 502: Bad Gateway",
+    "pubmed": {
+      "status": "not_indexed"
+    }
   },
   "10.1186/s12903-026-09527-5": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-10",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09527-5?error=cookies_not_supported&code=67fd0494-cbd6-407b-a91e-53e1d891f576",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09527-5?error=cookies_not_supported&code=61e7ab2b-c316-40c1-b603-6fc47a44427c",
     "publisher_dates": [
       [
         "dc.date",
@@ -2928,7 +2864,7 @@
   "10.1186/s12903-026-09842-x": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-10",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09842-x?error=cookies_not_supported&code=60c6f2c3-bcb8-46b8-a3d0-2bbe5e783164",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09842-x?error=cookies_not_supported&code=98e3abdb-dbd7-43cf-995e-20845b985e76",
     "publisher_dates": [
       [
         "dc.date",
@@ -2957,7 +2893,7 @@
   "10.1186/s12903-026-09753-x": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-10",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09753-x?error=cookies_not_supported&code=a8c496a4-2e6b-422e-8f58-1cf481d19b11",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09753-x?error=cookies_not_supported&code=e3895705-0cfd-44df-b4d6-bbd0da45c4b2",
     "publisher_dates": [
       [
         "dc.date",
@@ -2986,7 +2922,7 @@
   "10.1186/s12903-026-09852-9": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-10",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09852-9?error=cookies_not_supported&code=cb0af305-05b8-45ba-8f7f-30b83cee7bcf",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09852-9?error=cookies_not_supported&code=61fafac9-6c01-4be6-89a8-c195d0ac41bc",
     "publisher_dates": [
       [
         "dc.date",
@@ -3015,7 +2951,7 @@
   "10.1186/s12903-026-09800-7": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-11",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09800-7?error=cookies_not_supported&code=3167e369-e641-411e-8234-8e925100cfb1",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09800-7?error=cookies_not_supported&code=f19a2b84-b819-485a-a427-e970f99e1854",
     "publisher_dates": [
       [
         "dc.date",
@@ -3044,7 +2980,7 @@
   "10.1186/s12903-026-09813-2": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-11",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09813-2?error=cookies_not_supported&code=2b37c9da-04fc-45f4-82f0-ad45c111e719",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09813-2?error=cookies_not_supported&code=ba5b2134-9498-4dcf-ac8d-35483554a915",
     "publisher_dates": [
       [
         "dc.date",
@@ -3073,7 +3009,7 @@
   "10.1186/s12903-026-09845-8": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-11",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09845-8?error=cookies_not_supported&code=d77ae8af-3a0d-487a-930b-f86ae2ca0077",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09845-8?error=cookies_not_supported&code=0ad2c04a-8580-4d1c-b8a9-27e23c284780",
     "publisher_dates": [
       [
         "dc.date",
@@ -3110,7 +3046,7 @@
   "10.1186/s12903-026-09730-4": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-11",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09730-4?error=cookies_not_supported&code=08b9d90f-a555-4ecb-9cd4-26852bb590ff",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09730-4?error=cookies_not_supported&code=981fee70-7aa7-4957-abe9-a17f3ad737d6",
     "publisher_dates": [
       [
         "dc.date",
@@ -3147,7 +3083,7 @@
   "10.1186/s12903-026-09762-w": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-11",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09762-w?error=cookies_not_supported&code=0c05de7d-47ca-4ec8-835e-0dcb4d3995d1",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09762-w?error=cookies_not_supported&code=8c875d5f-2efc-4536-a22f-6ed88564aae6",
     "publisher_dates": [
       [
         "dc.date",
@@ -3176,7 +3112,7 @@
   "10.1186/s12903-026-09772-8": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-11",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09772-8?error=cookies_not_supported&code=6b47dcc5-6129-4912-8b5c-fdd3e0f56ed0",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09772-8?error=cookies_not_supported&code=b5a6887e-bb85-43dd-85fc-f0a6a5a67269",
     "publisher_dates": [
       [
         "dc.date",
@@ -3205,7 +3141,7 @@
   "10.1186/s12903-026-09880-5": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-11",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09880-5?error=cookies_not_supported&code=8e120019-8a9e-457b-bbb6-24e18a0dc1b7",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09880-5?error=cookies_not_supported&code=8d8369f8-609b-4484-8091-3513df9edb72",
     "publisher_dates": [
       [
         "dc.date",
@@ -3234,7 +3170,7 @@
   "10.1186/s12903-026-09706-4": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-11",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09706-4?error=cookies_not_supported&code=89ac5e26-aa76-40cd-839d-946215ac0491",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09706-4?error=cookies_not_supported&code=db6c86c8-eb95-499e-82be-a0d31811660e",
     "publisher_dates": [
       [
         "dc.date",
@@ -3271,7 +3207,7 @@
   "10.1186/s12903-026-09676-7": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-11",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09676-7?error=cookies_not_supported&code=4cb5574b-8f93-441f-a890-e795ecc44bd7",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09676-7?error=cookies_not_supported&code=8e9c3579-a119-453d-8f6e-3b2b0ed77f89",
     "publisher_dates": [
       [
         "dc.date",
@@ -3300,7 +3236,7 @@
   "10.1186/s12903-026-09558-y": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-11",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09558-y?error=cookies_not_supported&code=1cbaba40-9781-4e07-b968-5f400d05635c",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09558-y?error=cookies_not_supported&code=92c8aab6-d9b6-4e61-93f3-3321512b0a14",
     "publisher_dates": [
       [
         "dc.date",
@@ -3329,7 +3265,7 @@
   "10.1186/s12903-026-09831-0": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-11",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09831-0?error=cookies_not_supported&code=fe7538d1-72bc-46d8-b505-2675ebd23cbd",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09831-0?error=cookies_not_supported&code=e91ca6b6-89b6-44a0-8ef8-921e6ccd02b0",
     "publisher_dates": [
       [
         "dc.date",
@@ -3358,7 +3294,7 @@
   "10.1186/s12903-026-09848-5": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-12",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09848-5?error=cookies_not_supported&code=598dead9-7093-4223-afc0-e1718156ff1b",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09848-5?error=cookies_not_supported&code=210b02d4-5429-493d-ba6d-ba8812060c82",
     "publisher_dates": [
       [
         "dc.date",
@@ -3387,7 +3323,7 @@
   "10.1186/s12903-026-09846-7": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-12",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09846-7?error=cookies_not_supported&code=d2fbc9c9-3160-47e6-aba2-5c0ae50edf7f",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09846-7?error=cookies_not_supported&code=3e8b6110-3313-4433-8cd1-ff85bf3c4661",
     "publisher_dates": [
       [
         "dc.date",
@@ -3424,7 +3360,7 @@
   "10.1186/s12903-026-09832-z": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-12",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09832-z?error=cookies_not_supported&code=0fdea4f0-0aa9-4d05-8155-8d262e7adaea",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09832-z?error=cookies_not_supported&code=f066c160-baa2-4018-ae89-f156a9b8df24",
     "publisher_dates": [
       [
         "dc.date",
@@ -3453,7 +3389,7 @@
   "10.1186/s12903-026-09861-8": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-12",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09861-8?error=cookies_not_supported&code=8a8f46d2-0351-4814-bcd0-a4054bd2c4ee",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09861-8?error=cookies_not_supported&code=ab1ed6c5-62c5-4752-83df-f682055bdb77",
     "publisher_dates": [
       [
         "dc.date",
@@ -3482,7 +3418,7 @@
   "10.1186/s12903-026-09851-w": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-12",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09851-w?error=cookies_not_supported&code=e17522d9-0351-46b1-9930-a5e8213b35b8",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09851-w?error=cookies_not_supported&code=5e8412ed-7373-4290-98f6-9d1a2fe2f738",
     "publisher_dates": [
       [
         "dc.date",
@@ -3511,7 +3447,7 @@
   "10.1186/s12903-026-09882-3": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-12",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09882-3?error=cookies_not_supported&code=d9b0d093-9c8b-4150-af05-703044c622dd",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09882-3?error=cookies_not_supported&code=e7642722-615d-4725-8717-f8d6798785f9",
     "publisher_dates": [
       [
         "dc.date",
@@ -3540,7 +3476,7 @@
   "10.1186/s12903-026-09829-8": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-12",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09829-8?error=cookies_not_supported&code=6d831350-84dd-4848-9735-3b76ef26a5cb",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09829-8?error=cookies_not_supported&code=b16a4f69-c3b5-4e03-8817-3292defd4bea",
     "publisher_dates": [
       [
         "dc.date",
@@ -3569,7 +3505,7 @@
   "10.1186/s12903-026-09888-x": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-14",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09888-x?error=cookies_not_supported&code=737e2a9e-20a5-4d45-9030-c5ba04da436e",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09888-x?error=cookies_not_supported&code=330b37fb-bfe8-41ca-b779-456b37852d0c",
     "publisher_dates": [
       [
         "dc.date",
@@ -3598,7 +3534,7 @@
   "10.1186/s12903-026-09854-7": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-14",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09854-7?error=cookies_not_supported&code=04590b09-7bcb-402f-8eca-e88fa01b61a0",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09854-7?error=cookies_not_supported&code=57209c79-cbee-46f3-b9d9-1d0a4ac51043",
     "publisher_dates": [
       [
         "dc.date",
@@ -3625,33 +3561,96 @@
     ]
   },
   "10.1186/s12903-026-09834-x": {
-    "status": "unavailable",
+    "status": "publisher_date_match",
     "crossref_online_date": "2026-09-14",
-    "reason": "HTTP Error 502: Bad Gateway",
-    "pubmed": {
-      "status": "not_indexed"
-    }
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09834-x?error=cookies_not_supported&code=00db0483-30f2-4a75-9630-8b3f84322078",
+    "publisher_dates": [
+      [
+        "dc.date",
+        "2026-09-14"
+      ],
+      [
+        "prism.publicationdate",
+        "2026-09-14"
+      ],
+      [
+        "citation_online_date",
+        "2026/09/14"
+      ],
+      [
+        "datePublished",
+        "2026-09-14T00:00:00Z"
+      ]
+    ],
+    "evidence": [
+      [
+        "citation_online_date",
+        "2026/09/14"
+      ]
+    ]
   },
   "10.1186/s12903-026-09828-9": {
-    "status": "unavailable",
+    "status": "publisher_date_match",
     "crossref_online_date": "2026-09-14",
-    "reason": "HTTP Error 502: Bad Gateway",
-    "pubmed": {
-      "status": "not_indexed"
-    }
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09828-9?error=cookies_not_supported&code=d6c20732-c379-4904-b60a-c6289f902272",
+    "publisher_dates": [
+      [
+        "dc.date",
+        "2026-09-14"
+      ],
+      [
+        "prism.publicationdate",
+        "2026-09-14"
+      ],
+      [
+        "citation_online_date",
+        "2026/09/14"
+      ],
+      [
+        "datePublished",
+        "2026-09-14T00:00:00Z"
+      ]
+    ],
+    "evidence": [
+      [
+        "citation_online_date",
+        "2026/09/14"
+      ]
+    ]
   },
   "10.1186/s12903-026-09775-5": {
-    "status": "unavailable",
+    "status": "publisher_date_match",
     "crossref_online_date": "2026-09-14",
-    "reason": "HTTP Error 502: Bad Gateway",
-    "pubmed": {
-      "status": "not_indexed"
-    }
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09775-5?error=cookies_not_supported&code=f89dbbc9-9d24-4b49-8498-50aee2b7829e",
+    "publisher_dates": [
+      [
+        "dc.date",
+        "2026-09-14"
+      ],
+      [
+        "prism.publicationdate",
+        "2026-09-14"
+      ],
+      [
+        "citation_online_date",
+        "2026/09/14"
+      ],
+      [
+        "datePublished",
+        "2026-09-14T00:00:00Z"
+      ]
+    ],
+    "evidence": [
+      [
+        "citation_online_date",
+        "2026/09/14"
+      ]
+    ]
   },
   "10.1186/s12903-026-09864-5": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-14",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09864-5?error=cookies_not_supported&code=76035af7-a9ae-44f6-a93b-4fdd73f8616c",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09864-5?error=cookies_not_supported&code=cf04a48b-1e07-4b6b-96df-78c35ac2fbba",
     "publisher_dates": [
       [
         "dc.date",
@@ -3680,7 +3679,7 @@
   "10.1186/s12903-026-09840-z": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-14",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09840-z?error=cookies_not_supported&code=38a7b2f3-bc28-4294-8c3e-c462a152cfc6",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09840-z?error=cookies_not_supported&code=5a43b4e9-d5d1-4034-a9f0-910ae3c30a28",
     "publisher_dates": [
       [
         "dc.date",
@@ -3709,7 +3708,7 @@
   "10.1186/s12903-026-09601-y": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-14",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09601-y?error=cookies_not_supported&code=aca7b66c-c765-4348-bab1-889e148b7a1a",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09601-y?error=cookies_not_supported&code=bc36b3f0-26db-480e-a470-ba2e97ab396c",
     "publisher_dates": [
       [
         "dc.date",
@@ -3746,7 +3745,7 @@
   "10.1186/s12903-026-09904-0": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-14",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09904-0?error=cookies_not_supported&code=486e3b77-f455-462a-b269-f9f9b62cbe61",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09904-0?error=cookies_not_supported&code=a6ef27bd-827b-461d-8ef4-0a90bb4fcc94",
     "publisher_dates": [
       [
         "dc.date",
@@ -3775,7 +3774,7 @@
   "10.1186/s12903-026-09908-w": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-14",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09908-w?error=cookies_not_supported&code=c242382a-7ce2-4494-bcc0-1726df4a92ab",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09908-w?error=cookies_not_supported&code=9a8a7ef8-3ec5-4fb2-b26b-7a58f317f75b",
     "publisher_dates": [
       [
         "dc.date",
@@ -3804,7 +3803,7 @@
   "10.1186/s12903-026-09648-x": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-14",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09648-x?error=cookies_not_supported&code=c046df45-bf06-4609-aae0-d1121aa192cf",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09648-x?error=cookies_not_supported&code=072ea136-5271-41df-b04d-0528bc00d7e0",
     "publisher_dates": [
       [
         "dc.date",
@@ -3833,7 +3832,7 @@
   "10.1186/s12903-026-09884-1": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-14",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09884-1?error=cookies_not_supported&code=df6e9c51-cb8f-4222-b663-72eee4680c02",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09884-1?error=cookies_not_supported&code=1006faf9-b148-4d42-9494-6f7339027741",
     "publisher_dates": [
       [
         "dc.date",
@@ -3862,7 +3861,7 @@
   "10.1186/s12903-026-09783-5": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-15",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09783-5?error=cookies_not_supported&code=63a7e2ac-bc90-4f0c-bef3-71c8eef990bf",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09783-5?error=cookies_not_supported&code=e78cb5c0-b31f-4c89-bccb-2f6992739aa5",
     "publisher_dates": [
       [
         "dc.date",
@@ -3891,7 +3890,7 @@
   "10.1186/s12903-026-09865-4": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-15",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09865-4?error=cookies_not_supported&code=d8a94655-e751-4d61-9f0f-bfe8afc293c2",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09865-4?error=cookies_not_supported&code=d92d20b6-44dd-4758-bc08-5644028cacfe",
     "publisher_dates": [
       [
         "dc.date",
@@ -3918,46 +3917,24 @@
     ]
   },
   "10.1186/s12903-026-09734-0": {
-    "status": "publisher_date_match",
+    "status": "pubmed_date_match",
     "crossref_online_date": "2026-09-15",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09734-0?error=cookies_not_supported&code=3f8cb376-ceb4-4e77-b163-7b1340f7ea37",
-    "publisher_dates": [
-      [
-        "dc.date",
-        "2026-09-15"
+    "reason": "HTTP Error 502: Bad Gateway",
+    "pubmed": {
+      "status": "date_match",
+      "dates": [
+        {
+          "source": "ArticleDate:Electronic",
+          "date": "2026-09-15"
+        }
       ],
-      [
-        "prism.publicationdate",
-        "2026-09-15"
-      ],
-      [
-        "citation_publication_date",
-        "2026/12"
-      ],
-      [
-        "citation_online_date",
-        "2026/09/15"
-      ],
-      [
-        "citation_firstpage",
-        "1782"
-      ],
-      [
-        "datePublished",
-        "2026-09-15T00:00:00Z"
-      ]
-    ],
-    "evidence": [
-      [
-        "citation_online_date",
-        "2026/09/15"
-      ]
-    ]
+      "pmid": "42768338"
+    }
   },
   "10.1186/s12903-026-09760-y": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-15",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09760-y?error=cookies_not_supported&code=97283ea7-9896-489c-8b78-e320ca39e9e4",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09760-y?error=cookies_not_supported&code=f1a4d9eb-77d8-49df-b058-d85413b22a0a",
     "publisher_dates": [
       [
         "dc.date",
@@ -3994,7 +3971,7 @@
   "10.1186/s12903-026-09793-3": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-15",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09793-3?error=cookies_not_supported&code=d2c1daca-7a71-4182-90b1-a58457d9a9e9",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09793-3?error=cookies_not_supported&code=b3b4a4b6-f4e9-437a-b2e8-6f8e050d0c93",
     "publisher_dates": [
       [
         "dc.date",
@@ -4031,7 +4008,7 @@
   "10.1186/s12903-026-09824-z": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-15",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09824-z?error=cookies_not_supported&code=a0d6455f-79bb-4df3-addd-7177870bfeda",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09824-z?error=cookies_not_supported&code=52761e0f-4d50-44b3-9c53-1e6adaca5627",
     "publisher_dates": [
       [
         "dc.date",
@@ -4060,7 +4037,7 @@
   "10.1186/s12903-026-09789-z": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-15",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09789-z?error=cookies_not_supported&code=78d0a158-6c34-4893-9dfb-13c02253ea88",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09789-z?error=cookies_not_supported&code=71368eb8-f4af-4fc6-8723-1259b9b91baa",
     "publisher_dates": [
       [
         "dc.date",
@@ -4097,7 +4074,7 @@
   "10.1186/s12903-026-09693-6": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-15",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09693-6?error=cookies_not_supported&code=98c619aa-81b7-4bd1-af69-7f3ee5c9addf",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09693-6?error=cookies_not_supported&code=3d8e4a60-2cbf-4e0a-8feb-3bb46191abad",
     "publisher_dates": [
       [
         "dc.date",
@@ -4134,7 +4111,7 @@
   "10.1186/s12903-026-09892-1": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-15",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09892-1?error=cookies_not_supported&code=cb24932d-7233-415f-b2b8-ec08561151eb",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09892-1?error=cookies_not_supported&code=735f83d4-b897-4e87-be64-79d81474db2a",
     "publisher_dates": [
       [
         "dc.date",
@@ -4163,7 +4140,7 @@
   "10.1186/s12903-026-09780-8": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-15",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09780-8?error=cookies_not_supported&code=87a74c4e-2aec-4b04-9573-73720a71b282",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09780-8?error=cookies_not_supported&code=27641199-9d77-48bb-a2f4-1d26dd5dbc0d",
     "publisher_dates": [
       [
         "dc.date",
@@ -4198,17 +4175,38 @@
     ]
   },
   "10.1186/s12903-026-09895-y": {
-    "status": "unavailable",
+    "status": "publisher_date_match",
     "crossref_online_date": "2026-09-15",
-    "reason": "HTTP Error 502: Bad Gateway",
-    "pubmed": {
-      "status": "not_indexed"
-    }
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09895-y?error=cookies_not_supported&code=04df4217-3418-44df-bb18-be74f33dc8c6",
+    "publisher_dates": [
+      [
+        "dc.date",
+        "2026-09-15"
+      ],
+      [
+        "prism.publicationdate",
+        "2026-09-15"
+      ],
+      [
+        "citation_online_date",
+        "2026/09/15"
+      ],
+      [
+        "datePublished",
+        "2026-09-15T00:00:00Z"
+      ]
+    ],
+    "evidence": [
+      [
+        "citation_online_date",
+        "2026/09/15"
+      ]
+    ]
   },
   "10.1186/s12903-026-09890-3": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-15",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09890-3?error=cookies_not_supported&code=b80779d5-9364-4437-a4f6-b6a21600592c",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09890-3?error=cookies_not_supported&code=35e014cf-1695-4487-afca-a59b2998c460",
     "publisher_dates": [
       [
         "dc.date",
@@ -4235,38 +4233,17 @@
     ]
   },
   "10.1186/s12903-026-09821-2": {
-    "status": "publisher_date_match",
+    "status": "unavailable",
     "crossref_online_date": "2026-09-15",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09821-2?error=cookies_not_supported&code=29e3fdf2-497f-41f9-ac64-77cbdc014279",
-    "publisher_dates": [
-      [
-        "dc.date",
-        "2026-09-15"
-      ],
-      [
-        "prism.publicationdate",
-        "2026-09-15"
-      ],
-      [
-        "citation_online_date",
-        "2026/09/15"
-      ],
-      [
-        "datePublished",
-        "2026-09-15T00:00:00Z"
-      ]
-    ],
-    "evidence": [
-      [
-        "citation_online_date",
-        "2026/09/15"
-      ]
-    ]
+    "reason": "HTTP Error 502: Bad Gateway",
+    "pubmed": {
+      "status": "not_indexed"
+    }
   },
   "10.1186/s12903-026-09878-z": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-15",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09878-z?error=cookies_not_supported&code=5b9392a9-0cb6-4c4a-8a86-83f484a49d3a",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09878-z?error=cookies_not_supported&code=ec7cabc0-edaa-4ad3-8f57-f513f2d1cc89",
     "publisher_dates": [
       [
         "dc.date",
@@ -4295,7 +4272,7 @@
   "10.1186/s12903-026-09891-2": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-15",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09891-2?error=cookies_not_supported&code=ddbabc85-7730-4258-a262-13f25e834d0e",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09891-2?error=cookies_not_supported&code=0e93cd84-3351-4fa6-b2e4-af7c5c0e1cf9",
     "publisher_dates": [
       [
         "dc.date",
@@ -4324,7 +4301,7 @@
   "10.1186/s12903-026-09805-2": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-15",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09805-2?error=cookies_not_supported&code=c590f7f0-77f4-41af-84cb-a148251a455f",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09805-2?error=cookies_not_supported&code=c6fccd0b-f6b6-45c8-8e75-5ee8beff35b1",
     "publisher_dates": [
       [
         "dc.date",
@@ -4353,7 +4330,7 @@
   "10.1186/s12903-026-09868-1": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-16",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09868-1?error=cookies_not_supported&code=f02f5e5c-14e8-497e-a601-8a2269d783f7",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09868-1?error=cookies_not_supported&code=aff334c3-fd97-4ed9-8f13-2b9e56325a28",
     "publisher_dates": [
       [
         "dc.date",
@@ -4382,7 +4359,7 @@
   "10.1186/s12903-026-09870-7": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-16",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09870-7?error=cookies_not_supported&code=52ef5024-6e7a-488b-affb-bed32cc0dd13",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09870-7?error=cookies_not_supported&code=cceff00e-a3f1-4f5e-8f87-958e06a550e7",
     "publisher_dates": [
       [
         "dc.date",
@@ -4417,38 +4394,17 @@
     ]
   },
   "10.1186/s12903-026-09830-1": {
-    "status": "publisher_date_match",
+    "status": "unavailable",
     "crossref_online_date": "2026-09-16",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09830-1?error=cookies_not_supported&code=d6a8abef-4a0e-4ab7-9ac0-27e9eeb86caa",
-    "publisher_dates": [
-      [
-        "dc.date",
-        "2026-09-16"
-      ],
-      [
-        "prism.publicationdate",
-        "2026-09-16"
-      ],
-      [
-        "citation_online_date",
-        "2026/09/16"
-      ],
-      [
-        "datePublished",
-        "2026-09-16T00:00:00Z"
-      ]
-    ],
-    "evidence": [
-      [
-        "citation_online_date",
-        "2026/09/16"
-      ]
-    ]
+    "reason": "HTTP Error 502: Bad Gateway",
+    "pubmed": {
+      "status": "not_indexed"
+    }
   },
   "10.1186/s12903-026-09867-2": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-16",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09867-2?error=cookies_not_supported&code=0bc020e8-5bb6-4e18-97a4-f7b556143ba5",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09867-2?error=cookies_not_supported&code=23d66f8c-2d19-4cb1-a1bc-41c24019ca2b",
     "publisher_dates": [
       [
         "dc.date",
@@ -4477,7 +4433,7 @@
   "10.1186/s12903-026-09915-x": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-16",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09915-x?error=cookies_not_supported&code=e1484a24-61b6-4425-93a7-dd2599993996",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09915-x?error=cookies_not_supported&code=ab938b8e-a2fa-4fce-b6f0-47331255a12b",
     "publisher_dates": [
       [
         "dc.date",
@@ -4506,7 +4462,7 @@
   "10.1186/s12903-026-09809-y": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-16",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09809-y?error=cookies_not_supported&code=eeb9cdf5-3a50-4549-aa93-367ef95140f5",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09809-y?error=cookies_not_supported&code=bf749ac3-dd9b-4cb7-abdf-0eec231f0738",
     "publisher_dates": [
       [
         "dc.date",
@@ -4533,46 +4489,24 @@
     ]
   },
   "10.1186/s12903-026-09866-3": {
-    "status": "publisher_date_match",
+    "status": "pubmed_date_match",
     "crossref_online_date": "2026-09-16",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09866-3?error=cookies_not_supported&code=58731308-b613-48a2-b490-225ea8118dfe",
-    "publisher_dates": [
-      [
-        "dc.date",
-        "2026-09-16"
+    "reason": "HTTP Error 502: Bad Gateway",
+    "pubmed": {
+      "status": "date_match",
+      "dates": [
+        {
+          "source": "ArticleDate:Electronic",
+          "date": "2026-09-16"
+        }
       ],
-      [
-        "prism.publicationdate",
-        "2026-09-16"
-      ],
-      [
-        "citation_publication_date",
-        "2026/12"
-      ],
-      [
-        "citation_online_date",
-        "2026/09/16"
-      ],
-      [
-        "citation_firstpage",
-        "1832"
-      ],
-      [
-        "datePublished",
-        "2026-09-16T00:00:00Z"
-      ]
-    ],
-    "evidence": [
-      [
-        "citation_online_date",
-        "2026/09/16"
-      ]
-    ]
+      "pmid": "42802229"
+    }
   },
   "10.1186/s12903-026-09784-4": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-16",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09784-4?error=cookies_not_supported&code=c3000eca-1a40-427d-8dc5-33856e119cc7",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09784-4?error=cookies_not_supported&code=25b0a513-886c-4c45-9c30-0381e0a2320b",
     "publisher_dates": [
       [
         "dc.date",
@@ -4609,7 +4543,7 @@
   "10.1186/s12903-026-09707-3": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-17",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09707-3?error=cookies_not_supported&code=747b559b-f8a9-4f0a-b3ee-cbe3e2cf0a82",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09707-3?error=cookies_not_supported&code=75c70242-a1d9-45c8-ac7b-1b27745e3648",
     "publisher_dates": [
       [
         "dc.date",
@@ -4638,7 +4572,7 @@
   "10.1186/s12903-026-09820-3": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-17",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09820-3?error=cookies_not_supported&code=283c9d86-692e-4bc6-99ce-131be2cc1fdf",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09820-3?error=cookies_not_supported&code=85300865-09ad-46d1-843a-b7b42a92af00",
     "publisher_dates": [
       [
         "dc.date",
@@ -4667,7 +4601,7 @@
   "10.1186/s12903-026-09863-6": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-17",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09863-6?error=cookies_not_supported&code=529b8a7b-a69f-4299-a199-b72607fde907",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09863-6?error=cookies_not_supported&code=407b8ea4-acf3-4e8d-9269-687682077c82",
     "publisher_dates": [
       [
         "dc.date",
@@ -4696,7 +4630,7 @@
   "10.1186/s12903-026-09886-z": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-17",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09886-z?error=cookies_not_supported&code=71ee1a27-3654-408a-a07f-71c36099d462",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09886-z?error=cookies_not_supported&code=ff569e0e-51c1-45d5-bca5-d1e5c53f905b",
     "publisher_dates": [
       [
         "dc.date",
@@ -4725,7 +4659,7 @@
   "10.1186/s12903-026-09905-z": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-17",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09905-z?error=cookies_not_supported&code=05f0a795-18ac-48f9-9a75-e8082c46a0d0",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09905-z?error=cookies_not_supported&code=9d1f1401-fa44-419c-b07a-f35be92dd8b6",
     "publisher_dates": [
       [
         "dc.date",
@@ -4754,7 +4688,7 @@
   "10.1186/s12903-026-09871-6": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-17",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09871-6?error=cookies_not_supported&code=f6389617-aaca-4660-ade5-413d3a855f14",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09871-6?error=cookies_not_supported&code=8483d0aa-45aa-4c92-973b-7cc7d4559ed4",
     "publisher_dates": [
       [
         "dc.date",
@@ -4783,7 +4717,7 @@
   "10.1186/s12903-026-09928-6": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-17",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09928-6?error=cookies_not_supported&code=4083b866-2e6f-4b2b-a1f8-dea89cd569db",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09928-6?error=cookies_not_supported&code=0291a4e1-1159-4ca9-b383-e3df897b0e6a",
     "publisher_dates": [
       [
         "dc.date",
@@ -4812,7 +4746,7 @@
   "10.1186/s12903-026-09858-3": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-18",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09858-3?error=cookies_not_supported&code=e8deff5b-6105-4412-9c92-89a34bade1ec",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09858-3?error=cookies_not_supported&code=d8bde91c-a47d-4488-8f42-287131ced4b3",
     "publisher_dates": [
       [
         "dc.date",
@@ -4841,7 +4775,7 @@
   "10.1186/s12903-026-09590-y": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-18",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09590-y?error=cookies_not_supported&code=6aa569ee-be52-41fc-905e-875c2ea9b10f",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09590-y?error=cookies_not_supported&code=c4d895f2-3eda-4070-aea2-23bcd1f935c2",
     "publisher_dates": [
       [
         "dc.date",
@@ -4870,7 +4804,7 @@
   "10.1186/s12903-026-09514-w": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-18",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09514-w?error=cookies_not_supported&code=431ae543-1c8f-49e0-bc9f-70fbc9a6b7fe",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09514-w?error=cookies_not_supported&code=820487a9-f0f1-4243-b3e2-12661f74aa48",
     "publisher_dates": [
       [
         "dc.date",
@@ -4907,7 +4841,7 @@
   "10.1186/s12903-026-09925-9": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-18",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09925-9?error=cookies_not_supported&code=a66c327e-9ee8-437d-a3b8-c1b87280dd8b",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09925-9?error=cookies_not_supported&code=9c784c07-89ac-4fdc-b470-4a93499ca265",
     "publisher_dates": [
       [
         "dc.date",
@@ -4936,7 +4870,7 @@
   "10.1186/s12903-026-09823-0": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-18",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09823-0?error=cookies_not_supported&code=8a9a19e9-87cd-4225-a4b9-9ec3d48749d9",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09823-0?error=cookies_not_supported&code=7afcaff9-d2e3-4545-8987-c8f2325b456a",
     "publisher_dates": [
       [
         "dc.date",
@@ -4965,7 +4899,7 @@
   "10.1186/s12903-026-09855-6": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-18",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09855-6?error=cookies_not_supported&code=0efeb1d6-b268-427e-a291-d34aa5d24574",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09855-6?error=cookies_not_supported&code=3700f2bb-c352-41b1-893a-8e08c6f3d53f",
     "publisher_dates": [
       [
         "dc.date",
@@ -4992,38 +4926,17 @@
     ]
   },
   "10.1186/s12903-026-09770-w": {
-    "status": "publisher_date_match",
+    "status": "unavailable",
     "crossref_online_date": "2026-09-18",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09770-w?error=cookies_not_supported&code=4d4c460c-8aa2-4175-b798-e33619d5d990",
-    "publisher_dates": [
-      [
-        "dc.date",
-        "2026-09-18"
-      ],
-      [
-        "prism.publicationdate",
-        "2026-09-18"
-      ],
-      [
-        "citation_online_date",
-        "2026/09/18"
-      ],
-      [
-        "datePublished",
-        "2026-09-18T00:00:00Z"
-      ]
-    ],
-    "evidence": [
-      [
-        "citation_online_date",
-        "2026/09/18"
-      ]
-    ]
+    "reason": "HTTP Error 502: Bad Gateway",
+    "pubmed": {
+      "status": "not_indexed"
+    }
   },
   "10.1186/s12903-026-09903-1": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-18",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09903-1?error=cookies_not_supported&code=3ee336e0-8339-460f-aeeb-e792346c40a7",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09903-1?error=cookies_not_supported&code=dcc435e0-e2e3-4b81-bc3d-18fa35268b88",
     "publisher_dates": [
       [
         "dc.date",
@@ -5060,7 +4973,7 @@
   "10.1186/s12903-026-09955-3": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-18",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09955-3?error=cookies_not_supported&code=173248ea-01fe-4d31-9946-c11ee2109798",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09955-3?error=cookies_not_supported&code=ecb7700b-3179-4142-96ea-ecbbd3d8b72e",
     "publisher_dates": [
       [
         "dc.date",
@@ -5089,7 +5002,7 @@
   "10.1186/s12903-026-09565-z": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-19",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09565-z?error=cookies_not_supported&code=e742855f-c2d2-4065-af33-9bba5d5ede82",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09565-z?error=cookies_not_supported&code=993b648a-418b-432e-924b-651cf8e4ff31",
     "publisher_dates": [
       [
         "dc.date",
@@ -5124,38 +5037,17 @@
     ]
   },
   "10.1186/s12903-026-09948-2": {
-    "status": "publisher_date_match",
+    "status": "unavailable",
     "crossref_online_date": "2026-09-19",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09948-2?error=cookies_not_supported&code=dc7056a5-0ca3-4474-b0ce-269d10949937",
-    "publisher_dates": [
-      [
-        "dc.date",
-        "2026-09-19"
-      ],
-      [
-        "prism.publicationdate",
-        "2026-09-19"
-      ],
-      [
-        "citation_online_date",
-        "2026/09/19"
-      ],
-      [
-        "datePublished",
-        "2026-09-19T00:00:00Z"
-      ]
-    ],
-    "evidence": [
-      [
-        "citation_online_date",
-        "2026/09/19"
-      ]
-    ]
+    "reason": "HTTP Error 502: Bad Gateway",
+    "pubmed": {
+      "status": "not_indexed"
+    }
   },
   "10.1186/s12903-026-09857-4": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-19",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09857-4?error=cookies_not_supported&code=9008ffd3-3bcb-485a-9de2-abe9043406fe",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09857-4?error=cookies_not_supported&code=35233c46-971b-403b-bb06-18453f74bd79",
     "publisher_dates": [
       [
         "dc.date",
@@ -5192,7 +5084,7 @@
   "10.1186/s12903-026-09799-x": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-19",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09799-x?error=cookies_not_supported&code=fb8bbca3-a5ab-4978-a030-6cb9af90d72d",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09799-x?error=cookies_not_supported&code=4209a672-3b33-4f06-ab2d-6475bb59c5ef",
     "publisher_dates": [
       [
         "dc.date",
@@ -5221,7 +5113,7 @@
   "10.1186/s12903-026-09818-x": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-19",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09818-x?error=cookies_not_supported&code=6fb8fc3c-bf76-45ff-b89b-2b556aaad9dc",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09818-x?error=cookies_not_supported&code=270593e7-c199-441d-8022-acecfdb7aea3",
     "publisher_dates": [
       [
         "dc.date",
@@ -5250,7 +5142,7 @@
   "10.1186/s12903-026-09736-y": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-19",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09736-y?error=cookies_not_supported&code=02981f2b-b4eb-4bff-a36b-1be009c8c000",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09736-y?error=cookies_not_supported&code=4154da4b-4f2b-4394-b07a-4158c4606904",
     "publisher_dates": [
       [
         "dc.date",
@@ -5279,7 +5171,7 @@
   "10.1186/s12903-026-09052-5": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-20",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09052-5?error=cookies_not_supported&code=17130adb-6261-4259-9476-ff65103c211f",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09052-5?error=cookies_not_supported&code=4591c69d-0f9f-4c2c-ad33-d0f49c27bbe7",
     "publisher_dates": [
       [
         "dc.date",
@@ -5316,7 +5208,7 @@
   "10.1186/s12903-026-09943-7": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-21",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09943-7?error=cookies_not_supported&code=a11083c6-7915-426a-9dde-0ae790dc589f",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09943-7?error=cookies_not_supported&code=796bf3e0-944e-47f6-b419-812048ed9960",
     "publisher_dates": [
       [
         "dc.date",
@@ -5345,7 +5237,7 @@
   "10.1186/s12903-026-09945-5": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-21",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09945-5?error=cookies_not_supported&code=b1995f1b-8193-4d1d-9686-2a1eb37099eb",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09945-5?error=cookies_not_supported&code=27f1e5fb-6553-40f6-865e-9b09bbe215d1",
     "publisher_dates": [
       [
         "dc.date",
@@ -5374,7 +5266,7 @@
   "10.1186/s12903-026-09937-5": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-21",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09937-5?error=cookies_not_supported&code=0ec26dd8-c0e8-4a64-82c9-07b509f98f15",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09937-5?error=cookies_not_supported&code=ccd7860c-aef5-409f-b46c-cbfb04c6ea62",
     "publisher_dates": [
       [
         "dc.date",
@@ -5403,7 +5295,7 @@
   "10.1186/s12903-026-09875-2": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-21",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09875-2?error=cookies_not_supported&code=c77f68e8-c05e-489b-9f4b-6b72ed391a58",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09875-2?error=cookies_not_supported&code=24f5a841-c5f2-46c1-8d75-c2430fd200e7",
     "publisher_dates": [
       [
         "dc.date",
@@ -5440,7 +5332,7 @@
   "10.1186/s12903-026-09931-x": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-21",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09931-x?error=cookies_not_supported&code=b50edde7-2e46-4bbc-ab5a-dc267806b611",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09931-x?error=cookies_not_supported&code=8d4c0304-8306-4b65-a81d-c8f7c047045c",
     "publisher_dates": [
       [
         "dc.date",
@@ -5469,7 +5361,7 @@
   "10.1186/s12903-026-09318-y": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-21",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09318-y?error=cookies_not_supported&code=6d7ac744-1ee9-4685-941f-7c25ef359a59",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09318-y?error=cookies_not_supported&code=d4f0bdca-d474-4944-ae6e-61bf44a2ed54",
     "publisher_dates": [
       [
         "dc.date",
@@ -5506,7 +5398,7 @@
   "10.1186/s12903-026-09972-2": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-21",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09972-2?error=cookies_not_supported&code=19a930ca-7281-4836-81bb-d96cb8615c67",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09972-2?error=cookies_not_supported&code=a83d9c6d-4260-470f-8f2a-b5d5cffc8f4b",
     "publisher_dates": [
       [
         "dc.date",
@@ -5535,7 +5427,7 @@
   "10.1186/s12903-026-09810-5": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-21",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09810-5?error=cookies_not_supported&code=ac1f1011-9c42-45d4-9015-076d2c8223a7",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09810-5?error=cookies_not_supported&code=35bbe4b4-afab-4ace-8d60-69ecc70f3515",
     "publisher_dates": [
       [
         "dc.date",
@@ -5572,7 +5464,7 @@
   "10.1186/s12903-026-09965-1": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-21",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09965-1?error=cookies_not_supported&code=17dba5ad-53e7-473d-aa39-3f6ae1c37780",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09965-1?error=cookies_not_supported&code=c1435432-81fa-4f42-b70a-82ee5adfa371",
     "publisher_dates": [
       [
         "dc.date",
@@ -5601,7 +5493,7 @@
   "10.1186/s12903-026-09877-0": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-21",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09877-0?error=cookies_not_supported&code=3589425b-b3e6-4d36-9d8d-7509c2c043b4",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09877-0?error=cookies_not_supported&code=7fb534df-65fe-49bb-9a5a-ff64d89e63b0",
     "publisher_dates": [
       [
         "dc.date",
@@ -5630,7 +5522,7 @@
   "10.1186/s12903-026-09918-8": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-21",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09918-8?error=cookies_not_supported&code=71312526-4312-4a64-8629-982b74187388",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09918-8?error=cookies_not_supported&code=8c3e2d59-2508-4e5e-911e-7a32eaeda975",
     "publisher_dates": [
       [
         "dc.date",
@@ -5659,7 +5551,7 @@
   "10.1186/s12903-026-09929-5": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-21",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09929-5?error=cookies_not_supported&code=8a5a0a13-b0db-4ffe-b235-b99ac748c0f4",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09929-5?error=cookies_not_supported&code=b8df4070-9764-443e-85c5-0f83909fd780",
     "publisher_dates": [
       [
         "dc.date",
@@ -5688,7 +5580,7 @@
   "10.1186/s12903-026-09978-w": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-22",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09978-w?error=cookies_not_supported&code=ab96c21f-eb95-4be5-a539-6261923a83c9",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09978-w?error=cookies_not_supported&code=2be17092-c603-416e-a9d6-c7c567e8be92",
     "publisher_dates": [
       [
         "dc.date",
@@ -5717,7 +5609,7 @@
   "10.1186/s12903-026-09962-4": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-22",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09962-4?error=cookies_not_supported&code=9982f53b-7dbd-4e88-b57e-ce01e737ab75",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09962-4?error=cookies_not_supported&code=cf66c87b-ecc5-4326-bab9-aa34c7901b6a",
     "publisher_dates": [
       [
         "dc.date",
@@ -5746,7 +5638,7 @@
   "10.1186/s12903-026-09935-7": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-22",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09935-7?error=cookies_not_supported&code=08651f19-a3a9-4d4e-b77f-c5f0c8b1f16e",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09935-7?error=cookies_not_supported&code=6c938c9b-6323-4233-a2c5-78ab27f49f16",
     "publisher_dates": [
       [
         "dc.date",
@@ -5775,7 +5667,7 @@
   "10.1186/s12903-026-09893-0": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-22",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09893-0?error=cookies_not_supported&code=5e3a292b-5caf-47ef-8147-7b2ac0c4af8f",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09893-0?error=cookies_not_supported&code=ffdb980c-9493-4071-be21-0a22cb9b330d",
     "publisher_dates": [
       [
         "dc.date",
@@ -5810,67 +5702,25 @@
     ]
   },
   "10.1186/s12903-026-09881-4": {
-    "status": "publisher_date_match",
+    "status": "unavailable",
     "crossref_online_date": "2026-09-22",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09881-4?error=cookies_not_supported&code=42e0caaa-169f-4163-8a4f-e3be7e780248",
-    "publisher_dates": [
-      [
-        "dc.date",
-        "2026-09-22"
-      ],
-      [
-        "prism.publicationdate",
-        "2026-09-22"
-      ],
-      [
-        "citation_online_date",
-        "2026/09/22"
-      ],
-      [
-        "datePublished",
-        "2026-09-22T00:00:00Z"
-      ]
-    ],
-    "evidence": [
-      [
-        "citation_online_date",
-        "2026/09/22"
-      ]
-    ]
+    "reason": "HTTP Error 502: Bad Gateway",
+    "pubmed": {
+      "status": "not_indexed"
+    }
   },
   "10.1186/s12903-026-09887-y": {
-    "status": "publisher_date_match",
+    "status": "unavailable",
     "crossref_online_date": "2026-09-22",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09887-y?error=cookies_not_supported&code=40538be0-2ec8-4228-b72a-d89a849160de",
-    "publisher_dates": [
-      [
-        "dc.date",
-        "2026-09-22"
-      ],
-      [
-        "prism.publicationdate",
-        "2026-09-22"
-      ],
-      [
-        "citation_online_date",
-        "2026/09/22"
-      ],
-      [
-        "datePublished",
-        "2026-09-22T00:00:00Z"
-      ]
-    ],
-    "evidence": [
-      [
-        "citation_online_date",
-        "2026/09/22"
-      ]
-    ]
+    "reason": "HTTP Error 502: Bad Gateway",
+    "pubmed": {
+      "status": "not_indexed"
+    }
   },
   "10.1186/s12903-026-09909-9": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-22",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09909-9?error=cookies_not_supported&code=bb0dd420-3f3f-41dc-a27c-ffd3f0185717",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09909-9?error=cookies_not_supported&code=80542a36-632d-45e0-8bc9-883ccb7bf910",
     "publisher_dates": [
       [
         "dc.date",
@@ -5899,7 +5749,7 @@
   "10.1186/s12903-026-09415-y": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-22",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09415-y?error=cookies_not_supported&code=049e6df7-ad97-488a-97da-552f228132d4",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09415-y?error=cookies_not_supported&code=5518b72a-99b9-44cc-a02f-64133060ac66",
     "publisher_dates": [
       [
         "dc.date",
@@ -5934,46 +5784,46 @@
     ]
   },
   "10.1186/s12903-026-09836-9": {
-    "status": "publisher_date_match",
-    "crossref_online_date": "2026-09-22",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09836-9?error=cookies_not_supported&code=12abf1a8-5c8b-4773-aebe-594d1c8d56bb",
-    "publisher_dates": [
-      [
-        "dc.date",
-        "2026-09-22"
-      ],
-      [
-        "prism.publicationdate",
-        "2026-09-22"
-      ],
-      [
-        "citation_online_date",
-        "2026/09/22"
-      ],
-      [
-        "datePublished",
-        "2026-09-22T00:00:00Z"
-      ]
-    ],
-    "evidence": [
-      [
-        "citation_online_date",
-        "2026/09/22"
-      ]
-    ]
-  },
-  "10.1186/s12903-026-09971-3": {
     "status": "unavailable",
-    "crossref_online_date": "2026-09-23",
+    "crossref_online_date": "2026-09-22",
     "reason": "HTTP Error 502: Bad Gateway",
     "pubmed": {
       "status": "not_indexed"
     }
   },
+  "10.1186/s12903-026-09971-3": {
+    "status": "publisher_date_match",
+    "crossref_online_date": "2026-09-23",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09971-3?error=cookies_not_supported&code=254d9132-68c8-4b80-abf3-cc57652c9663",
+    "publisher_dates": [
+      [
+        "dc.date",
+        "2026-09-23"
+      ],
+      [
+        "prism.publicationdate",
+        "2026-09-23"
+      ],
+      [
+        "citation_online_date",
+        "2026/09/23"
+      ],
+      [
+        "datePublished",
+        "2026-09-23T00:00:00Z"
+      ]
+    ],
+    "evidence": [
+      [
+        "citation_online_date",
+        "2026/09/23"
+      ]
+    ]
+  },
   "10.1186/s12903-026-09930-y": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-23",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09930-y?error=cookies_not_supported&code=506f868a-2108-47f1-a063-a9d7df1acba7",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09930-y?error=cookies_not_supported&code=25b92004-8013-478a-8bf9-4a3b539e433b",
     "publisher_dates": [
       [
         "dc.date",
@@ -6002,7 +5852,7 @@
   "10.1186/s12903-026-09944-6": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-23",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09944-6?error=cookies_not_supported&code=624d5131-b93e-4dac-b5f1-c27a87fb9b48",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09944-6?error=cookies_not_supported&code=3fb5e0e4-2170-4959-9f34-7521bfcf0aa6",
     "publisher_dates": [
       [
         "dc.date",
@@ -6029,33 +5879,12 @@
     ]
   },
   "10.1186/s12903-026-09922-y": {
-    "status": "publisher_date_match",
+    "status": "unavailable",
     "crossref_online_date": "2026-09-23",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09922-y?error=cookies_not_supported&code=5065e6dd-d738-4d6f-a220-cf43d8f88a51",
-    "publisher_dates": [
-      [
-        "dc.date",
-        "2026-09-23"
-      ],
-      [
-        "prism.publicationdate",
-        "2026-09-23"
-      ],
-      [
-        "citation_online_date",
-        "2026/09/23"
-      ],
-      [
-        "datePublished",
-        "2026-09-23T00:00:00Z"
-      ]
-    ],
-    "evidence": [
-      [
-        "citation_online_date",
-        "2026/09/23"
-      ]
-    ]
+    "reason": "HTTP Error 502: Bad Gateway",
+    "pubmed": {
+      "status": "not_indexed"
+    }
   },
   "10.1186/s12903-026-09984-y": {
     "status": "unavailable",
@@ -6068,7 +5897,7 @@
   "10.1186/s12903-026-09954-4": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-23",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09954-4?error=cookies_not_supported&code=b8d9f201-0d04-498c-b762-5a03c73c05c1",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09954-4?error=cookies_not_supported&code=6a5a01bb-2bec-47c1-a7ae-39a4f2f72469",
     "publisher_dates": [
       [
         "dc.date",
@@ -6097,7 +5926,7 @@
   "10.1186/s12903-026-09921-z": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-23",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09921-z?error=cookies_not_supported&code=dd7621f0-cb4d-4b09-a5d2-6d3ffe549c6e",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09921-z?error=cookies_not_supported&code=f47ae5c5-aac4-46dc-9798-80050df9c9fb",
     "publisher_dates": [
       [
         "dc.date",
@@ -6126,7 +5955,7 @@
   "10.1186/s12903-026-09856-5": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-23",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09856-5?error=cookies_not_supported&code=30d23433-54d1-4ba7-b07d-d460749c13d1",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09856-5?error=cookies_not_supported&code=e7a2a3fe-301f-433d-937c-d442a628a588",
     "publisher_dates": [
       [
         "dc.date",
@@ -6155,7 +5984,7 @@
   "10.1186/s12903-026-09549-z": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-23",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09549-z?error=cookies_not_supported&code=a53d6a54-f49c-4e1c-8ffa-11b1c166ad58",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09549-z?error=cookies_not_supported&code=5ed70e32-f845-4604-b6c7-e081dadaf5e0",
     "publisher_dates": [
       [
         "dc.date",
@@ -6192,7 +6021,7 @@
   "10.1186/s12903-026-09957-1": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-23",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09957-1?error=cookies_not_supported&code=18baeba0-102a-4f3b-8587-863566f82d5d",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09957-1?error=cookies_not_supported&code=1739460e-4a82-4b02-9e8f-3cc0e651e1b7",
     "publisher_dates": [
       [
         "dc.date",
@@ -6221,7 +6050,7 @@
   "10.1186/s12903-026-09907-x": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-23",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09907-x?error=cookies_not_supported&code=6dac3e43-1d3e-42f9-9a9e-5babdc69e604",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09907-x?error=cookies_not_supported&code=41e0ddfd-e1aa-450e-b53d-5316705b406c",
     "publisher_dates": [
       [
         "dc.date",
@@ -6250,7 +6079,7 @@
   "10.1186/s12903-026-09898-9": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-23",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09898-9?error=cookies_not_supported&code=f8dad62c-8bdc-419a-a5d2-cec28e6bc671",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09898-9?error=cookies_not_supported&code=50a767c8-69cc-4757-a05e-de933eca84cb",
     "publisher_dates": [
       [
         "dc.date",
@@ -6279,7 +6108,7 @@
   "10.1186/s12903-026-10000-6": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-24",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-10000-6?error=cookies_not_supported&code=75726da0-e276-499d-ac56-4a93dd61bae1",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-10000-6?error=cookies_not_supported&code=e9270369-a05d-4a32-beba-aeb1b88db472",
     "publisher_dates": [
       [
         "dc.date",
@@ -6308,7 +6137,7 @@
   "10.1186/s12903-026-09985-x": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-24",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09985-x?error=cookies_not_supported&code=8007a629-f3fc-4465-becd-c0725b2f6cd3",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09985-x?error=cookies_not_supported&code=6b105157-cfee-4b5a-a7ab-21ba9eda16ad",
     "publisher_dates": [
       [
         "dc.date",
@@ -6337,7 +6166,7 @@
   "10.1186/s12903-026-09999-5": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-24",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09999-5?error=cookies_not_supported&code=724c8b07-e782-4114-802e-5290e582f29e",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09999-5?error=cookies_not_supported&code=5b588c48-7ede-40c8-9457-4d2556215fd6",
     "publisher_dates": [
       [
         "dc.date",
@@ -6366,7 +6195,7 @@
   "10.1186/s12903-026-09911-1": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-24",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09911-1?error=cookies_not_supported&code=073acbd3-b9b8-4d2f-bf58-b3968d1f3b1f",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09911-1?error=cookies_not_supported&code=458b0877-a521-4703-b5eb-ea02a5693c27",
     "publisher_dates": [
       [
         "dc.date",
@@ -6395,7 +6224,7 @@
   "10.1186/s12903-026-09963-3": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-24",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09963-3?error=cookies_not_supported&code=21ec937a-b842-4a8f-9ab6-411dedfbc77d",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09963-3?error=cookies_not_supported&code=e61a3195-1646-49ff-8614-7fbfb7d40eb6",
     "publisher_dates": [
       [
         "dc.date",
@@ -6424,7 +6253,7 @@
   "10.1186/s12903-026-09838-7": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-24",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09838-7?error=cookies_not_supported&code=c75f2e30-ccd2-4334-89c8-4b9ec53013fc",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09838-7?error=cookies_not_supported&code=a18de8da-d396-4d8f-998e-c66f5716788e",
     "publisher_dates": [
       [
         "dc.date",
@@ -6453,7 +6282,7 @@
   "10.1186/s12903-026-09941-9": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-24",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09941-9?error=cookies_not_supported&code=81a90206-ad61-44a0-bbf5-e62b907a0188",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09941-9?error=cookies_not_supported&code=06440647-346c-4bd2-adfc-f5c76c2d0a6f",
     "publisher_dates": [
       [
         "dc.date",
@@ -6482,7 +6311,7 @@
   "10.1186/s12903-026-09970-4": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-24",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09970-4?error=cookies_not_supported&code=9597feac-5576-4ad0-8cc4-889aa72ba123",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09970-4?error=cookies_not_supported&code=9bcd0ee2-ae6d-473a-9389-93381ed1e985",
     "publisher_dates": [
       [
         "dc.date",
@@ -6511,7 +6340,7 @@
   "10.1186/s12903-026-09951-7": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-24",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09951-7?error=cookies_not_supported&code=dc408b32-0117-4f03-8d08-33d1020c9892",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09951-7?error=cookies_not_supported&code=49c1cb4f-ff0a-4aa6-98c6-494af9bb596c",
     "publisher_dates": [
       [
         "dc.date",
@@ -6540,7 +6369,7 @@
   "10.1186/s12903-026-09969-x": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-25",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09969-x?error=cookies_not_supported&code=a6887c23-b963-40ea-a63b-578a5bb60e49",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09969-x?error=cookies_not_supported&code=113fb800-5500-4be2-9057-d4df6e9d6134",
     "publisher_dates": [
       [
         "dc.date",
@@ -6577,7 +6406,7 @@
   "10.1186/s12903-026-10011-3": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-25",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-10011-3?error=cookies_not_supported&code=8eaaa706-a184-475d-81b7-b05c4df65720",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-10011-3?error=cookies_not_supported&code=1b2cff95-0ca8-4c67-9639-973df076e6a0",
     "publisher_dates": [
       [
         "dc.date",
@@ -6606,7 +6435,7 @@
   "10.1186/s12903-026-10026-w": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-25",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-10026-w?error=cookies_not_supported&code=1af0fffb-d486-4649-b5fb-26c376837962",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-10026-w?error=cookies_not_supported&code=3ec0457e-c5d3-4c80-806f-7880ef28e1d8",
     "publisher_dates": [
       [
         "dc.date",
@@ -6635,7 +6464,7 @@
   "10.1186/s12903-026-09932-w": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-25",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09932-w?error=cookies_not_supported&code=80bbeeb5-eb74-463a-b6a7-38bd9a74511b",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09932-w?error=cookies_not_supported&code=da4fa697-9f49-4d61-b74c-861112f1c300",
     "publisher_dates": [
       [
         "dc.date",
@@ -6664,7 +6493,7 @@
   "10.1186/s12903-026-10005-1": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-25",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-10005-1?error=cookies_not_supported&code=9ad6516a-477a-4066-95f0-ebd0d7170909",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-10005-1?error=cookies_not_supported&code=eea93488-9ad3-48cd-9c7b-2fc95fe31dbe",
     "publisher_dates": [
       [
         "dc.date",
@@ -6691,38 +6520,17 @@
     ]
   },
   "10.1186/s12903-026-09933-9": {
-    "status": "publisher_date_match",
+    "status": "unavailable",
     "crossref_online_date": "2026-09-25",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09933-9?error=cookies_not_supported&code=395e8196-3ae4-44bd-b407-939c5af9adaf",
-    "publisher_dates": [
-      [
-        "dc.date",
-        "2026-09-25"
-      ],
-      [
-        "prism.publicationdate",
-        "2026-09-25"
-      ],
-      [
-        "citation_online_date",
-        "2026/09/25"
-      ],
-      [
-        "datePublished",
-        "2026-09-25T00:00:00Z"
-      ]
-    ],
-    "evidence": [
-      [
-        "citation_online_date",
-        "2026/09/25"
-      ]
-    ]
+    "reason": "HTTP Error 502: Bad Gateway",
+    "pubmed": {
+      "status": "not_indexed"
+    }
   },
   "10.1186/s12903-026-09816-z": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-25",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09816-z?error=cookies_not_supported&code=287e5fc9-fda7-4279-a28b-ddf7f0605cbc",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09816-z?error=cookies_not_supported&code=17619c73-0810-4b37-92de-de7a51adcd84",
     "publisher_dates": [
       [
         "dc.date",
@@ -6759,7 +6567,7 @@
   "10.1186/s12903-026-09974-0": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-25",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09974-0?error=cookies_not_supported&code=31dce47a-ce59-4871-8608-796d304748ae",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09974-0?error=cookies_not_supported&code=3018acc4-8e98-4e1c-b48b-eaab20711e7b",
     "publisher_dates": [
       [
         "dc.date",
@@ -6788,7 +6596,7 @@
   "10.1186/s12903-026-10027-9": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-25",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-10027-9?error=cookies_not_supported&code=630bfe64-f404-4594-8563-4b153fa4268f",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-10027-9?error=cookies_not_supported&code=968c7837-a07d-4a0b-99df-87269db50c3b",
     "publisher_dates": [
       [
         "dc.date",
@@ -6817,7 +6625,7 @@
   "10.1186/s12903-026-10006-0": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-25",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-10006-0?error=cookies_not_supported&code=c97c6fea-31d7-4042-81fd-8f68a1010c6b",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-10006-0?error=cookies_not_supported&code=3bed2197-a51c-4637-9622-a50267bdc196",
     "publisher_dates": [
       [
         "dc.date",
@@ -6854,7 +6662,7 @@
   "10.1186/s12903-026-10008-y": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-25",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-10008-y?error=cookies_not_supported&code=dcbf4b4c-6d83-4ae9-8e56-3c536e6d303f",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-10008-y?error=cookies_not_supported&code=72a595ba-6609-469b-a6c9-27318f84a205",
     "publisher_dates": [
       [
         "dc.date",
@@ -6883,7 +6691,7 @@
   "10.1186/s12903-026-09484-z": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-25",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09484-z?error=cookies_not_supported&code=605084ec-e928-4add-a5c3-a2b3331fdff8",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09484-z?error=cookies_not_supported&code=d4dc7902-4473-4fa3-a446-e09c037822a7",
     "publisher_dates": [
       [
         "dc.date",
@@ -6912,7 +6720,7 @@
   "10.1186/s12903-026-09993-x": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-25",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09993-x?error=cookies_not_supported&code=31517f7b-5750-43a3-9de9-d95409498a09",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09993-x?error=cookies_not_supported&code=a6f704bb-2505-496e-9eb8-d23b2ee89c50",
     "publisher_dates": [
       [
         "dc.date",
@@ -6939,38 +6747,17 @@
     ]
   },
   "10.1186/s12903-026-10021-1": {
-    "status": "publisher_date_match",
+    "status": "unavailable",
     "crossref_online_date": "2026-09-25",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-10021-1?error=cookies_not_supported&code=127209dd-61e4-4902-94a7-082da0ce8049",
-    "publisher_dates": [
-      [
-        "dc.date",
-        "2026-09-25"
-      ],
-      [
-        "prism.publicationdate",
-        "2026-09-25"
-      ],
-      [
-        "citation_online_date",
-        "2026/09/25"
-      ],
-      [
-        "datePublished",
-        "2026-09-25T00:00:00Z"
-      ]
-    ],
-    "evidence": [
-      [
-        "citation_online_date",
-        "2026/09/25"
-      ]
-    ]
+    "reason": "HTTP Error 502: Bad Gateway",
+    "pubmed": {
+      "status": "not_indexed"
+    }
   },
   "10.1186/s12903-026-09938-4": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-25",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09938-4?error=cookies_not_supported&code=9afec07e-194b-40bf-9de6-df213aae9b06",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09938-4?error=cookies_not_supported&code=d5f788f2-2063-4682-afb3-95fb8caba2c8",
     "publisher_dates": [
       [
         "dc.date",
@@ -6997,38 +6784,17 @@
     ]
   },
   "10.1186/s12903-026-10009-x": {
-    "status": "publisher_date_match",
+    "status": "unavailable",
     "crossref_online_date": "2026-09-25",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-10009-x?error=cookies_not_supported&code=9df5ab18-6177-44cd-9b4f-dbbbbccf2e58",
-    "publisher_dates": [
-      [
-        "dc.date",
-        "2026-09-25"
-      ],
-      [
-        "prism.publicationdate",
-        "2026-09-25"
-      ],
-      [
-        "citation_online_date",
-        "2026/09/25"
-      ],
-      [
-        "datePublished",
-        "2026-09-25T00:00:00Z"
-      ]
-    ],
-    "evidence": [
-      [
-        "citation_online_date",
-        "2026/09/25"
-      ]
-    ]
+    "reason": "HTTP Error 502: Bad Gateway",
+    "pubmed": {
+      "status": "not_indexed"
+    }
   },
   "10.1186/s12903-026-09988-8": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-25",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09988-8?error=cookies_not_supported&code=70d8d8df-f8c8-4abe-8029-cc0fcd6a1e4b",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09988-8?error=cookies_not_supported&code=2243c4a9-b947-470b-abf5-14548db9017c",
     "publisher_dates": [
       [
         "dc.date",
@@ -7057,7 +6823,7 @@
   "10.1186/s12903-026-09912-0": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-25",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09912-0?error=cookies_not_supported&code=4e47682f-dcb4-4318-877d-b26a32d0196d",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09912-0?error=cookies_not_supported&code=ec1f8c5c-1bdc-41ae-8435-1eee5a7752a0",
     "publisher_dates": [
       [
         "dc.date",
@@ -7086,7 +6852,7 @@
   "10.1186/s12903-026-09910-2": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-25",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09910-2?error=cookies_not_supported&code=bd9997f2-49fc-4ab5-94b5-d0ae228a672c",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09910-2?error=cookies_not_supported&code=e73a0e0c-e1b8-4cbb-8a26-9bacc2303849",
     "publisher_dates": [
       [
         "dc.date",
@@ -7115,7 +6881,7 @@
   "10.1186/s12903-026-09896-x": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-25",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09896-x?error=cookies_not_supported&code=11b93ecd-35c8-4519-9caa-1188d30378ca",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09896-x?error=cookies_not_supported&code=d9a01229-5874-4eba-b577-d2ba07cc915d",
     "publisher_dates": [
       [
         "dc.date",
@@ -7144,7 +6910,7 @@
   "10.1186/s12903-026-09790-6": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-26",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09790-6?error=cookies_not_supported&code=f40942ec-7ef1-45cb-8228-6eff27c56ae7",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09790-6?error=cookies_not_supported&code=896432d9-ea09-45f0-bed8-3318ed43d0d1",
     "publisher_dates": [
       [
         "dc.date",
@@ -7181,7 +6947,7 @@
   "10.1186/s12903-026-10018-w": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-26",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-10018-w?error=cookies_not_supported&code=8430779e-c7ce-4d71-9a45-3b858c1798ba",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-10018-w?error=cookies_not_supported&code=f1c1d397-cf15-45dd-82c5-a8b77b1f9c90",
     "publisher_dates": [
       [
         "dc.date",
@@ -7210,7 +6976,7 @@
   "10.1186/s12903-026-10045-7": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-26",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-10045-7?error=cookies_not_supported&code=f82277be-3619-42a4-9459-67a04592b8af",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-10045-7?error=cookies_not_supported&code=8301fae4-a13b-48c7-8dd0-1be6f2436e18",
     "publisher_dates": [
       [
         "dc.date",
@@ -7237,17 +7003,38 @@
     ]
   },
   "10.1186/s12903-026-09853-8": {
-    "status": "unavailable",
+    "status": "publisher_date_match",
     "crossref_online_date": "2026-09-26",
-    "reason": "HTTP Error 502: Bad Gateway",
-    "pubmed": {
-      "status": "not_indexed"
-    }
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09853-8?error=cookies_not_supported&code=0be37f86-aedd-4255-98e5-77c1d332b7fc",
+    "publisher_dates": [
+      [
+        "dc.date",
+        "2026-09-26"
+      ],
+      [
+        "prism.publicationdate",
+        "2026-09-26"
+      ],
+      [
+        "citation_online_date",
+        "2026/09/26"
+      ],
+      [
+        "datePublished",
+        "2026-09-26T00:00:00Z"
+      ]
+    ],
+    "evidence": [
+      [
+        "citation_online_date",
+        "2026/09/26"
+      ]
+    ]
   },
   "10.1186/s12903-026-10028-8": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-26",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-10028-8?error=cookies_not_supported&code=cea2be64-b032-482b-9346-f334da536277",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-10028-8?error=cookies_not_supported&code=1d573866-a7b6-42bf-9939-e9a635fab31c",
     "publisher_dates": [
       [
         "dc.date",
@@ -7274,24 +7061,46 @@
     ]
   },
   "10.1186/s12903-026-09953-5": {
-    "status": "pubmed_date_match",
+    "status": "publisher_date_match",
     "crossref_online_date": "2026-09-26",
-    "reason": "HTTP Error 502: Bad Gateway",
-    "pubmed": {
-      "status": "date_match",
-      "dates": [
-        {
-          "source": "ArticleDate:Electronic",
-          "date": "2026-09-26"
-        }
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09953-5?error=cookies_not_supported&code=22b7e9fd-3903-4adc-938c-6d6b4bb990e6",
+    "publisher_dates": [
+      [
+        "dc.date",
+        "2026-09-26"
       ],
-      "pmid": "42816859"
-    }
+      [
+        "prism.publicationdate",
+        "2026-09-26"
+      ],
+      [
+        "citation_publication_date",
+        "2026/12"
+      ],
+      [
+        "citation_online_date",
+        "2026/09/26"
+      ],
+      [
+        "citation_firstpage",
+        "1876"
+      ],
+      [
+        "datePublished",
+        "2026-09-26T00:00:00Z"
+      ]
+    ],
+    "evidence": [
+      [
+        "citation_online_date",
+        "2026/09/26"
+      ]
+    ]
   },
   "10.1186/s12903-026-09996-8": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-26",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09996-8?error=cookies_not_supported&code=540b9014-baae-4662-bfe1-2d34432c97d5",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09996-8?error=cookies_not_supported&code=474f295f-a3a3-4767-8492-ccc7cf7555d5",
     "publisher_dates": [
       [
         "dc.date",
@@ -7320,7 +7129,7 @@
   "10.1186/s12903-026-09509-7": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-26",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09509-7?error=cookies_not_supported&code=da94996d-8f91-4a5e-9bd3-a4c9255ffc6d",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09509-7?error=cookies_not_supported&code=e47f4bcc-65bd-46a2-bbbc-d79d207421bc",
     "publisher_dates": [
       [
         "dc.date",
@@ -7349,7 +7158,7 @@
   "10.1186/s12903-026-10039-5": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-26",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-10039-5?error=cookies_not_supported&code=43c2becd-4c6e-482a-af82-7264ae3e3e13",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-10039-5?error=cookies_not_supported&code=ca8b6b8c-2c38-468a-8b7c-b7bafe1d70b6",
     "publisher_dates": [
       [
         "dc.date",
@@ -7376,17 +7185,38 @@
     ]
   },
   "10.1186/s12903-026-10022-0": {
-    "status": "unavailable",
+    "status": "publisher_date_match",
     "crossref_online_date": "2026-09-26",
-    "reason": "HTTP Error 502: Bad Gateway",
-    "pubmed": {
-      "status": "not_indexed"
-    }
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-10022-0?error=cookies_not_supported&code=7deab3e3-cd53-49f6-91b6-abbefee14397",
+    "publisher_dates": [
+      [
+        "dc.date",
+        "2026-09-26"
+      ],
+      [
+        "prism.publicationdate",
+        "2026-09-26"
+      ],
+      [
+        "citation_online_date",
+        "2026/09/26"
+      ],
+      [
+        "datePublished",
+        "2026-09-26T00:00:00Z"
+      ]
+    ],
+    "evidence": [
+      [
+        "citation_online_date",
+        "2026/09/26"
+      ]
+    ]
   },
   "10.1186/s12903-026-09958-0": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-26",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09958-0?error=cookies_not_supported&code=d5d7d1e3-6026-45c6-b760-507702b0759a",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09958-0?error=cookies_not_supported&code=f729a04a-22f8-4d31-b2bd-ada2e0008c6a",
     "publisher_dates": [
       [
         "dc.date",
@@ -7415,7 +7245,7 @@
   "10.1186/s12903-026-10012-2": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-28",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-10012-2?error=cookies_not_supported&code=ab398f66-9bbc-4753-a1bc-ab100243cdd8",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-10012-2?error=cookies_not_supported&code=6a393c17-75a8-451d-85ee-956268d5f229",
     "publisher_dates": [
       [
         "dc.date",
@@ -7444,7 +7274,7 @@
   "10.1186/s12903-026-09961-5": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-28",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09961-5?error=cookies_not_supported&code=d4bceb43-f019-4311-9abc-9dcaec360d7c",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09961-5?error=cookies_not_supported&code=e7eac034-1f3c-40da-80b7-368038d49728",
     "publisher_dates": [
       [
         "dc.date",
@@ -7473,7 +7303,7 @@
   "10.1186/s12903-026-10002-4": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-28",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-10002-4?error=cookies_not_supported&code=01340102-add4-4999-a4bd-40ccd8a8db95",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-10002-4?error=cookies_not_supported&code=258e6278-c406-40da-9bee-da999ee2afb0",
     "publisher_dates": [
       [
         "dc.date",
@@ -7510,7 +7340,7 @@
   "10.1186/s12903-026-10016-y": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-28",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-10016-y?error=cookies_not_supported&code=d874bb64-8703-4850-aa5a-9a72b9590aa5",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-10016-y?error=cookies_not_supported&code=88f49963-e459-492b-9506-1a8eba869daf",
     "publisher_dates": [
       [
         "dc.date",
@@ -7539,7 +7369,7 @@
   "10.1186/s12903-026-10037-7": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-28",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-10037-7?error=cookies_not_supported&code=ad2e11b5-414b-45fa-8ce9-9c08cc3d3966",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-10037-7?error=cookies_not_supported&code=e8fb02ac-8741-4b16-837e-b91f8c4cf74e",
     "publisher_dates": [
       [
         "dc.date",
@@ -7566,17 +7396,38 @@
     ]
   },
   "10.1186/s12903-026-09949-1": {
-    "status": "unavailable",
+    "status": "publisher_date_match",
     "crossref_online_date": "2026-09-28",
-    "reason": "HTTP Error 502: Bad Gateway",
-    "pubmed": {
-      "status": "not_indexed"
-    }
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09949-1?error=cookies_not_supported&code=16baafdf-81c6-4ad6-a4b6-37f7c6c256d6",
+    "publisher_dates": [
+      [
+        "dc.date",
+        "2026-09-28"
+      ],
+      [
+        "prism.publicationdate",
+        "2026-09-28"
+      ],
+      [
+        "citation_online_date",
+        "2026/09/28"
+      ],
+      [
+        "datePublished",
+        "2026-09-28T00:00:00Z"
+      ]
+    ],
+    "evidence": [
+      [
+        "citation_online_date",
+        "2026/09/28"
+      ]
+    ]
   },
   "10.1186/s12903-026-09964-2": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-28",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09964-2?error=cookies_not_supported&code=744f2863-39c7-4dfa-b28b-bef12ff296a7",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09964-2?error=cookies_not_supported&code=e40c34bf-f5c3-490d-b475-78c7a55f2a99",
     "publisher_dates": [
       [
         "dc.date",
@@ -7605,7 +7456,7 @@
   "10.1186/s12903-026-09661-0": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-28",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09661-0?error=cookies_not_supported&code=f9cb501e-9bd2-40c6-adab-61b2d2719773",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09661-0?error=cookies_not_supported&code=8588c642-ceed-4425-8870-fda59e6ee462",
     "publisher_dates": [
       [
         "dc.date",
@@ -7634,7 +7485,7 @@
   "10.1186/s12903-026-10052-8": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-28",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-10052-8?error=cookies_not_supported&code=8ed131fe-8f23-464f-9e39-7a84367c6985",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-10052-8?error=cookies_not_supported&code=2a235219-d2f3-477c-a583-fe3bf3bed533",
     "publisher_dates": [
       [
         "dc.date",
@@ -7661,17 +7512,38 @@
     ]
   },
   "10.1186/s12903-026-10031-z": {
-    "status": "unavailable",
+    "status": "publisher_date_match",
     "crossref_online_date": "2026-09-28",
-    "reason": "HTTP Error 502: Bad Gateway",
-    "pubmed": {
-      "status": "not_indexed"
-    }
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-10031-z?error=cookies_not_supported&code=974f458c-2c1c-4783-8750-141207a2c6a4",
+    "publisher_dates": [
+      [
+        "dc.date",
+        "2026-09-28"
+      ],
+      [
+        "prism.publicationdate",
+        "2026-09-28"
+      ],
+      [
+        "citation_online_date",
+        "2026/09/28"
+      ],
+      [
+        "datePublished",
+        "2026-09-28T00:00:00Z"
+      ]
+    ],
+    "evidence": [
+      [
+        "citation_online_date",
+        "2026/09/28"
+      ]
+    ]
   },
   "10.1186/s12903-026-09872-5": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-28",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09872-5?error=cookies_not_supported&code=7c557d65-ea5e-44cc-9740-91e974a36dba",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09872-5?error=cookies_not_supported&code=05e85bd4-4788-4c08-b596-a938203ec7c2",
     "publisher_dates": [
       [
         "dc.date",
@@ -7698,17 +7570,38 @@
     ]
   },
   "10.1186/s12903-026-09947-3": {
-    "status": "unavailable",
+    "status": "publisher_date_match",
     "crossref_online_date": "2026-09-28",
-    "reason": "HTTP Error 502: Bad Gateway",
-    "pubmed": {
-      "status": "not_indexed"
-    }
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09947-3?error=cookies_not_supported&code=e631a09a-11d5-4e3e-87d1-e52de3191d3c",
+    "publisher_dates": [
+      [
+        "dc.date",
+        "2026-09-28"
+      ],
+      [
+        "prism.publicationdate",
+        "2026-09-28"
+      ],
+      [
+        "citation_online_date",
+        "2026/09/28"
+      ],
+      [
+        "datePublished",
+        "2026-09-28T00:00:00Z"
+      ]
+    ],
+    "evidence": [
+      [
+        "citation_online_date",
+        "2026/09/28"
+      ]
+    ]
   },
   "10.1186/s12903-026-09803-4": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-28",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09803-4?error=cookies_not_supported&code=5678dec5-a907-4e2c-a776-32df55735a48",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09803-4?error=cookies_not_supported&code=5d88d1cc-9398-44dc-9337-9bd1034b7625",
     "publisher_dates": [
       [
         "dc.date",
@@ -7737,7 +7630,7 @@
   "10.1186/s12903-026-10058-2": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-28",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-10058-2?error=cookies_not_supported&code=0d2d36d9-3bb0-48a9-9dcf-9252a3ec9130",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-10058-2?error=cookies_not_supported&code=cd31eb1d-ee38-4251-8d91-384e9453236a",
     "publisher_dates": [
       [
         "dc.date",
@@ -7764,46 +7657,46 @@
     ]
   },
   "10.1186/s12903-026-09998-6": {
-    "status": "unavailable",
-    "crossref_online_date": "2026-09-28",
-    "reason": "HTTP Error 502: Bad Gateway",
-    "pubmed": {
-      "status": "not_indexed"
-    }
-  },
-  "10.1186/s12903-026-10004-2": {
     "status": "publisher_date_match",
-    "crossref_online_date": "2026-09-29",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-10004-2?error=cookies_not_supported&code=ba73fd5b-06c1-445b-96ba-fc1bd414d1d2",
+    "crossref_online_date": "2026-09-28",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09998-6?error=cookies_not_supported&code=34bfd70a-bfaa-45c3-868d-c57703790ce0",
     "publisher_dates": [
       [
         "dc.date",
-        "2026-09-29"
+        "2026-09-28"
       ],
       [
         "prism.publicationdate",
-        "2026-09-29"
+        "2026-09-28"
       ],
       [
         "citation_online_date",
-        "2026/09/29"
+        "2026/09/28"
       ],
       [
         "datePublished",
-        "2026-09-29T00:00:00Z"
+        "2026-09-28T00:00:00Z"
       ]
     ],
     "evidence": [
       [
         "citation_online_date",
-        "2026/09/29"
+        "2026/09/28"
       ]
     ]
+  },
+  "10.1186/s12903-026-10004-2": {
+    "status": "unavailable",
+    "crossref_online_date": "2026-09-29",
+    "reason": "HTTP Error 502: Bad Gateway",
+    "pubmed": {
+      "status": "not_indexed"
+    }
   },
   "10.1186/s12903-026-09919-7": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-29",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09919-7?error=cookies_not_supported&code=7b3c6020-89ce-4bb3-87cc-d1bca90f2a27",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09919-7?error=cookies_not_supported&code=0849acb9-8436-48b3-8496-cb78d864e41e",
     "publisher_dates": [
       [
         "dc.date",
@@ -7838,38 +7731,17 @@
     ]
   },
   "10.1186/s12903-026-09939-3": {
-    "status": "publisher_date_match",
+    "status": "unavailable",
     "crossref_online_date": "2026-09-29",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09939-3?error=cookies_not_supported&code=18e8a42e-2e50-4dad-863d-4aaccc9c18a7",
-    "publisher_dates": [
-      [
-        "dc.date",
-        "2026-09-29"
-      ],
-      [
-        "prism.publicationdate",
-        "2026-09-29"
-      ],
-      [
-        "citation_online_date",
-        "2026/09/29"
-      ],
-      [
-        "datePublished",
-        "2026-09-29T00:00:00Z"
-      ]
-    ],
-    "evidence": [
-      [
-        "citation_online_date",
-        "2026/09/29"
-      ]
-    ]
+    "reason": "HTTP Error 502: Bad Gateway",
+    "pubmed": {
+      "status": "not_indexed"
+    }
   },
   "10.1186/s12903-026-10046-6": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-29",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-10046-6?error=cookies_not_supported&code=3e0bec82-4b82-463a-b63d-fd15604e08fb",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-10046-6?error=cookies_not_supported&code=434cc604-8f4a-464e-b265-fed0de95eba0",
     "publisher_dates": [
       [
         "dc.date",
@@ -7898,7 +7770,7 @@
   "10.1186/s12903-026-09934-8": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-29",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09934-8?error=cookies_not_supported&code=9ed76849-22d1-45b2-8298-ebd17cf8190c",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09934-8?error=cookies_not_supported&code=bbc3eb4b-9497-4fcc-a44d-2406ced177b0",
     "publisher_dates": [
       [
         "dc.date",
@@ -7927,7 +7799,7 @@
   "10.1186/s12903-026-10023-z": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-29",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-10023-z?error=cookies_not_supported&code=9a1c3754-ebd1-44a3-b527-59688a322bb4",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-10023-z?error=cookies_not_supported&code=ed4f4957-10b4-4562-96fd-a425976074b9",
     "publisher_dates": [
       [
         "dc.date",
@@ -7956,7 +7828,7 @@
   "10.1186/s12903-026-10019-9": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-29",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-10019-9?error=cookies_not_supported&code=2777d607-8679-42e7-9ed9-3a376f7b1ff1",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-10019-9?error=cookies_not_supported&code=da64dc07-9c8d-4129-b386-3a7d834e40e0",
     "publisher_dates": [
       [
         "dc.date",
@@ -7985,7 +7857,7 @@
   "10.1186/s12903-026-08951-x": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-29",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-08951-x?error=cookies_not_supported&code=129da6ce-8386-46fb-a672-e2c6f9f53711",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-08951-x?error=cookies_not_supported&code=e6d4fa70-b856-41cf-942f-adc098a0c672",
     "publisher_dates": [
       [
         "dc.date",
@@ -8014,7 +7886,7 @@
   "10.1186/s12903-026-09992-y": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-29",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09992-y?error=cookies_not_supported&code=c5b60c51-ee73-4d21-8802-6884e0409012",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09992-y?error=cookies_not_supported&code=efc663c4-9c1d-47a1-b774-5711b6ef3925",
     "publisher_dates": [
       [
         "dc.date",
@@ -8043,7 +7915,7 @@
   "10.1186/s12903-026-09849-4": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-29",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09849-4?error=cookies_not_supported&code=00aa4703-8b74-41e1-91d7-4a232b047fc5",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09849-4?error=cookies_not_supported&code=f8f48e79-84c1-455d-8434-f358a7f10904",
     "publisher_dates": [
       [
         "dc.date",
@@ -8072,7 +7944,7 @@
   "10.1186/s12903-026-10034-w": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-30",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-10034-w?error=cookies_not_supported&code=e8ac8dc0-1545-4b1c-a841-30bc03e65ee8",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-10034-w?error=cookies_not_supported&code=ac79d5b4-b342-43fc-9474-bb033242d68e",
     "publisher_dates": [
       [
         "dc.date",
@@ -8099,46 +7971,24 @@
     ]
   },
   "10.1186/s12903-026-09837-8": {
-    "status": "publisher_date_match",
+    "status": "pubmed_date_match",
     "crossref_online_date": "2026-09-30",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09837-8?error=cookies_not_supported&code=cd5ff023-4356-4fdc-85e3-47e21860c01a",
-    "publisher_dates": [
-      [
-        "dc.date",
-        "2026-09-30"
+    "reason": "HTTP Error 502: Bad Gateway",
+    "pubmed": {
+      "status": "date_match",
+      "dates": [
+        {
+          "source": "ArticleDate:Electronic",
+          "date": "2026-09-30"
+        }
       ],
-      [
-        "prism.publicationdate",
-        "2026-09-30"
-      ],
-      [
-        "citation_publication_date",
-        "2026/12"
-      ],
-      [
-        "citation_online_date",
-        "2026/09/30"
-      ],
-      [
-        "citation_firstpage",
-        "1907"
-      ],
-      [
-        "datePublished",
-        "2026-09-30T00:00:00Z"
-      ]
-    ],
-    "evidence": [
-      [
-        "citation_online_date",
-        "2026/09/30"
-      ]
-    ]
+      "pmid": "42827242"
+    }
   },
   "10.1186/s12903-026-10042-w": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-30",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-10042-w?error=cookies_not_supported&code=f0076eca-0dee-4ad8-90d1-c93a0c21579e",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-10042-w?error=cookies_not_supported&code=5e1a113b-52ae-4346-8752-2e12a0390d12",
     "publisher_dates": [
       [
         "dc.date",
@@ -8167,7 +8017,7 @@
   "10.1186/s12903-026-10065-3": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-30",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-10065-3?error=cookies_not_supported&code=e9817a9f-8c5e-4ec1-a353-6ddcd251ae0d",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-10065-3?error=cookies_not_supported&code=e6576dda-51b8-42c4-b029-d493479f0139",
     "publisher_dates": [
       [
         "dc.date",
@@ -8196,7 +8046,7 @@
   "10.1186/s12903-026-09927-7": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-30",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09927-7?error=cookies_not_supported&code=b8c35b87-4d01-40f5-9c0f-a83c4570a092",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09927-7?error=cookies_not_supported&code=b98a893e-004c-4b5b-9eea-985266c30df3",
     "publisher_dates": [
       [
         "dc.date",
@@ -8225,7 +8075,7 @@
   "10.1186/s12903-026-10056-4": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-30",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-10056-4?error=cookies_not_supported&code=88c642ce-d5a3-4e96-aa27-fac252a743dc",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-10056-4?error=cookies_not_supported&code=a3442ba2-d5be-42da-bb89-f622f0749070",
     "publisher_dates": [
       [
         "dc.date",
@@ -8254,7 +8104,7 @@
   "10.1186/s12903-026-10007-z": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-30",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-10007-z?error=cookies_not_supported&code=3d07f730-80b6-470f-928d-23bebe401bbd",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-10007-z?error=cookies_not_supported&code=e4335b2f-430b-41ea-838f-bc3a5da83ec5",
     "publisher_dates": [
       [
         "dc.date",
@@ -8283,7 +8133,7 @@
   "10.1186/s12903-026-09976-y": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-30",
-    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09976-y?error=cookies_not_supported&code=cc37efc2-098b-427e-a035-069104a5b957",
+    "publisher_url": "https://link.springer.com/article/10.1186/s12903-026-09976-y?error=cookies_not_supported&code=43e75985-6fa2-44e2-85fe-4a73775c4ff9",
     "publisher_dates": [
       [
         "dc.date",
@@ -8507,18 +8357,11 @@
     }
   },
   "10.1111/eos.70141": {
-    "status": "pubmed_date_match",
+    "status": "unavailable",
     "crossref_online_date": "2026-09-11",
     "reason": "HTTP Error 403: Forbidden",
     "pubmed": {
-      "status": "date_match",
-      "dates": [
-        {
-          "source": "ArticleDate:Electronic",
-          "date": "2026-09-11"
-        }
-      ],
-      "pmid": "42723511"
+      "status": "not_indexed"
     }
   },
   "10.1111/eos.70135": {
@@ -10757,7 +10600,7 @@
   "10.1007/s00784-026-07084-3": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-02",
-    "publisher_url": "https://link.springer.com/article/10.1007/s00784-026-07084-3?error=cookies_not_supported&code=e2cb802e-81fd-440d-b38f-b9f11285aa45",
+    "publisher_url": "https://link.springer.com/article/10.1007/s00784-026-07084-3?error=cookies_not_supported&code=6489a34b-248f-4593-962c-141c940a8561",
     "publisher_dates": [
       [
         "dc.date",
@@ -10794,7 +10637,7 @@
   "10.1007/s00784-026-07078-1": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-02",
-    "publisher_url": "https://link.springer.com/article/10.1007/s00784-026-07078-1?error=cookies_not_supported&code=a971b7db-ab09-49e3-b09e-0fe817a3cdec",
+    "publisher_url": "https://link.springer.com/article/10.1007/s00784-026-07078-1?error=cookies_not_supported&code=b0de2407-9053-4c1e-af0d-d866910e8eb6",
     "publisher_dates": [
       [
         "dc.date",
@@ -10831,7 +10674,7 @@
   "10.1007/s00784-026-07114-0": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-03",
-    "publisher_url": "https://link.springer.com/article/10.1007/s00784-026-07114-0?error=cookies_not_supported&code=c981d14e-bf00-4cee-8c0a-5af791f05e4c",
+    "publisher_url": "https://link.springer.com/article/10.1007/s00784-026-07114-0?error=cookies_not_supported&code=d6ad6a18-3251-4f10-a556-cfb61287107a",
     "publisher_dates": [
       [
         "dc.date",
@@ -10868,7 +10711,7 @@
   "10.1007/s00784-026-07105-1": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-03",
-    "publisher_url": "https://link.springer.com/article/10.1007/s00784-026-07105-1?error=cookies_not_supported&code=72ecead7-d64e-4d06-b3c0-0bd399c4a2e1",
+    "publisher_url": "https://link.springer.com/article/10.1007/s00784-026-07105-1?error=cookies_not_supported&code=5eb8f786-87ec-4ffb-a539-5dd3d68d289c",
     "publisher_dates": [
       [
         "dc.date",
@@ -10905,7 +10748,7 @@
   "10.1007/s00784-026-07101-5": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-04",
-    "publisher_url": "https://link.springer.com/article/10.1007/s00784-026-07101-5?error=cookies_not_supported&code=77fdd591-a58e-4471-9b6d-d7d1725fdb1b",
+    "publisher_url": "https://link.springer.com/article/10.1007/s00784-026-07101-5?error=cookies_not_supported&code=ba86b40c-fb81-4f77-b2d6-0b61a59b57ca",
     "publisher_dates": [
       [
         "dc.date",
@@ -10942,7 +10785,7 @@
   "10.1007/s00784-026-07122-0": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-04",
-    "publisher_url": "https://link.springer.com/article/10.1007/s00784-026-07122-0?error=cookies_not_supported&code=28d7468e-125d-41f1-b4dc-7b8fc0ce776b",
+    "publisher_url": "https://link.springer.com/article/10.1007/s00784-026-07122-0?error=cookies_not_supported&code=56f25cc3-1a21-411f-a61a-c3169dd12967",
     "publisher_dates": [
       [
         "dc.date",
@@ -10979,7 +10822,7 @@
   "10.1007/s00784-026-07121-1": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-04",
-    "publisher_url": "https://link.springer.com/article/10.1007/s00784-026-07121-1?error=cookies_not_supported&code=cdf78f84-0829-4f66-9e59-75bdee47081a",
+    "publisher_url": "https://link.springer.com/article/10.1007/s00784-026-07121-1?error=cookies_not_supported&code=fb75866c-62b6-48ff-8479-06d773a89bd4",
     "publisher_dates": [
       [
         "dc.date",
@@ -11016,7 +10859,7 @@
   "10.1007/s00784-026-07096-z": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-04",
-    "publisher_url": "https://link.springer.com/article/10.1007/s00784-026-07096-z?error=cookies_not_supported&code=e7c60639-2514-4e3b-a00f-d95d05fb75be",
+    "publisher_url": "https://link.springer.com/article/10.1007/s00784-026-07096-z?error=cookies_not_supported&code=c0597c8c-6f71-46b4-b25b-3e1c2b789b4f",
     "publisher_dates": [
       [
         "dc.date",
@@ -11053,7 +10896,7 @@
   "10.1007/s00784-026-07124-y": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-04",
-    "publisher_url": "https://link.springer.com/article/10.1007/s00784-026-07124-y?error=cookies_not_supported&code=7e7a1414-8ef9-4028-a1c3-e181d99b2378",
+    "publisher_url": "https://link.springer.com/article/10.1007/s00784-026-07124-y?error=cookies_not_supported&code=0966800e-3362-4c71-a2d7-3222fc691b00",
     "publisher_dates": [
       [
         "dc.date",
@@ -11090,7 +10933,7 @@
   "10.1007/s00784-026-07125-x": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-07",
-    "publisher_url": "https://link.springer.com/article/10.1007/s00784-026-07125-x?error=cookies_not_supported&code=f9c9ed75-9f62-409a-a20a-c3ef57059838",
+    "publisher_url": "https://link.springer.com/article/10.1007/s00784-026-07125-x?error=cookies_not_supported&code=a5b234f6-96f9-43b6-b1e7-0967b898baad",
     "publisher_dates": [
       [
         "dc.date",
@@ -11127,7 +10970,7 @@
   "10.1007/s00784-026-07113-1": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-07",
-    "publisher_url": "https://link.springer.com/article/10.1007/s00784-026-07113-1?error=cookies_not_supported&code=0879316b-5756-4281-a586-cafbb7931548",
+    "publisher_url": "https://link.springer.com/article/10.1007/s00784-026-07113-1?error=cookies_not_supported&code=1662fb34-63c3-442b-97ed-2ada856353bb",
     "publisher_dates": [
       [
         "dc.date",
@@ -11164,7 +11007,7 @@
   "10.1007/s00784-026-07115-z": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-08",
-    "publisher_url": "https://link.springer.com/article/10.1007/s00784-026-07115-z?error=cookies_not_supported&code=50995207-ca5c-4c96-830f-d00b98fae04a",
+    "publisher_url": "https://link.springer.com/article/10.1007/s00784-026-07115-z?error=cookies_not_supported&code=28b0d75a-6f64-4821-8781-92087a18976d",
     "publisher_dates": [
       [
         "dc.date",
@@ -11199,46 +11042,24 @@
     ]
   },
   "10.1007/s00784-026-07126-w": {
-    "status": "publisher_date_match",
+    "status": "pubmed_date_match",
     "crossref_online_date": "2026-09-08",
-    "publisher_url": "https://link.springer.com/article/10.1007/s00784-026-07126-w?error=cookies_not_supported&code=516fdeca-827f-4760-a941-af940cb489f8",
-    "publisher_dates": [
-      [
-        "dc.date",
-        "2026-09-08"
+    "reason": "HTTP Error 502: Bad Gateway",
+    "pubmed": {
+      "status": "date_match",
+      "dates": [
+        {
+          "source": "ArticleDate:Electronic",
+          "date": "2026-09-08"
+        }
       ],
-      [
-        "prism.publicationdate",
-        "2026-09-08"
-      ],
-      [
-        "citation_publication_date",
-        "2026/10"
-      ],
-      [
-        "citation_online_date",
-        "2026/09/08"
-      ],
-      [
-        "citation_firstpage",
-        "436"
-      ],
-      [
-        "datePublished",
-        "2026-09-08T00:00:00Z"
-      ]
-    ],
-    "evidence": [
-      [
-        "citation_online_date",
-        "2026/09/08"
-      ]
-    ]
+      "pmid": "42706430"
+    }
   },
   "10.1007/s00784-026-07120-2": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-09",
-    "publisher_url": "https://link.springer.com/article/10.1007/s00784-026-07120-2?error=cookies_not_supported&code=c1295fdd-a8e5-4fd3-8a4e-c7a2256fe078",
+    "publisher_url": "https://link.springer.com/article/10.1007/s00784-026-07120-2?error=cookies_not_supported&code=82b8bd24-2cab-4b42-9607-a8606c82f1e9",
     "publisher_dates": [
       [
         "dc.date",
@@ -11273,46 +11094,24 @@
     ]
   },
   "10.1007/s00784-026-07128-8": {
-    "status": "publisher_date_match",
+    "status": "pubmed_date_match",
     "crossref_online_date": "2026-09-10",
-    "publisher_url": "https://link.springer.com/article/10.1007/s00784-026-07128-8?error=cookies_not_supported&code=b808a5c5-e88f-43c2-b63d-4e38d0c1498e",
-    "publisher_dates": [
-      [
-        "dc.date",
-        "2026-09-10"
+    "reason": "HTTP Error 502: Bad Gateway",
+    "pubmed": {
+      "status": "date_match",
+      "dates": [
+        {
+          "source": "ArticleDate:Electronic",
+          "date": "2026-09-10"
+        }
       ],
-      [
-        "prism.publicationdate",
-        "2026-09-10"
-      ],
-      [
-        "citation_publication_date",
-        "2026/10"
-      ],
-      [
-        "citation_online_date",
-        "2026/09/10"
-      ],
-      [
-        "citation_firstpage",
-        "439"
-      ],
-      [
-        "datePublished",
-        "2026-09-10T00:00:00Z"
-      ]
-    ],
-    "evidence": [
-      [
-        "citation_online_date",
-        "2026/09/10"
-      ]
-    ]
+      "pmid": "42720798"
+    }
   },
   "10.1007/s00784-026-07119-9": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-10",
-    "publisher_url": "https://link.springer.com/article/10.1007/s00784-026-07119-9?error=cookies_not_supported&code=024f6e22-23c5-4b73-a555-da95e971e6a1",
+    "publisher_url": "https://link.springer.com/article/10.1007/s00784-026-07119-9?error=cookies_not_supported&code=5dc98b38-42b4-44e2-a6b3-29cc5714bd1c",
     "publisher_dates": [
       [
         "dc.date",
@@ -11349,7 +11148,7 @@
   "10.1007/s00784-026-07123-z": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-12",
-    "publisher_url": "https://link.springer.com/article/10.1007/s00784-026-07123-z?error=cookies_not_supported&code=4160d76a-301f-4449-a129-26138c936af4",
+    "publisher_url": "https://link.springer.com/article/10.1007/s00784-026-07123-z?error=cookies_not_supported&code=f0722352-8f2d-4598-921d-d4fddebe0e0d",
     "publisher_dates": [
       [
         "dc.date",
@@ -11384,46 +11183,24 @@
     ]
   },
   "10.1007/s00784-026-07117-x": {
-    "status": "publisher_date_match",
+    "status": "pubmed_date_match",
     "crossref_online_date": "2026-09-12",
-    "publisher_url": "https://link.springer.com/article/10.1007/s00784-026-07117-x?error=cookies_not_supported&code=975ab6eb-7b1e-4f6e-8bcd-1eafaf5fe9d5",
-    "publisher_dates": [
-      [
-        "dc.date",
-        "2026-09-12"
+    "reason": "HTTP Error 502: Bad Gateway",
+    "pubmed": {
+      "status": "date_match",
+      "dates": [
+        {
+          "source": "ArticleDate:Electronic",
+          "date": "2026-09-12"
+        }
       ],
-      [
-        "prism.publicationdate",
-        "2026-09-12"
-      ],
-      [
-        "citation_publication_date",
-        "2026/10"
-      ],
-      [
-        "citation_online_date",
-        "2026/09/12"
-      ],
-      [
-        "citation_firstpage",
-        "442"
-      ],
-      [
-        "datePublished",
-        "2026-09-12T00:00:00Z"
-      ]
-    ],
-    "evidence": [
-      [
-        "citation_online_date",
-        "2026/09/12"
-      ]
-    ]
+      "pmid": "42730991"
+    }
   },
   "10.1007/s00784-026-07135-9": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-14",
-    "publisher_url": "https://link.springer.com/article/10.1007/s00784-026-07135-9?error=cookies_not_supported&code=c651e91b-19e1-4b3f-a832-f74b9b4fc669",
+    "publisher_url": "https://link.springer.com/article/10.1007/s00784-026-07135-9?error=cookies_not_supported&code=b4fc58f4-1936-487e-a82c-e2c48a07e252",
     "publisher_dates": [
       [
         "dc.date",
@@ -11460,7 +11237,7 @@
   "10.1007/s00784-026-07097-y": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-14",
-    "publisher_url": "https://link.springer.com/article/10.1007/s00784-026-07097-y?error=cookies_not_supported&code=3effe683-d8d5-4fe7-a29f-930c8195ada7",
+    "publisher_url": "https://link.springer.com/article/10.1007/s00784-026-07097-y?error=cookies_not_supported&code=6ec1573c-e77d-402d-a785-2fa329517664",
     "publisher_dates": [
       [
         "dc.date",
@@ -11497,7 +11274,7 @@
   "10.1007/s00784-026-07111-3": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-16",
-    "publisher_url": "https://link.springer.com/article/10.1007/s00784-026-07111-3?error=cookies_not_supported&code=2eb231b8-3e37-4b93-bd93-04a39866769a",
+    "publisher_url": "https://link.springer.com/article/10.1007/s00784-026-07111-3?error=cookies_not_supported&code=fd40c8a2-53c7-415a-b738-e6a7f4934471",
     "publisher_dates": [
       [
         "dc.date",
@@ -11534,7 +11311,7 @@
   "10.1007/s00784-026-07127-9": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-16",
-    "publisher_url": "https://link.springer.com/article/10.1007/s00784-026-07127-9?error=cookies_not_supported&code=e98a5b0d-2e50-49a6-803e-335337b9e571",
+    "publisher_url": "https://link.springer.com/article/10.1007/s00784-026-07127-9?error=cookies_not_supported&code=f77ad111-239b-41d5-8202-93df332c6945",
     "publisher_dates": [
       [
         "dc.date",
@@ -11569,24 +11346,46 @@
     ]
   },
   "10.1007/s00784-026-07133-x": {
-    "status": "pubmed_date_match",
+    "status": "publisher_date_match",
     "crossref_online_date": "2026-09-16",
-    "reason": "HTTP Error 502: Bad Gateway",
-    "pubmed": {
-      "status": "date_match",
-      "dates": [
-        {
-          "source": "ArticleDate:Electronic",
-          "date": "2026-09-16"
-        }
+    "publisher_url": "https://link.springer.com/article/10.1007/s00784-026-07133-x?error=cookies_not_supported&code=cbda0872-005d-4fc1-8af5-1f8d3cab0e84",
+    "publisher_dates": [
+      [
+        "dc.date",
+        "2026-09-16"
       ],
-      "pmid": "42747507"
-    }
+      [
+        "prism.publicationdate",
+        "2026-09-16"
+      ],
+      [
+        "citation_publication_date",
+        "2026/10"
+      ],
+      [
+        "citation_online_date",
+        "2026/09/16"
+      ],
+      [
+        "citation_firstpage",
+        "445"
+      ],
+      [
+        "datePublished",
+        "2026-09-16T00:00:00Z"
+      ]
+    ],
+    "evidence": [
+      [
+        "citation_online_date",
+        "2026/09/16"
+      ]
+    ]
   },
   "10.1007/s00784-026-07129-7": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-16",
-    "publisher_url": "https://link.springer.com/article/10.1007/s00784-026-07129-7?error=cookies_not_supported&code=e47d27b8-f0db-4f22-8c99-3d74483bc025",
+    "publisher_url": "https://link.springer.com/article/10.1007/s00784-026-07129-7?error=cookies_not_supported&code=b8b9cf2d-636c-43fe-a9c6-0fba0d87db6a",
     "publisher_dates": [
       [
         "dc.date",
@@ -11623,7 +11422,7 @@
   "10.1007/s00784-026-07139-5": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-17",
-    "publisher_url": "https://link.springer.com/article/10.1007/s00784-026-07139-5?error=cookies_not_supported&code=38a5c5d5-f163-4718-9d49-b472197c4237",
+    "publisher_url": "https://link.springer.com/article/10.1007/s00784-026-07139-5?error=cookies_not_supported&code=ad7d7626-5a16-4e71-9ea7-a282d86e554e",
     "publisher_dates": [
       [
         "dc.date",
@@ -11660,7 +11459,7 @@
   "10.1007/s00784-026-07134-w": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-17",
-    "publisher_url": "https://link.springer.com/article/10.1007/s00784-026-07134-w?error=cookies_not_supported&code=c0a853f3-d96b-4103-ba9c-2c68b2e9f599",
+    "publisher_url": "https://link.springer.com/article/10.1007/s00784-026-07134-w?error=cookies_not_supported&code=81e1e5d9-a8aa-4c21-8eee-d209a9816676",
     "publisher_dates": [
       [
         "dc.date",
@@ -11697,7 +11496,7 @@
   "10.1007/s00784-026-07136-8": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-18",
-    "publisher_url": "https://link.springer.com/article/10.1007/s00784-026-07136-8?error=cookies_not_supported&code=fb44cf4e-713a-43df-bd10-64114f5bcc6a",
+    "publisher_url": "https://link.springer.com/article/10.1007/s00784-026-07136-8?error=cookies_not_supported&code=ba41800f-1e90-4e7a-b63f-4a3ad9a9f94a",
     "publisher_dates": [
       [
         "dc.date",
@@ -11734,7 +11533,7 @@
   "10.1007/s00784-026-07130-0": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-18",
-    "publisher_url": "https://link.springer.com/article/10.1007/s00784-026-07130-0?error=cookies_not_supported&code=b099a315-d2e0-42fa-bdbe-6eacf35b44c9",
+    "publisher_url": "https://link.springer.com/article/10.1007/s00784-026-07130-0?error=cookies_not_supported&code=42795e2c-70ee-4946-afa3-dbf4c0770414",
     "publisher_dates": [
       [
         "dc.date",
@@ -11771,7 +11570,7 @@
   "10.1007/s00784-026-07137-7": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-19",
-    "publisher_url": "https://link.springer.com/article/10.1007/s00784-026-07137-7?error=cookies_not_supported&code=88453704-c60b-40b5-b24c-13403ebfb960",
+    "publisher_url": "https://link.springer.com/article/10.1007/s00784-026-07137-7?error=cookies_not_supported&code=99569525-3825-42dd-a2a9-1b5c6f8ba586",
     "publisher_dates": [
       [
         "dc.date",
@@ -11808,7 +11607,7 @@
   "10.1007/s00784-026-07140-y": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-21",
-    "publisher_url": "https://link.springer.com/article/10.1007/s00784-026-07140-y?error=cookies_not_supported&code=511fa1b2-ca3c-4f5f-9f16-b3dec3363825",
+    "publisher_url": "https://link.springer.com/article/10.1007/s00784-026-07140-y?error=cookies_not_supported&code=924dae0e-dc7e-4f44-9007-afc72e43f4c5",
     "publisher_dates": [
       [
         "dc.date",
@@ -11845,7 +11644,7 @@
   "10.1007/s00784-026-07145-7": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-22",
-    "publisher_url": "https://link.springer.com/article/10.1007/s00784-026-07145-7?error=cookies_not_supported&code=d57db00e-bd81-47eb-bf2a-dad3f12685f1",
+    "publisher_url": "https://link.springer.com/article/10.1007/s00784-026-07145-7?error=cookies_not_supported&code=891d7e37-c4af-4bdf-add1-4d3eb9662763",
     "publisher_dates": [
       [
         "dc.date",
@@ -11882,7 +11681,7 @@
   "10.1007/s00784-026-07132-y": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-22",
-    "publisher_url": "https://link.springer.com/article/10.1007/s00784-026-07132-y?error=cookies_not_supported&code=c9e2ae9c-56e5-46f6-9a38-d3ac5eca61e2",
+    "publisher_url": "https://link.springer.com/article/10.1007/s00784-026-07132-y?error=cookies_not_supported&code=00dda3bd-cee5-4340-b5a9-57f3ddc9f38e",
     "publisher_dates": [
       [
         "dc.date",
@@ -11919,7 +11718,7 @@
   "10.1007/s00784-026-07131-z": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-22",
-    "publisher_url": "https://link.springer.com/article/10.1007/s00784-026-07131-z?error=cookies_not_supported&code=24018992-c30b-4a83-b373-9857d8c3366e",
+    "publisher_url": "https://link.springer.com/article/10.1007/s00784-026-07131-z?error=cookies_not_supported&code=16360bbe-91fe-4ddd-accd-8b9ace450d5e",
     "publisher_dates": [
       [
         "dc.date",
@@ -11956,7 +11755,7 @@
   "10.1007/s00784-026-07138-6": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-22",
-    "publisher_url": "https://link.springer.com/article/10.1007/s00784-026-07138-6?error=cookies_not_supported&code=0992489c-0bb6-4970-9e2f-6fd97b623d0e",
+    "publisher_url": "https://link.springer.com/article/10.1007/s00784-026-07138-6?error=cookies_not_supported&code=fed38580-7724-4831-a886-96f41d76af56",
     "publisher_dates": [
       [
         "dc.date",
@@ -11991,61 +11790,24 @@
     ]
   },
   "10.1007/s00784-026-07142-w": {
-    "status": "publisher_date_match",
-    "crossref_online_date": "2026-09-22",
-    "publisher_url": "https://link.springer.com/article/10.1007/s00784-026-07142-w?error=cookies_not_supported&code=cf476548-cc46-4fc7-b01b-161e77e1b831",
-    "publisher_dates": [
-      [
-        "dc.date",
-        "2026-09-22"
-      ],
-      [
-        "prism.publicationdate",
-        "2026-09-22"
-      ],
-      [
-        "citation_publication_date",
-        "2026/10"
-      ],
-      [
-        "citation_online_date",
-        "2026/09/22"
-      ],
-      [
-        "citation_firstpage",
-        "459"
-      ],
-      [
-        "datePublished",
-        "2026-09-22T00:00:00Z"
-      ]
-    ],
-    "evidence": [
-      [
-        "citation_online_date",
-        "2026/09/22"
-      ]
-    ]
-  },
-  "10.1007/s00784-026-07141-x": {
     "status": "pubmed_date_match",
-    "crossref_online_date": "2026-09-24",
+    "crossref_online_date": "2026-09-22",
     "reason": "HTTP Error 502: Bad Gateway",
     "pubmed": {
       "status": "date_match",
       "dates": [
         {
           "source": "ArticleDate:Electronic",
-          "date": "2026-09-24"
+          "date": "2026-09-22"
         }
       ],
-      "pmid": "42782400"
+      "pmid": "42771210"
     }
   },
-  "10.1007/s00784-026-07159-1": {
+  "10.1007/s00784-026-07141-x": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-24",
-    "publisher_url": "https://link.springer.com/article/10.1007/s00784-026-07159-1?error=cookies_not_supported&code=11e73f35-990d-43f8-8d10-5d424b9573d7",
+    "publisher_url": "https://link.springer.com/article/10.1007/s00784-026-07141-x?error=cookies_not_supported&code=19a91057-8448-4b83-b4d9-38f47450dfd3",
     "publisher_dates": [
       [
         "dc.date",
@@ -12065,7 +11827,7 @@
       ],
       [
         "citation_firstpage",
-        "462"
+        "460"
       ],
       [
         "datePublished",
@@ -12079,10 +11841,25 @@
       ]
     ]
   },
+  "10.1007/s00784-026-07159-1": {
+    "status": "pubmed_date_match",
+    "crossref_online_date": "2026-09-24",
+    "reason": "HTTP Error 502: Bad Gateway",
+    "pubmed": {
+      "status": "date_match",
+      "dates": [
+        {
+          "source": "ArticleDate:Electronic",
+          "date": "2026-09-24"
+        }
+      ],
+      "pmid": "42782375"
+    }
+  },
   "10.1007/s00784-026-07146-6": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-24",
-    "publisher_url": "https://link.springer.com/article/10.1007/s00784-026-07146-6?error=cookies_not_supported&code=66b6c048-c286-48a1-93c3-8bb44aaac921",
+    "publisher_url": "https://link.springer.com/article/10.1007/s00784-026-07146-6?error=cookies_not_supported&code=501d9e1f-407a-424d-a326-361f5a590ae3",
     "publisher_dates": [
       [
         "dc.date",
@@ -12119,7 +11896,7 @@
   "10.1007/s00784-026-07148-4": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-24",
-    "publisher_url": "https://link.springer.com/article/10.1007/s00784-026-07148-4?error=cookies_not_supported&code=646e7652-ebf4-47b9-8554-a60491b977a4",
+    "publisher_url": "https://link.springer.com/article/10.1007/s00784-026-07148-4?error=cookies_not_supported&code=e0a510d5-d35e-4570-a602-88a769e3a617",
     "publisher_dates": [
       [
         "dc.date",
@@ -12154,24 +11931,46 @@
     ]
   },
   "10.1007/s00784-026-07147-5": {
-    "status": "pubmed_date_match",
+    "status": "publisher_date_match",
     "crossref_online_date": "2026-09-24",
-    "reason": "HTTP Error 502: Bad Gateway",
-    "pubmed": {
-      "status": "date_match",
-      "dates": [
-        {
-          "source": "ArticleDate:Electronic",
-          "date": "2026-09-24"
-        }
+    "publisher_url": "https://link.springer.com/article/10.1007/s00784-026-07147-5?error=cookies_not_supported&code=ac4b93ed-31a0-4c8a-9f96-67fee87b436a",
+    "publisher_dates": [
+      [
+        "dc.date",
+        "2026-09-24"
       ],
-      "pmid": "42782384"
-    }
+      [
+        "prism.publicationdate",
+        "2026-09-24"
+      ],
+      [
+        "citation_publication_date",
+        "2026/10"
+      ],
+      [
+        "citation_online_date",
+        "2026/09/24"
+      ],
+      [
+        "citation_firstpage",
+        "463"
+      ],
+      [
+        "datePublished",
+        "2026-09-24T00:00:00Z"
+      ]
+    ],
+    "evidence": [
+      [
+        "citation_online_date",
+        "2026/09/24"
+      ]
+    ]
   },
   "10.1007/s00784-026-07158-2": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-24",
-    "publisher_url": "https://link.springer.com/article/10.1007/s00784-026-07158-2?error=cookies_not_supported&code=c239f140-d4f7-44ca-b1cb-e7a55b4f745a",
+    "publisher_url": "https://link.springer.com/article/10.1007/s00784-026-07158-2?error=cookies_not_supported&code=6a95fb6b-5f86-45c3-bda9-4606e654d39d",
     "publisher_dates": [
       [
         "dc.date",
@@ -12206,54 +12005,120 @@
     ]
   },
   "10.1007/s00784-026-07143-9": {
-    "status": "pubmed_date_match",
+    "status": "publisher_date_match",
     "crossref_online_date": "2026-09-24",
-    "reason": "HTTP Error 502: Bad Gateway",
-    "pubmed": {
-      "status": "date_match",
-      "dates": [
-        {
-          "source": "ArticleDate:Electronic",
-          "date": "2026-09-24"
-        }
+    "publisher_url": "https://link.springer.com/article/10.1007/s00784-026-07143-9?error=cookies_not_supported&code=3ef7a5ec-32f3-483b-a815-0f1d2b23ac71",
+    "publisher_dates": [
+      [
+        "dc.date",
+        "2026-09-24"
       ],
-      "pmid": "42782397"
-    }
+      [
+        "prism.publicationdate",
+        "2026-09-24"
+      ],
+      [
+        "citation_publication_date",
+        "2026/10"
+      ],
+      [
+        "citation_online_date",
+        "2026/09/24"
+      ],
+      [
+        "citation_firstpage",
+        "465"
+      ],
+      [
+        "datePublished",
+        "2026-09-24T00:00:00Z"
+      ]
+    ],
+    "evidence": [
+      [
+        "citation_online_date",
+        "2026/09/24"
+      ]
+    ]
   },
   "10.1007/s00784-026-07169-z": {
-    "status": "pubmed_date_match",
+    "status": "publisher_date_match",
     "crossref_online_date": "2026-09-25",
-    "reason": "HTTP Error 502: Bad Gateway",
-    "pubmed": {
-      "status": "date_match",
-      "dates": [
-        {
-          "source": "ArticleDate:Electronic",
-          "date": "2026-09-25"
-        }
+    "publisher_url": "https://link.springer.com/article/10.1007/s00784-026-07169-z?error=cookies_not_supported&code=7e6434bd-1a0a-440b-af32-917a309e5fcd",
+    "publisher_dates": [
+      [
+        "dc.date",
+        "2026-09-25"
       ],
-      "pmid": "42789115"
-    }
+      [
+        "prism.publicationdate",
+        "2026-09-25"
+      ],
+      [
+        "citation_publication_date",
+        "2026/10"
+      ],
+      [
+        "citation_online_date",
+        "2026/09/25"
+      ],
+      [
+        "citation_firstpage",
+        "468"
+      ],
+      [
+        "datePublished",
+        "2026-09-25T00:00:00Z"
+      ]
+    ],
+    "evidence": [
+      [
+        "citation_online_date",
+        "2026/09/25"
+      ]
+    ]
   },
   "10.1007/s00784-026-07172-4": {
-    "status": "pubmed_date_match",
+    "status": "publisher_date_match",
     "crossref_online_date": "2026-09-25",
-    "reason": "HTTP Error 502: Bad Gateway",
-    "pubmed": {
-      "status": "date_match",
-      "dates": [
-        {
-          "source": "ArticleDate:Electronic",
-          "date": "2026-09-25"
-        }
+    "publisher_url": "https://link.springer.com/article/10.1007/s00784-026-07172-4?error=cookies_not_supported&code=17e7415a-703c-4720-9025-f243fb3a7e7c",
+    "publisher_dates": [
+      [
+        "dc.date",
+        "2026-09-25"
       ],
-      "pmid": "42789155"
-    }
+      [
+        "prism.publicationdate",
+        "2026-09-25"
+      ],
+      [
+        "citation_publication_date",
+        "2026/10"
+      ],
+      [
+        "citation_online_date",
+        "2026/09/25"
+      ],
+      [
+        "citation_firstpage",
+        "469"
+      ],
+      [
+        "datePublished",
+        "2026-09-25T00:00:00Z"
+      ]
+    ],
+    "evidence": [
+      [
+        "citation_online_date",
+        "2026/09/25"
+      ]
+    ]
   },
   "10.1007/s00784-026-07165-3": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-25",
-    "publisher_url": "https://link.springer.com/article/10.1007/s00784-026-07165-3?error=cookies_not_supported&code=128ed72c-e6fa-45e2-8f50-da2e62cb2be6",
+    "publisher_url": "https://link.springer.com/article/10.1007/s00784-026-07165-3?error=cookies_not_supported&code=28e216b3-171a-4daa-9f15-52748c2bd48e",
     "publisher_dates": [
       [
         "dc.date",
@@ -12290,7 +12155,7 @@
   "10.1007/s00784-026-07161-7": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-26",
-    "publisher_url": "https://link.springer.com/article/10.1007/s00784-026-07161-7?error=cookies_not_supported&code=9e202b0a-156e-4f8f-bb38-116ec79057b2",
+    "publisher_url": "https://link.springer.com/article/10.1007/s00784-026-07161-7?error=cookies_not_supported&code=e75cfd24-e93c-4b39-bdcf-f0d50e25ff9a",
     "publisher_dates": [
       [
         "dc.date",
@@ -12325,24 +12190,46 @@
     ]
   },
   "10.1007/s00784-026-07183-1": {
-    "status": "pubmed_date_match",
+    "status": "publisher_date_match",
     "crossref_online_date": "2026-09-26",
-    "reason": "HTTP Error 502: Bad Gateway",
-    "pubmed": {
-      "status": "date_match",
-      "dates": [
-        {
-          "source": "ArticleDate:Electronic",
-          "date": "2026-09-26"
-        }
+    "publisher_url": "https://link.springer.com/article/10.1007/s00784-026-07183-1?error=cookies_not_supported&code=fcef7621-d5ef-4cb8-aa2d-e8ca04a77edb",
+    "publisher_dates": [
+      [
+        "dc.date",
+        "2026-09-26"
       ],
-      "pmid": "42799800"
-    }
+      [
+        "prism.publicationdate",
+        "2026-09-26"
+      ],
+      [
+        "citation_publication_date",
+        "2026/10"
+      ],
+      [
+        "citation_online_date",
+        "2026/09/26"
+      ],
+      [
+        "citation_firstpage",
+        "476"
+      ],
+      [
+        "datePublished",
+        "2026-09-26T00:00:00Z"
+      ]
+    ],
+    "evidence": [
+      [
+        "citation_online_date",
+        "2026/09/26"
+      ]
+    ]
   },
   "10.1007/s00784-026-07173-3": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-26",
-    "publisher_url": "https://link.springer.com/article/10.1007/s00784-026-07173-3?error=cookies_not_supported&code=faff125b-6b9d-4514-9268-0c5bc15c8fd3",
+    "publisher_url": "https://link.springer.com/article/10.1007/s00784-026-07173-3?error=cookies_not_supported&code=59be37a0-6736-427d-830d-c1347d8aa338",
     "publisher_dates": [
       [
         "dc.date",
@@ -12379,7 +12266,7 @@
   "10.1007/s00784-026-07157-3": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-26",
-    "publisher_url": "https://link.springer.com/article/10.1007/s00784-026-07157-3?error=cookies_not_supported&code=561a6d9e-f558-4d2b-9fcc-d13dace52336",
+    "publisher_url": "https://link.springer.com/article/10.1007/s00784-026-07157-3?error=cookies_not_supported&code=c488633d-c122-4d57-83d2-711ace6be88e",
     "publisher_dates": [
       [
         "dc.date",
@@ -12416,7 +12303,7 @@
   "10.1007/s00784-026-07170-6": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-26",
-    "publisher_url": "https://link.springer.com/article/10.1007/s00784-026-07170-6?error=cookies_not_supported&code=9ae0ddbd-bbe1-48d1-a7da-cb4da0ad63d9",
+    "publisher_url": "https://link.springer.com/article/10.1007/s00784-026-07170-6?error=cookies_not_supported&code=87034a52-c0b5-4ffc-848f-a64877cb1479",
     "publisher_dates": [
       [
         "dc.date",
@@ -12453,7 +12340,7 @@
   "10.1007/s00784-026-07152-8": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-26",
-    "publisher_url": "https://link.springer.com/article/10.1007/s00784-026-07152-8?error=cookies_not_supported&code=c77bd0f4-8a9d-4e29-a7a4-b09fafbc5c37",
+    "publisher_url": "https://link.springer.com/article/10.1007/s00784-026-07152-8?error=cookies_not_supported&code=a41355cc-6a9f-4f6f-8bcb-50c694511dba",
     "publisher_dates": [
       [
         "dc.date",
@@ -12490,7 +12377,7 @@
   "10.1007/s00784-026-07167-1": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-26",
-    "publisher_url": "https://link.springer.com/article/10.1007/s00784-026-07167-1?error=cookies_not_supported&code=5859ceea-e5a2-4ade-b4a1-6836b7ada07f",
+    "publisher_url": "https://link.springer.com/article/10.1007/s00784-026-07167-1?error=cookies_not_supported&code=a6c64dd3-b813-491e-99b5-79d32c02b09b",
     "publisher_dates": [
       [
         "dc.date",
@@ -12527,7 +12414,7 @@
   "10.1007/s00784-026-07163-5": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-26",
-    "publisher_url": "https://link.springer.com/article/10.1007/s00784-026-07163-5?error=cookies_not_supported&code=d0f6c5e0-f572-4180-a07d-028523622fbd",
+    "publisher_url": "https://link.springer.com/article/10.1007/s00784-026-07163-5?error=cookies_not_supported&code=8683192e-b1b9-4102-af23-b1cd1512f369",
     "publisher_dates": [
       [
         "dc.date",
@@ -12564,7 +12451,7 @@
   "10.1007/s00784-026-07180-4": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-26",
-    "publisher_url": "https://link.springer.com/article/10.1007/s00784-026-07180-4?error=cookies_not_supported&code=8c0c26a9-93b1-40e5-a319-afce6bc8c75d",
+    "publisher_url": "https://link.springer.com/article/10.1007/s00784-026-07180-4?error=cookies_not_supported&code=8ebfdb13-e779-4af4-b655-1d9794d70bc5",
     "publisher_dates": [
       [
         "dc.date",
@@ -12601,7 +12488,7 @@
   "10.1007/s00784-026-07162-6": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-28",
-    "publisher_url": "https://link.springer.com/article/10.1007/s00784-026-07162-6?error=cookies_not_supported&code=e7409d13-4d47-4103-a499-4989ebb2f2b7",
+    "publisher_url": "https://link.springer.com/article/10.1007/s00784-026-07162-6?error=cookies_not_supported&code=8fd07523-df05-42d3-a90d-6b846909fb8f",
     "publisher_dates": [
       [
         "dc.date",
@@ -12638,7 +12525,7 @@
   "10.1007/s00784-026-07166-2": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-28",
-    "publisher_url": "https://link.springer.com/article/10.1007/s00784-026-07166-2?error=cookies_not_supported&code=f894fe57-9c22-43e3-bbd6-911193c9238a",
+    "publisher_url": "https://link.springer.com/article/10.1007/s00784-026-07166-2?error=cookies_not_supported&code=0a983cd8-ee38-4db9-baed-003b3e0fa978",
     "publisher_dates": [
       [
         "dc.date",
@@ -12675,7 +12562,7 @@
   "10.1007/s00784-026-07153-7": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-28",
-    "publisher_url": "https://link.springer.com/article/10.1007/s00784-026-07153-7?error=cookies_not_supported&code=9294ef65-1df5-46c5-a6aa-259d5c781ee1",
+    "publisher_url": "https://link.springer.com/article/10.1007/s00784-026-07153-7?error=cookies_not_supported&code=1bdf8325-c4d0-4f4a-91a4-d335bca6c0ac",
     "publisher_dates": [
       [
         "dc.date",
@@ -12712,7 +12599,7 @@
   "10.1007/s00784-026-07164-4": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-28",
-    "publisher_url": "https://link.springer.com/article/10.1007/s00784-026-07164-4?error=cookies_not_supported&code=489cd3f8-86f4-49b5-a8e7-a9ad86bea0c9",
+    "publisher_url": "https://link.springer.com/article/10.1007/s00784-026-07164-4?error=cookies_not_supported&code=381b49e1-4062-49d8-ab16-8edf44eb79fa",
     "publisher_dates": [
       [
         "dc.date",
@@ -12747,46 +12634,18 @@
     ]
   },
   "10.1007/s00784-026-07155-5": {
-    "status": "publisher_date_match",
+    "status": "unavailable",
     "crossref_online_date": "2026-09-28",
-    "publisher_url": "https://link.springer.com/article/10.1007/s00784-026-07155-5?error=cookies_not_supported&code=c28967e6-3d8a-4c42-988f-0d95749a8d33",
-    "publisher_dates": [
-      [
-        "dc.date",
-        "2026-09-28"
-      ],
-      [
-        "prism.publicationdate",
-        "2026-09-28"
-      ],
-      [
-        "citation_publication_date",
-        "2026/10"
-      ],
-      [
-        "citation_online_date",
-        "2026/09/28"
-      ],
-      [
-        "citation_firstpage",
-        "480"
-      ],
-      [
-        "datePublished",
-        "2026-09-28T00:00:00Z"
-      ]
-    ],
-    "evidence": [
-      [
-        "citation_online_date",
-        "2026/09/28"
-      ]
-    ]
+    "reason": "HTTP Error 502: Bad Gateway",
+    "pubmed": {
+      "status": "lookup_error",
+      "reason": "HTTP Error 500: Internal Server Error"
+    }
   },
   "10.1007/s00784-026-07178-y": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-28",
-    "publisher_url": "https://link.springer.com/article/10.1007/s00784-026-07178-y?error=cookies_not_supported&code=52b33cef-46bc-4b6f-83f4-6c4028568350",
+    "publisher_url": "https://link.springer.com/article/10.1007/s00784-026-07178-y?error=cookies_not_supported&code=460b9a49-3b9d-481c-97fe-b9ac333f590d",
     "publisher_dates": [
       [
         "dc.date",
@@ -12823,7 +12682,7 @@
   "10.1007/s00784-026-07151-9": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-28",
-    "publisher_url": "https://link.springer.com/article/10.1007/s00784-026-07151-9?error=cookies_not_supported&code=f3aa892e-4a12-4738-8a78-a398ea840329",
+    "publisher_url": "https://link.springer.com/article/10.1007/s00784-026-07151-9?error=cookies_not_supported&code=8a19ef07-6826-4d32-b627-8c94314bbd4e",
     "publisher_dates": [
       [
         "dc.date",
@@ -12860,7 +12719,7 @@
   "10.1007/s00784-026-07176-0": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-29",
-    "publisher_url": "https://link.springer.com/article/10.1007/s00784-026-07176-0?error=cookies_not_supported&code=3cc57140-7847-46ca-abca-13f33171a27d",
+    "publisher_url": "https://link.springer.com/article/10.1007/s00784-026-07176-0?error=cookies_not_supported&code=dd5a2173-74c4-45db-9d18-6dc99ebdb416",
     "publisher_dates": [
       [
         "dc.date",
@@ -12895,46 +12754,24 @@
     ]
   },
   "10.1007/s00784-026-07171-5": {
-    "status": "publisher_date_match",
+    "status": "pubmed_date_match",
     "crossref_online_date": "2026-09-29",
-    "publisher_url": "https://link.springer.com/article/10.1007/s00784-026-07171-5?error=cookies_not_supported&code=b75f3404-e24f-4d7c-b0d3-ae5440cd0ea0",
-    "publisher_dates": [
-      [
-        "dc.date",
-        "2026-09-29"
+    "reason": "HTTP Error 502: Bad Gateway",
+    "pubmed": {
+      "status": "date_match",
+      "dates": [
+        {
+          "source": "ArticleDate:Electronic",
+          "date": "2026-09-29"
+        }
       ],
-      [
-        "prism.publicationdate",
-        "2026-09-29"
-      ],
-      [
-        "citation_publication_date",
-        "2026/10"
-      ],
-      [
-        "citation_online_date",
-        "2026/09/29"
-      ],
-      [
-        "citation_firstpage",
-        "486"
-      ],
-      [
-        "datePublished",
-        "2026-09-29T00:00:00Z"
-      ]
-    ],
-    "evidence": [
-      [
-        "citation_online_date",
-        "2026/09/29"
-      ]
-    ]
+      "pmid": "42809145"
+    }
   },
   "10.1007/s00784-026-07188-w": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-29",
-    "publisher_url": "https://link.springer.com/article/10.1007/s00784-026-07188-w?error=cookies_not_supported&code=80618863-44ce-4d22-9b36-d50e502beee8",
+    "publisher_url": "https://link.springer.com/article/10.1007/s00784-026-07188-w?error=cookies_not_supported&code=f63333be-180e-416e-a12c-61218bda9be5",
     "publisher_dates": [
       [
         "dc.date",
@@ -12971,7 +12808,7 @@
   "10.1007/s00784-026-07185-z": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-30",
-    "publisher_url": "https://link.springer.com/article/10.1007/s00784-026-07185-z?error=cookies_not_supported&code=98651df8-22bc-4b42-8b02-91cf6c63fa05",
+    "publisher_url": "https://link.springer.com/article/10.1007/s00784-026-07185-z?error=cookies_not_supported&code=f8ba0e7f-162d-4821-a216-81943fd3fc5c",
     "publisher_dates": [
       [
         "dc.date",
@@ -13008,7 +12845,7 @@
   "10.1007/s00784-026-07187-x": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-30",
-    "publisher_url": "https://link.springer.com/article/10.1007/s00784-026-07187-x?error=cookies_not_supported&code=8e048fdb-89fb-4e44-9240-d9c3cbf2c038",
+    "publisher_url": "https://link.springer.com/article/10.1007/s00784-026-07187-x?error=cookies_not_supported&code=b2186e7e-a1a8-4784-84b3-2f66020e4c56",
     "publisher_dates": [
       [
         "dc.date",
@@ -13045,7 +12882,7 @@
   "10.1007/s00784-026-07186-y": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-30",
-    "publisher_url": "https://link.springer.com/article/10.1007/s00784-026-07186-y?error=cookies_not_supported&code=c1545632-d210-429f-b20d-a93371d6ea4b",
+    "publisher_url": "https://link.springer.com/article/10.1007/s00784-026-07186-y?error=cookies_not_supported&code=beb4c71e-d22d-47ff-9337-c7073d013497",
     "publisher_dates": [
       [
         "dc.date",
@@ -13082,7 +12919,7 @@
   "10.1007/s00784-026-07194-y": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-30",
-    "publisher_url": "https://link.springer.com/article/10.1007/s00784-026-07194-y?error=cookies_not_supported&code=f77dcca2-a844-427a-ab60-e8b92825fd1d",
+    "publisher_url": "https://link.springer.com/article/10.1007/s00784-026-07194-y?error=cookies_not_supported&code=f7120f36-6109-40da-92f3-0f0ffef8a7ec",
     "publisher_dates": [
       [
         "dc.date",
@@ -13119,7 +12956,7 @@
   "10.1007/s00784-026-07189-9": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-30",
-    "publisher_url": "https://link.springer.com/article/10.1007/s00784-026-07189-9?error=cookies_not_supported&code=94f982ba-8228-49ea-afb6-437f06a44e77",
+    "publisher_url": "https://link.springer.com/article/10.1007/s00784-026-07189-9?error=cookies_not_supported&code=b99fb356-19a0-4183-9dd7-4892a5596d74",
     "publisher_dates": [
       [
         "dc.date",
@@ -13156,7 +12993,7 @@
   "10.1007/s00784-026-07191-1": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-30",
-    "publisher_url": "https://link.springer.com/article/10.1007/s00784-026-07191-1?error=cookies_not_supported&code=85b6f99b-3c03-4072-9946-831c3f286932",
+    "publisher_url": "https://link.springer.com/article/10.1007/s00784-026-07191-1?error=cookies_not_supported&code=69f88f55-07d3-4ea5-8342-ccc175a9eca3",
     "publisher_dates": [
       [
         "dc.date",
@@ -13193,7 +13030,7 @@
   "10.1007/s10856-026-07104-4": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-21",
-    "publisher_url": "https://link.springer.com/article/10.1007/s10856-026-07104-4?error=cookies_not_supported&code=aca32d1d-029f-44b1-9ddb-0bef9ab15b65",
+    "publisher_url": "https://link.springer.com/article/10.1007/s10856-026-07104-4?error=cookies_not_supported&code=77d98353-7d57-43b2-8316-af03319b365b",
     "publisher_dates": [
       [
         "dc.date",
@@ -13222,7 +13059,7 @@
   "10.1007/s10856-026-07115-1": {
     "status": "publisher_date_match",
     "crossref_online_date": "2026-09-30",
-    "publisher_url": "https://link.springer.com/article/10.1007/s10856-026-07115-1?error=cookies_not_supported&code=04ca99c8-8f43-4eef-a553-3d17d6f91f96",
+    "publisher_url": "https://link.springer.com/article/10.1007/s10856-026-07115-1?error=cookies_not_supported&code=9c3d8932-0841-4bd3-87bb-3d4e2e7e651f",
     "publisher_dates": [
       [
         "dc.date",
