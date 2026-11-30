@@ -145,10 +145,16 @@ jobs:
                   super().__init__()
                   self.dois=[]
                   self.article_count=0
+                  self.in_doi=False
               def handle_starttag(self, tag, attrs):
+                  if tag=="span" and dict(attrs).get("class")=="doi":
+                      self.in_doi=True
                   if tag=="article":
                       self.article_count+=1
+              def handle_endtag(self, tag):
+                  if tag=="span": self.in_doi=False
               def handle_data(self, data):
+                  if not self.in_doi: return
                   self.dois.extend(x.lower() for x in re.findall(r"DOI:\s*(10\.\d{4,9}/[^\s]+)",data))
           parsed=ReportParser()
           parsed.feed(html)
