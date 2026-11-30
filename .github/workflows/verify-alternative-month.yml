@@ -186,8 +186,13 @@ jobs:
                       def __init__(self):
                           super().__init__()
                           self.text = []
+                          self.in_doi = False
+                      def handle_starttag(self, tag, attrs):
+                          if tag == 'span' and dict(attrs).get('class') == 'doi': self.in_doi = True
+                      def handle_endtag(self, tag):
+                          if tag == 'span': self.in_doi = False
                       def handle_data(self, data):
-                          self.text.append(data)
+                          if self.in_doi: self.text.append(data)
                   text_parser = TextDOIInspector()
                   text_parser.feed(html)
                   found = [doi.lower() for doi in re.findall(
