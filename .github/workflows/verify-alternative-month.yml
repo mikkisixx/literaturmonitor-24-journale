@@ -1,5 +1,9 @@
 name: End-to-End-Nachweis frei wählbarer Monat
 on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/verify-alternative-month.yml'
   workflow_dispatch:
     inputs:
       month:
@@ -16,7 +20,7 @@ permissions:
 jobs:
   verify-alternative-month:
     env:
-      REPORT_MONTH: ${{ inputs.month }}
+      REPORT_MONTH: ${{ inputs.month || '2026-09' }}
     runs-on: ubuntu-latest
     timeout-minutes: 240
     steps:
@@ -197,7 +201,7 @@ jobs:
       - name: Geprüfte HTML-Ergebnisse bereitstellen
         uses: actions/upload-artifact@v4
         with:
-          name: End-to-End-Nachweis-${{ inputs.month }}
+          name: End-to-End-Nachweis-${{ inputs.month || '2026-09' }}
           path: checked/
           if-no-files-found: error
           retention-days: 90
