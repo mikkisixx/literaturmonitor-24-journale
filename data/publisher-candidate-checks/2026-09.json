@@ -1,0 +1,2758 @@
+{
+  "month": "2026-09",
+  "candidates_checked": 537,
+  "journal_statuses": {
+    "Acta Biomaterialia": {
+      "candidates": 108,
+      "statuses": {
+        "no_explicit_online_date": 108
+      }
+    },
+    "Dental Materials": {
+      "candidates": 33,
+      "statuses": {
+        "no_explicit_online_date": 33
+      }
+    },
+    "International Journal of Prosthodontics": {
+      "candidates": 1,
+      "statuses": {
+        "no_explicit_online_date": 1
+      }
+    },
+    "Journal of Biomechanics": {
+      "candidates": 63,
+      "statuses": {
+        "no_explicit_online_date": 63
+      }
+    },
+    "Journal of Dentistry": {
+      "candidates": 44,
+      "statuses": {
+        "no_explicit_online_date": 44
+      }
+    },
+    "Journal of Endodontics": {
+      "candidates": 37,
+      "statuses": {
+        "no_explicit_online_date": 37
+      }
+    },
+    "Journal of Prosthetic Dentistry": {
+      "candidates": 96,
+      "statuses": {
+        "no_explicit_online_date": 96
+      }
+    },
+    "Journal of the European Ceramic Society": {
+      "candidates": 110,
+      "statuses": {
+        "no_explicit_online_date": 110
+      }
+    },
+    "Journal of the Mechanical Behavior of Biomedical Materials": {
+      "candidates": 35,
+      "statuses": {
+        "no_explicit_online_date": 35
+      }
+    },
+    "Operative Dentistry": {
+      "candidates": 10,
+      "statuses": {
+        "no_explicit_online_date": 10
+      }
+    }
+  },
+  "publisher_dates_recovered": 0,
+  "existing_date_conflicts": 0,
+  "statuses": {
+    "no_explicit_online_date": 537
+  },
+  "records": {
+    "10.1016/j.actbio.2026.09.011": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S1742706126006008",
+      "dates": []
+    },
+    "10.1016/j.actbio.2026.07.038": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S174270612600485X",
+      "dates": []
+    },
+    "10.1016/j.actbio.2026.07.023": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S1742706126004654",
+      "dates": []
+    },
+    "10.1016/j.actbio.2026.07.047": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S1742706126004939",
+      "dates": []
+    },
+    "10.1016/j.actbio.2026.07.018": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S1742706126004630",
+      "dates": []
+    },
+    "10.1016/j.actbio.2026.09.042": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S1742706126006446",
+      "dates": []
+    },
+    "10.1016/j.actbio.2026.09.031": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S174270612600632X",
+      "dates": []
+    },
+    "10.1016/j.actbio.2026.09.020": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S1742706126006197",
+      "dates": []
+    },
+    "10.1016/j.actbio.2026.09.019": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S1742706126006082",
+      "dates": []
+    },
+    "10.1016/j.actbio.2026.09.026": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S1742706126006276",
+      "dates": []
+    },
+    "10.1016/j.actbio.2026.07.048": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S1742706126004988",
+      "dates": []
+    },
+    "10.1016/j.actbio.2026.08.017": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S1742706126005489",
+      "dates": []
+    },
+    "10.1016/j.actbio.2026.09.018": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S1742706126006070",
+      "dates": []
+    },
+    "10.1016/j.actbio.2026.08.022": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S1742706126005568",
+      "dates": []
+    },
+    "10.1016/j.actbio.2026.09.049": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S1742706126006628",
+      "dates": []
+    },
+    "10.1016/j.actbio.2026.09.017": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S1742706126006069",
+      "dates": []
+    },
+    "10.1016/j.actbio.2026.09.009": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S1742706126005982",
+      "dates": []
+    },
+    "10.1016/j.actbio.2026.08.002": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S1742706126005258",
+      "dates": []
+    },
+    "10.1016/j.actbio.2026.08.014": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S1742706126005350",
+      "dates": []
+    },
+    "10.1016/j.actbio.2026.09.027": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S174270612600629X",
+      "dates": []
+    },
+    "10.1016/j.actbio.2026.08.011": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S1742706126005349",
+      "dates": []
+    },
+    "10.1016/j.actbio.2026.08.005": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S1742706126005283",
+      "dates": []
+    },
+    "10.1016/j.actbio.2026.09.040": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S1742706126006422",
+      "dates": []
+    },
+    "10.1016/j.actbio.2026.09.045": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S1742706126006586",
+      "dates": []
+    },
+    "10.1016/j.actbio.2026.07.029": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S1742706126004745",
+      "dates": []
+    },
+    "10.1016/j.actbio.2026.09.016": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S1742706126006045",
+      "dates": []
+    },
+    "10.1016/j.actbio.2026.08.006": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S1742706126005295",
+      "dates": []
+    },
+    "10.1016/j.actbio.2026.08.019": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S1742706126005519",
+      "dates": []
+    },
+    "10.1016/j.actbio.2026.07.066": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S1742706126005222",
+      "dates": []
+    },
+    "10.1016/j.actbio.2026.07.065": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S1742706126005210",
+      "dates": []
+    },
+    "10.1016/j.actbio.2026.09.030": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S1742706126006318",
+      "dates": []
+    },
+    "10.1016/j.actbio.2026.08.020": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S1742706126005520",
+      "dates": []
+    },
+    "10.1016/j.actbio.2026.08.009": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S1742706126005325",
+      "dates": []
+    },
+    "10.1016/j.actbio.2026.07.033": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S1742706126004800",
+      "dates": []
+    },
+    "10.1016/j.actbio.2026.07.061": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S1742706126005106",
+      "dates": []
+    },
+    "10.1016/j.actbio.2026.09.013": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S1742706126006021",
+      "dates": []
+    },
+    "10.1016/j.actbio.2026.08.004": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S1742706126005271",
+      "dates": []
+    },
+    "10.1016/s1742-7061(26)00542-8": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S1742706126005428",
+      "dates": []
+    },
+    "10.1016/s1742-7061(26)00613-6": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S1742706126006136",
+      "dates": []
+    },
+    "10.1016/j.actbio.2026.08.010": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S1742706126005374",
+      "dates": []
+    },
+    "10.1016/j.actbio.2026.09.010": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S174270612600601X",
+      "dates": []
+    },
+    "10.1016/j.actbio.2026.07.022": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S1742706126004678",
+      "dates": []
+    },
+    "10.1016/j.actbio.2026.07.051": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S1742706126004952",
+      "dates": []
+    },
+    "10.1016/j.actbio.2026.07.063": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S174270612600509X",
+      "dates": []
+    },
+    "10.1016/j.actbio.2026.07.041": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S1742706126004885",
+      "dates": []
+    },
+    "10.1016/j.actbio.2026.09.033": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S1742706126006343",
+      "dates": []
+    },
+    "10.1016/j.actbio.2026.09.047": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S1742706126006604",
+      "dates": []
+    },
+    "10.1016/j.actbio.2026.07.021": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S174270612600468X",
+      "dates": []
+    },
+    "10.1016/j.actbio.2026.07.060": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S1742706126005076",
+      "dates": []
+    },
+    "10.1016/j.actbio.2026.09.028": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S1742706126006288",
+      "dates": []
+    },
+    "10.1016/j.actbio.2026.07.057": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S1742706126005040",
+      "dates": []
+    },
+    "10.1016/j.actbio.2026.07.034": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S1742706126004812",
+      "dates": []
+    },
+    "10.1016/j.actbio.2026.08.012": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S1742706126005337",
+      "dates": []
+    },
+    "10.1016/j.actbio.2026.07.046": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S1742706126004940",
+      "dates": []
+    },
+    "10.1016/j.actbio.2026.07.055": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S1742706126005027",
+      "dates": []
+    },
+    "10.1016/j.actbio.2026.07.027": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S1742706126004708",
+      "dates": []
+    },
+    "10.1016/j.actbio.2026.08.001": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S1742706126005246",
+      "dates": []
+    },
+    "10.1016/j.actbio.2026.08.016": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S1742706126005490",
+      "dates": []
+    },
+    "10.1016/j.actbio.2026.07.036": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S1742706126004836",
+      "dates": []
+    },
+    "10.1016/j.actbio.2026.08.015": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S1742706126005386",
+      "dates": []
+    },
+    "10.1016/j.actbio.2026.07.035": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S1742706126004824",
+      "dates": []
+    },
+    "10.1016/j.actbio.2026.09.029": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S1742706126006306",
+      "dates": []
+    },
+    "10.1016/j.actbio.2026.07.067": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S1742706126005234",
+      "dates": []
+    },
+    "10.1016/j.actbio.2026.07.059": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S1742706126005064",
+      "dates": []
+    },
+    "10.1016/j.actbio.2026.07.043": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S1742706126004903",
+      "dates": []
+    },
+    "10.1016/j.actbio.2026.07.045": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S1742706126004927",
+      "dates": []
+    },
+    "10.1016/j.actbio.2026.09.024": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S1742706126006252",
+      "dates": []
+    },
+    "10.1016/j.actbio.2026.09.007": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S1742706126005970",
+      "dates": []
+    },
+    "10.1016/j.actbio.2026.08.007": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S1742706126005313",
+      "dates": []
+    },
+    "10.1016/j.actbio.2026.09.035": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S1742706126006367",
+      "dates": []
+    },
+    "10.1016/j.actbio.2026.09.014": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S1742706126006033",
+      "dates": []
+    },
+    "10.1016/j.actbio.2026.08.013": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S1742706126005362",
+      "dates": []
+    },
+    "10.1016/j.actbio.2026.07.058": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S1742706126005052",
+      "dates": []
+    },
+    "10.1016/j.actbio.2026.07.032": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S1742706126004782",
+      "dates": []
+    },
+    "10.1016/j.actbio.2026.07.044": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S1742706126004915",
+      "dates": []
+    },
+    "10.1016/j.actbio.2026.07.064": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S1742706126005118",
+      "dates": []
+    },
+    "10.1016/j.actbio.2026.09.038": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S1742706126006392",
+      "dates": []
+    },
+    "10.1016/j.actbio.2026.09.012": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S1742706126005994",
+      "dates": []
+    },
+    "10.1016/j.actbio.2026.07.052": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S1742706126005003",
+      "dates": []
+    },
+    "10.1016/j.actbio.2026.07.054": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S1742706126005015",
+      "dates": []
+    },
+    "10.1016/j.actbio.2026.07.019": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S1742706126004642",
+      "dates": []
+    },
+    "10.1016/j.actbio.2026.09.046": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S1742706126006598",
+      "dates": []
+    },
+    "10.1016/j.actbio.2026.09.041": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S1742706126006434",
+      "dates": []
+    },
+    "10.1016/j.actbio.2026.08.018": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S1742706126005507",
+      "dates": []
+    },
+    "10.1016/j.actbio.2026.07.056": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S1742706126005039",
+      "dates": []
+    },
+    "10.1016/j.actbio.2026.09.044": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S1742706126006550",
+      "dates": []
+    },
+    "10.1016/j.actbio.2026.09.022": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S1742706126006239",
+      "dates": []
+    },
+    "10.1016/j.actbio.2026.07.053": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S174270612600499X",
+      "dates": []
+    },
+    "10.1016/j.actbio.2026.09.008": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S1742706126005969",
+      "dates": []
+    },
+    "10.1016/j.actbio.2026.08.003": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S174270612600526X",
+      "dates": []
+    },
+    "10.1016/j.actbio.2026.09.036": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S1742706126006380",
+      "dates": []
+    },
+    "10.1016/j.actbio.2026.07.049": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S1742706126004976",
+      "dates": []
+    },
+    "10.1016/j.actbio.2026.08.008": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S1742706126005301",
+      "dates": []
+    },
+    "10.1016/j.actbio.2026.09.039": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S1742706126006410",
+      "dates": []
+    },
+    "10.1016/j.actbio.2026.07.050": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S1742706126004964",
+      "dates": []
+    },
+    "10.1016/j.actbio.2026.09.037": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S1742706126006409",
+      "dates": []
+    },
+    "10.1016/j.actbio.2026.07.015": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S1742706126004526",
+      "dates": []
+    },
+    "10.1016/j.actbio.2026.09.025": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S1742706126006264",
+      "dates": []
+    },
+    "10.1016/j.actbio.2026.07.037": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S1742706126004848",
+      "dates": []
+    },
+    "10.1016/j.actbio.2026.09.032": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S1742706126006331",
+      "dates": []
+    },
+    "10.1016/j.actbio.2026.07.040": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S1742706126004873",
+      "dates": []
+    },
+    "10.1016/j.actbio.2026.09.021": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S1742706126006203",
+      "dates": []
+    },
+    "10.1016/j.actbio.2026.07.025": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S1742706126004721",
+      "dates": []
+    },
+    "10.1016/j.actbio.2026.09.034": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S1742706126006355",
+      "dates": []
+    },
+    "10.1016/j.actbio.2026.09.015": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S1742706126006057",
+      "dates": []
+    },
+    "10.1016/j.actbio.2026.07.062": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S1742706126005088",
+      "dates": []
+    },
+    "10.1016/j.actbio.2026.07.042": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S1742706126004897",
+      "dates": []
+    },
+    "10.1016/j.actbio.2026.07.039": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S1742706126004861",
+      "dates": []
+    },
+    "10.1016/j.dental.2026.04.003": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0109564126002654",
+      "dates": []
+    },
+    "10.1016/j.dental.2026.08.015": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0109564126004215",
+      "dates": []
+    },
+    "10.1016/j.dental.2026.04.007": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S010956412600268X",
+      "dates": []
+    },
+    "10.1016/j.dental.2026.04.012": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0109564126002733",
+      "dates": []
+    },
+    "10.1016/j.dental.2026.09.015": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0109564126004525",
+      "dates": []
+    },
+    "10.1016/j.dental.2026.04.020": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0109564126002812",
+      "dates": []
+    },
+    "10.1016/j.dental.2026.09.010": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S010956412600432X",
+      "dates": []
+    },
+    "10.1016/j.dental.2026.04.008": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0109564126002691",
+      "dates": []
+    },
+    "10.1016/j.dental.2026.09.004": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0109564126004264",
+      "dates": []
+    },
+    "10.1016/s0109-5641(26)00347-7": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0109564126003477",
+      "dates": []
+    },
+    "10.1016/j.dental.2026.04.006": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0109564126002678",
+      "dates": []
+    },
+    "10.1016/j.dental.2026.08.011": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S010956412600401X",
+      "dates": []
+    },
+    "10.1016/j.dental.2026.04.011": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0109564126002721",
+      "dates": []
+    },
+    "10.1016/j.dental.2026.04.013": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0109564126002757",
+      "dates": []
+    },
+    "10.1016/j.dental.2026.09.014": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0109564126004537",
+      "dates": []
+    },
+    "10.1016/j.dental.2026.09.005": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0109564126004276",
+      "dates": []
+    },
+    "10.1016/j.dental.2026.03.165": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0109564126002423",
+      "dates": []
+    },
+    "10.1016/j.dental.2026.04.018": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0109564126002800",
+      "dates": []
+    },
+    "10.1016/j.dental.2026.04.005": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0109564126002666",
+      "dates": []
+    },
+    "10.1016/j.dental.2026.04.009": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0109564126002708",
+      "dates": []
+    },
+    "10.1016/j.dental.2026.04.015": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0109564126002769",
+      "dates": []
+    },
+    "10.1016/j.dental.2026.04.014": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0109564126002745",
+      "dates": []
+    },
+    "10.1016/j.dental.2026.09.001": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0109564126004239",
+      "dates": []
+    },
+    "10.1016/j.dental.2026.09.006": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0109564126004288",
+      "dates": []
+    },
+    "10.1016/j.dental.2026.08.016": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0109564126004227",
+      "dates": []
+    },
+    "10.1016/j.dental.2026.09.003": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0109564126004252",
+      "dates": []
+    },
+    "10.1016/j.dental.2026.09.008": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0109564126004306",
+      "dates": []
+    },
+    "10.1016/j.dental.2026.09.007": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S010956412600429X",
+      "dates": []
+    },
+    "10.1016/j.dental.2026.08.014": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0109564126004203",
+      "dates": []
+    },
+    "10.1016/j.dental.2026.09.002": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0109564126004240",
+      "dates": []
+    },
+    "10.1016/j.dental.2026.09.011": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0109564126004331",
+      "dates": []
+    },
+    "10.1016/j.dental.2026.04.002": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0109564126002630",
+      "dates": []
+    },
+    "10.1016/j.dental.2026.04.010": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S010956412600271X",
+      "dates": []
+    },
+    "10.11607/ijp.9693": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://www.quintessence-publishing.com/__challenge?return=/usa/en/article/7114066/the-international-journal-of-prosthodontics/preprint/perceived-influence-of-social-media-among-specialist-dentists-a-pilot-cross-sectional-study",
+      "dates": []
+    },
+    "10.1016/j.jbiomech.2026.113481": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0021929026003362",
+      "dates": []
+    },
+    "10.1016/j.jbiomech.2026.113472": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0021929026003271",
+      "dates": []
+    },
+    "10.1016/j.jbiomech.2026.113508": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0021929026003635",
+      "dates": []
+    },
+    "10.1016/j.jbiomech.2026.113487": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0021929026003428",
+      "dates": []
+    },
+    "10.1016/j.jbiomech.2026.113535": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0021929026003908",
+      "dates": []
+    },
+    "10.1016/j.jbiomech.2026.113482": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0021929026003374",
+      "dates": []
+    },
+    "10.1016/j.jbiomech.2026.113507": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0021929026003623",
+      "dates": []
+    },
+    "10.1016/j.jbiomech.2026.113498": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0021929026003532",
+      "dates": []
+    },
+    "10.1016/j.jbiomech.2026.113485": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0021929026003404",
+      "dates": []
+    },
+    "10.1016/j.jbiomech.2026.113519": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S002192902600374X",
+      "dates": []
+    },
+    "10.1016/j.jbiomech.2026.113486": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0021929026003416",
+      "dates": []
+    },
+    "10.1016/j.jbiomech.2026.113524": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0021929026003799",
+      "dates": []
+    },
+    "10.1016/j.jbiomech.2026.113544": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0021929026003994",
+      "dates": []
+    },
+    "10.1016/j.jbiomech.2026.113483": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0021929026003386",
+      "dates": []
+    },
+    "10.1016/j.jbiomech.2026.113504": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0021929026003593",
+      "dates": []
+    },
+    "10.1016/j.jbiomech.2026.113509": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0021929026003647",
+      "dates": []
+    },
+    "10.1016/j.jbiomech.2026.113517": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0021929026003726",
+      "dates": []
+    },
+    "10.1016/s0021-9290(26)00417-3": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0021929026004173",
+      "dates": []
+    },
+    "10.1016/j.jbiomech.2026.113548": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0021929026004033",
+      "dates": []
+    },
+    "10.1016/j.jbiomech.2026.113553": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0021929026004082",
+      "dates": []
+    },
+    "10.1016/j.jbiomech.2026.113545": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0021929026004008",
+      "dates": []
+    },
+    "10.1016/j.jbiomech.2026.113554": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0021929026004094",
+      "dates": []
+    },
+    "10.1016/j.jbiomech.2026.113546": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S002192902600401X",
+      "dates": []
+    },
+    "10.1016/j.jbiomech.2026.113518": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0021929026003738",
+      "dates": []
+    },
+    "10.1016/j.jbiomech.2026.113514": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0021929026003696",
+      "dates": []
+    },
+    "10.1016/j.jbiomech.2026.113505": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S002192902600360X",
+      "dates": []
+    },
+    "10.1016/j.jbiomech.2026.113532": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0021929026003878",
+      "dates": []
+    },
+    "10.1016/j.jbiomech.2026.113521": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0021929026003763",
+      "dates": []
+    },
+    "10.1016/j.jbiomech.2026.113536": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S002192902600391X",
+      "dates": []
+    },
+    "10.1016/j.jbiomech.2026.113499": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0021929026003544",
+      "dates": []
+    },
+    "10.1016/j.jbiomech.2026.113525": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0021929026003805",
+      "dates": []
+    },
+    "10.1016/j.jbiomech.2026.113539": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0021929026003945",
+      "dates": []
+    },
+    "10.1016/j.jbiomech.2026.113501": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0021929026003568",
+      "dates": []
+    },
+    "10.1016/j.jbiomech.2026.113541": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0021929026003969",
+      "dates": []
+    },
+    "10.1016/j.jbiomech.2026.113542": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0021929026003970",
+      "dates": []
+    },
+    "10.1016/j.jbiomech.2026.113506": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0021929026003611",
+      "dates": []
+    },
+    "10.1016/j.jbiomech.2026.113496": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0021929026003519",
+      "dates": []
+    },
+    "10.1016/j.jbiomech.2026.113540": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0021929026003957",
+      "dates": []
+    },
+    "10.1016/j.jbiomech.2026.113515": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0021929026003702",
+      "dates": []
+    },
+    "10.1016/j.jbiomech.2026.113484": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0021929026003398",
+      "dates": []
+    },
+    "10.1016/j.jbiomech.2026.113523": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0021929026003787",
+      "dates": []
+    },
+    "10.1016/j.jbiomech.2026.113538": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0021929026003933",
+      "dates": []
+    },
+    "10.1016/j.jbiomech.2026.113529": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0021929026003842",
+      "dates": []
+    },
+    "10.1016/j.jbiomech.2026.113547": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0021929026004021",
+      "dates": []
+    },
+    "10.1016/j.jbiomech.2026.113431": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0021929026002861",
+      "dates": []
+    },
+    "10.1016/j.jbiomech.2026.113516": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0021929026003714",
+      "dates": []
+    },
+    "10.1016/j.jbiomech.2026.113528": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0021929026003830",
+      "dates": []
+    },
+    "10.1016/j.jbiomech.2026.113527": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0021929026003829",
+      "dates": []
+    },
+    "10.1016/j.jbiomech.2026.113549": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0021929026004045",
+      "dates": []
+    },
+    "10.1016/j.jbiomech.2026.113530": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0021929026003854",
+      "dates": []
+    },
+    "10.1016/j.jbiomech.2026.113533": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S002192902600388X",
+      "dates": []
+    },
+    "10.1016/j.jbiomech.2026.113497": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0021929026003520",
+      "dates": []
+    },
+    "10.1016/j.jbiomech.2026.113500": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0021929026003556",
+      "dates": []
+    },
+    "10.1016/j.jbiomech.2026.113503": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0021929026003581",
+      "dates": []
+    },
+    "10.1016/j.jbiomech.2026.113495": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0021929026003507",
+      "dates": []
+    },
+    "10.1016/j.jbiomech.2026.113513": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0021929026003684",
+      "dates": []
+    },
+    "10.1016/j.jbiomech.2026.113471": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S002192902600326X",
+      "dates": []
+    },
+    "10.1016/j.jbiomech.2026.113534": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0021929026003891",
+      "dates": []
+    },
+    "10.1016/j.jbiomech.2026.113522": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0021929026003775",
+      "dates": []
+    },
+    "10.1016/j.jbiomech.2026.113502": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S002192902600357X",
+      "dates": []
+    },
+    "10.1016/j.jbiomech.2026.113512": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0021929026003672",
+      "dates": []
+    },
+    "10.1016/j.jbiomech.2026.113531": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0021929026003866",
+      "dates": []
+    },
+    "10.1016/j.jbiomech.2026.113526": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0021929026003817",
+      "dates": []
+    },
+    "10.1016/j.jdent.2026.106752": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0300571226004227",
+      "dates": []
+    },
+    "10.1016/j.jdent.2026.106570": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0300571226002423",
+      "dates": []
+    },
+    "10.1016/j.jdent.2026.106793": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S030057122600463X",
+      "dates": []
+    },
+    "10.1016/j.jdent.2026.107046": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0300571226007153",
+      "dates": []
+    },
+    "10.1016/j.jdent.2026.106716": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0300571226003866",
+      "dates": []
+    },
+    "10.1016/j.jdent.2026.106761": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0300571226004318",
+      "dates": []
+    },
+    "10.1016/j.jdent.2026.106717": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0300571226003878",
+      "dates": []
+    },
+    "10.1016/j.jdent.2026.106721": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S030057122600391X",
+      "dates": []
+    },
+    "10.1016/j.jdent.2026.107054": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0300571226007232",
+      "dates": []
+    },
+    "10.1016/j.jdent.2026.106770": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0300571226004409",
+      "dates": []
+    },
+    "10.1016/j.jdent.2026.106760": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0300571226004306",
+      "dates": []
+    },
+    "10.1016/j.jdent.2026.106753": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0300571226004239",
+      "dates": []
+    },
+    "10.1016/j.jdent.2026.106762": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S030057122600432X",
+      "dates": []
+    },
+    "10.1016/j.jdent.2026.107052": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0300571226007219",
+      "dates": []
+    },
+    "10.1016/j.jdent.2026.106995": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0300571226006652",
+      "dates": []
+    },
+    "10.1016/j.jdent.2026.106784": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0300571226004549",
+      "dates": []
+    },
+    "10.1016/j.jdent.2026.106743": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0300571226004136",
+      "dates": []
+    },
+    "10.1016/j.jdent.2026.106751": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0300571226004215",
+      "dates": []
+    },
+    "10.1016/j.jdent.2026.106712": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0300571226003829",
+      "dates": []
+    },
+    "10.1016/j.jdent.2026.106701": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0300571226003726",
+      "dates": []
+    },
+    "10.1016/j.jdent.2026.106759": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S030057122600429X",
+      "dates": []
+    },
+    "10.1016/s0300-5712(26)00487-2": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0300571226004872",
+      "dates": []
+    },
+    "10.1016/j.jdent.2026.106676": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0300571226003477",
+      "dates": []
+    },
+    "10.1016/j.jdent.2026.106786": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0300571226004562",
+      "dates": []
+    },
+    "10.1016/j.jdent.2026.106750": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0300571226004203",
+      "dates": []
+    },
+    "10.1016/j.jdent.2026.106780": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0300571226004501",
+      "dates": []
+    },
+    "10.1016/j.jdent.2026.106704": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0300571226003751",
+      "dates": []
+    },
+    "10.1016/j.jdent.2026.106779": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0300571226004495",
+      "dates": []
+    },
+    "10.1016/j.jdent.2026.106776": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S030057122600446X",
+      "dates": []
+    },
+    "10.1016/j.jdent.2026.106738": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0300571226004082",
+      "dates": []
+    },
+    "10.1016/j.jdent.2026.106723": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0300571226003933",
+      "dates": []
+    },
+    "10.1016/j.jdent.2026.106782": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0300571226004525",
+      "dates": []
+    },
+    "10.1016/j.jdent.2026.107083": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0300571226007529",
+      "dates": []
+    },
+    "10.1016/j.jdent.2026.107058": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S030057122600727X",
+      "dates": []
+    },
+    "10.1016/j.jdent.2026.106741": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0300571226004112",
+      "dates": []
+    },
+    "10.1016/j.jdent.2026.106778": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0300571226004483",
+      "dates": []
+    },
+    "10.1016/j.jdent.2026.106641": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S030057122600312X",
+      "dates": []
+    },
+    "10.1016/j.jdent.2026.106781": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0300571226004513",
+      "dates": []
+    },
+    "10.1016/j.jdent.2026.106735": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0300571226004057",
+      "dates": []
+    },
+    "10.1016/j.jdent.2026.106789": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0300571226004598",
+      "dates": []
+    },
+    "10.1016/j.jdent.2026.106763": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0300571226004331",
+      "dates": []
+    },
+    "10.1016/j.jdent.2026.106795": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0300571226004653",
+      "dates": []
+    },
+    "10.1016/j.jdent.2026.106777": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0300571226004471",
+      "dates": []
+    },
+    "10.1016/j.jdent.2026.106785": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0300571226004550",
+      "dates": []
+    },
+    "10.1016/j.joen.2026.06.001": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0099239926003067",
+      "dates": []
+    },
+    "10.1016/j.joen.2026.05.010": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0099239926002761",
+      "dates": []
+    },
+    "10.1016/s0099-2399(26)00414-0": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0099239926004140",
+      "dates": []
+    },
+    "10.1016/j.joen.2026.09.007": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0099239926005170",
+      "dates": []
+    },
+    "10.1016/j.joen.2026.09.009": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0099239926005182",
+      "dates": []
+    },
+    "10.1016/j.joen.2026.04.019": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0099239926002190",
+      "dates": []
+    },
+    "10.1016/j.joen.2026.04.017": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0099239926002499",
+      "dates": []
+    },
+    "10.1016/j.joen.2026.09.008": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0099239926005169",
+      "dates": []
+    },
+    "10.1016/j.joen.2026.09.003": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0099239926005005",
+      "dates": []
+    },
+    "10.1016/j.joen.2026.06.002": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0099239926003079",
+      "dates": []
+    },
+    "10.1016/j.joen.2026.04.018": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0099239926002505",
+      "dates": []
+    },
+    "10.1016/j.joen.2026.09.006": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0099239926005030",
+      "dates": []
+    },
+    "10.1016/s0099-2399(26)00430-9": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0099239926004309",
+      "dates": []
+    },
+    "10.1016/s0099-2399(26)00391-2": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0099239926003912",
+      "dates": []
+    },
+    "10.1016/j.joen.2026.05.005": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S009923992600258X",
+      "dates": []
+    },
+    "10.1016/j.joen.2026.09.002": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0099239926004991",
+      "dates": []
+    },
+    "10.1016/j.joen.2026.08.037": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0099239926004693",
+      "dates": []
+    },
+    "10.1016/s0099-2399(26)00394-8": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0099239926003948",
+      "dates": []
+    },
+    "10.1016/j.joen.2026.03.005": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0099239926001299",
+      "dates": []
+    },
+    "10.1016/j.joen.2026.09.011": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0099239926005200",
+      "dates": []
+    },
+    "10.1016/j.joen.2026.05.008": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0099239926002748",
+      "dates": []
+    },
+    "10.1016/j.joen.2026.09.010": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0099239926005194",
+      "dates": []
+    },
+    "10.1016/j.joen.2026.07.021": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0099239926003882",
+      "dates": []
+    },
+    "10.1016/j.joen.2026.02.002": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0099239926000336",
+      "dates": []
+    },
+    "10.1016/j.joen.2026.05.009": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S009923992600275X",
+      "dates": []
+    },
+    "10.1016/j.joen.2026.05.002": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0099239926002529",
+      "dates": []
+    },
+    "10.1016/j.joen.2026.09.004": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0099239926005017",
+      "dates": []
+    },
+    "10.1016/j.joen.2026.09.005": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0099239926005029",
+      "dates": []
+    },
+    "10.1016/j.joen.2026.04.013": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0099239926002189",
+      "dates": []
+    },
+    "10.1016/j.joen.2026.02.003": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0099239926000361",
+      "dates": []
+    },
+    "10.1016/s0099-2399(26)00393-6": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0099239926003936",
+      "dates": []
+    },
+    "10.1016/j.joen.2026.09.012": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0099239926005212",
+      "dates": []
+    },
+    "10.1016/j.joen.2026.05.003": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0099239926002530",
+      "dates": []
+    },
+    "10.1016/j.joen.2026.05.007": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S009923992600261X",
+      "dates": []
+    },
+    "10.1016/j.joen.2026.05.006": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0099239926002608",
+      "dates": []
+    },
+    "10.1016/j.joen.2026.05.012": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0099239926003055",
+      "dates": []
+    },
+    "10.1016/j.joen.2026.05.004": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0099239926002591",
+      "dates": []
+    },
+    "10.1016/j.prosdent.2026.07.035": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S002239132600630X",
+      "dates": []
+    },
+    "10.1016/j.prosdent.2026.07.034": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0022391326006281",
+      "dates": []
+    },
+    "10.1016/j.prosdent.2026.05.045": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0022391326003963",
+      "dates": []
+    },
+    "10.1016/j.prosdent.2026.08.017": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0022391326005913",
+      "dates": []
+    },
+    "10.1016/j.prosdent.2026.08.015": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0022391326005883",
+      "dates": []
+    },
+    "10.1016/j.prosdent.2026.08.020": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0022391326005937",
+      "dates": []
+    },
+    "10.1016/j.prosdent.2026.05.048": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0022391326004002",
+      "dates": []
+    },
+    "10.1016/j.prosdent.2026.05.050": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0022391326003987",
+      "dates": []
+    },
+    "10.1016/j.prosdent.2026.05.046": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0022391326003975",
+      "dates": []
+    },
+    "10.1016/j.prosdent.2026.06.008": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S002239132600449X",
+      "dates": []
+    },
+    "10.1016/j.prosdent.2026.09.008": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0022391326006396",
+      "dates": []
+    },
+    "10.1016/j.prosdent.2026.06.009": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0022391326004506",
+      "dates": []
+    },
+    "10.1016/j.prosdent.2026.08.029": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0022391326006293",
+      "dates": []
+    },
+    "10.1016/j.prosdent.2026.08.007": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0022391326005792",
+      "dates": []
+    },
+    "10.1016/j.prosdent.2026.06.013": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0022391326004531",
+      "dates": []
+    },
+    "10.1016/j.prosdent.2026.03.022": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0022391326002088",
+      "dates": []
+    },
+    "10.1016/j.prosdent.2026.04.003": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0022391326002428",
+      "dates": []
+    },
+    "10.1016/j.prosdent.2026.08.004": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0022391326005780",
+      "dates": []
+    },
+    "10.1016/j.prosdent.2026.08.008": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0022391326005809",
+      "dates": []
+    },
+    "10.1016/j.prosdent.2026.05.041": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0022391326003860",
+      "dates": []
+    },
+    "10.1016/j.prosdent.2026.06.006": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0022391326004427",
+      "dates": []
+    },
+    "10.1016/j.prosdent.2026.08.021": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0022391326005950",
+      "dates": []
+    },
+    "10.1016/j.prosdent.2026.07.002": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0022391326004774",
+      "dates": []
+    },
+    "10.1016/j.prosdent.2026.08.010": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0022391326005846",
+      "dates": []
+    },
+    "10.1016/j.prosdent.2026.05.037": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0022391326003793",
+      "dates": []
+    },
+    "10.1016/j.prosdent.2025.11.052": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0022391326004403",
+      "dates": []
+    },
+    "10.1016/j.prosdent.2026.08.012": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S002239132600586X",
+      "dates": []
+    },
+    "10.1016/j.prosdent.2026.05.051": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0022391326004026",
+      "dates": []
+    },
+    "10.1016/s0022-3913(26)00566-4": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0022391326005664",
+      "dates": []
+    },
+    "10.1016/j.prosdent.2026.05.033": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0022391326003744",
+      "dates": []
+    },
+    "10.1016/j.prosdent.2026.08.006": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0022391326005834",
+      "dates": []
+    },
+    "10.1016/j.prosdent.2026.09.005": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0022391326006256",
+      "dates": []
+    },
+    "10.1016/j.prosdent.2026.05.042": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0022391326003811",
+      "dates": []
+    },
+    "10.1016/j.prosdent.2026.06.002": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0022391326003884",
+      "dates": []
+    },
+    "10.1016/j.prosdent.2026.05.043": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0022391326003835",
+      "dates": []
+    },
+    "10.1016/j.prosdent.2026.06.007": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0022391326004476",
+      "dates": []
+    },
+    "10.1016/j.prosdent.2026.09.009": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0022391326006402",
+      "dates": []
+    },
+    "10.1016/j.prosdent.2026.09.002": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0022391326006232",
+      "dates": []
+    },
+    "10.1016/j.prosdent.2026.05.038": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0022391326003756",
+      "dates": []
+    },
+    "10.1016/j.prosdent.2026.06.018": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0022391326004452",
+      "dates": []
+    },
+    "10.1016/j.prosdent.2026.09.003": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0022391326006220",
+      "dates": []
+    },
+    "10.1016/j.prosdent.2026.08.024": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0022391326006335",
+      "dates": []
+    },
+    "10.1016/j.prosdent.2026.09.004": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0022391326006244",
+      "dates": []
+    },
+    "10.1016/j.prosdent.2026.08.002": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S002239132600572X",
+      "dates": []
+    },
+    "10.1016/j.prosdent.2026.09.001": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0022391326006219",
+      "dates": []
+    },
+    "10.1016/j.prosdent.2026.08.014": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0022391326005895",
+      "dates": []
+    },
+    "10.1016/j.prosdent.2026.06.004": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0022391326004063",
+      "dates": []
+    },
+    "10.1016/j.prosdent.2026.05.057": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0022391326004415",
+      "dates": []
+    },
+    "10.1016/j.prosdent.2026.08.019": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0022391326005949",
+      "dates": []
+    },
+    "10.1016/j.prosdent.2026.08.016": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0022391326005901",
+      "dates": []
+    },
+    "10.1016/j.prosdent.2026.08.022": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0022391326005962",
+      "dates": []
+    },
+    "10.1016/j.prosdent.2026.08.025": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0022391326006323",
+      "dates": []
+    },
+    "10.1016/j.prosdent.2026.06.015": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0022391326004488",
+      "dates": []
+    },
+    "10.1016/j.prosdent.2026.05.040": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0022391326003823",
+      "dates": []
+    },
+    "10.1016/j.prosdent.2026.02.054": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0022391326002842",
+      "dates": []
+    },
+    "10.1016/j.prosdent.2026.04.033": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0022391326002970",
+      "dates": []
+    },
+    "10.1016/j.prosdent.2026.07.033": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0022391326005822",
+      "dates": []
+    },
+    "10.1016/j.prosdent.2026.03.050": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0022391326002908",
+      "dates": []
+    },
+    "10.1016/j.prosdent.2026.06.044": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0022391326005767",
+      "dates": []
+    },
+    "10.1016/j.prosdent.2026.06.043": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0022391326005731",
+      "dates": []
+    },
+    "10.1016/j.prosdent.2026.04.041": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0022391326003859",
+      "dates": []
+    },
+    "10.1016/j.prosdent.2026.03.051": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0022391326003616",
+      "dates": []
+    },
+    "10.1016/j.prosdent.2026.03.049": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0022391326002556",
+      "dates": []
+    },
+    "10.1016/j.prosdent.2026.04.017": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0022391326002878",
+      "dates": []
+    },
+    "10.1016/j.prosdent.2026.06.014": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0022391326004543",
+      "dates": []
+    },
+    "10.1016/j.prosdent.2026.07.022": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0022391326005342",
+      "dates": []
+    },
+    "10.1016/s0022-3913(26)00569-x": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S002239132600569X",
+      "dates": []
+    },
+    "10.1016/j.prosdent.2026.05.026": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0022391326003720",
+      "dates": []
+    },
+    "10.1016/j.prosdent.2026.09.006": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0022391326006360",
+      "dates": []
+    },
+    "10.1016/j.prosdent.2026.05.044": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0022391326003896",
+      "dates": []
+    },
+    "10.1016/j.prosdent.2026.08.030": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0022391326006372",
+      "dates": []
+    },
+    "10.1016/j.prosdent.2026.04.027": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0022391326002994",
+      "dates": []
+    },
+    "10.1016/j.prosdent.2026.04.019": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0022391326002891",
+      "dates": []
+    },
+    "10.1016/j.prosdent.2026.08.011": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0022391326005858",
+      "dates": []
+    },
+    "10.1016/j.prosdent.2026.05.058": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0022391326004828",
+      "dates": []
+    },
+    "10.1016/j.prosdent.2026.06.001": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0022391326003847",
+      "dates": []
+    },
+    "10.1016/j.prosdent.2026.07.018": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0022391326005238",
+      "dates": []
+    },
+    "10.1016/j.prosdent.2026.05.020": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0022391326003604",
+      "dates": []
+    },
+    "10.1016/j.prosdent.2026.04.018": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S002239132600288X",
+      "dates": []
+    },
+    "10.1016/j.prosdent.2026.04.023": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0022391326002854",
+      "dates": []
+    },
+    "10.1016/j.prosdent.2026.08.005": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0022391326005779",
+      "dates": []
+    },
+    "10.1016/j.prosdent.2026.08.001": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0022391326005743",
+      "dates": []
+    },
+    "10.1016/j.prosdent.2026.04.010": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S002239132600257X",
+      "dates": []
+    },
+    "10.1016/j.prosdent.2026.05.049": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0022391326004014",
+      "dates": []
+    },
+    "10.1016/j.prosdent.2026.08.009": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0022391326005810",
+      "dates": []
+    },
+    "10.1016/j.prosdent.2026.06.011": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S002239132600452X",
+      "dates": []
+    },
+    "10.1016/j.prosdent.2026.05.035": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S002239132600380X",
+      "dates": []
+    },
+    "10.1016/s0022-3913(26)00567-6": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0022391326005676",
+      "dates": []
+    },
+    "10.1016/j.prosdent.2026.05.052": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0022391326004038",
+      "dates": []
+    },
+    "10.1016/j.prosdent.2026.06.005": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0022391326004051",
+      "dates": []
+    },
+    "10.1016/s0022-3913(26)00568-8": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0022391326005688",
+      "dates": []
+    },
+    "10.1016/j.prosdent.2026.05.053": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S002239132600404X",
+      "dates": []
+    },
+    "10.1016/j.prosdent.2026.06.017": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0022391326004439",
+      "dates": []
+    },
+    "10.1016/j.prosdent.2026.05.047": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0022391326003999",
+      "dates": []
+    },
+    "10.1016/j.prosdent.2026.08.018": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0022391326005925",
+      "dates": []
+    },
+    "10.1016/j.prosdent.2026.06.003": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0022391326003872",
+      "dates": []
+    },
+    "10.1016/j.jeurceramsoc.2026.118350": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0955221926002268",
+      "dates": []
+    },
+    "10.1016/j.jeurceramsoc.2026.118339": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0955221926002153",
+      "dates": []
+    },
+    "10.1016/j.jeurceramsoc.2026.118315": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0955221926001913",
+      "dates": []
+    },
+    "10.1016/j.jeurceramsoc.2026.118372": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0955221926002487",
+      "dates": []
+    },
+    "10.1016/j.jeurceramsoc.2026.118415": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0955221926002918",
+      "dates": []
+    },
+    "10.1016/j.jeurceramsoc.2026.118369": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0955221926002451",
+      "dates": []
+    },
+    "10.1016/j.jeurceramsoc.2026.118335": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0955221926002116",
+      "dates": []
+    },
+    "10.1016/j.jeurceramsoc.2026.118398": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0955221926002748",
+      "dates": []
+    },
+    "10.1016/j.jeurceramsoc.2026.118316": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0955221926001925",
+      "dates": []
+    },
+    "10.1016/j.jeurceramsoc.2026.118365": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0955221926002414",
+      "dates": []
+    },
+    "10.1016/j.jeurceramsoc.2026.118377": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0955221926002530",
+      "dates": []
+    },
+    "10.1016/j.jeurceramsoc.2026.118332": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0955221926002086",
+      "dates": []
+    },
+    "10.1016/j.jeurceramsoc.2026.118373": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0955221926002499",
+      "dates": []
+    },
+    "10.1016/j.jeurceramsoc.2026.118391": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0955221926002670",
+      "dates": []
+    },
+    "10.1016/j.jeurceramsoc.2026.118333": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0955221926002098",
+      "dates": []
+    },
+    "10.1016/j.jeurceramsoc.2026.118382": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S095522192600258X",
+      "dates": []
+    },
+    "10.1016/j.jeurceramsoc.2026.118380": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0955221926002566",
+      "dates": []
+    },
+    "10.1016/j.jeurceramsoc.2026.118393": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0955221926002694",
+      "dates": []
+    },
+    "10.1016/j.jeurceramsoc.2026.118330": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0955221926002062",
+      "dates": []
+    },
+    "10.1016/j.jeurceramsoc.2026.118318": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0955221926001949",
+      "dates": []
+    },
+    "10.1016/j.jeurceramsoc.2026.118327": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0955221926002037",
+      "dates": []
+    },
+    "10.1016/j.jeurceramsoc.2026.118355": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0955221926002311",
+      "dates": []
+    },
+    "10.1016/j.jeurceramsoc.2026.118319": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0955221926001950",
+      "dates": []
+    },
+    "10.1016/j.jeurceramsoc.2026.118386": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0955221926002621",
+      "dates": []
+    },
+    "10.1016/j.jeurceramsoc.2026.118367": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0955221926002438",
+      "dates": []
+    },
+    "10.1016/j.jeurceramsoc.2026.118425": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0955221926003018",
+      "dates": []
+    },
+    "10.1016/j.jeurceramsoc.2026.118413": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S095522192600289X",
+      "dates": []
+    },
+    "10.1016/j.jeurceramsoc.2026.118340": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0955221926002165",
+      "dates": []
+    },
+    "10.1016/j.jeurceramsoc.2026.118353": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0955221926002293",
+      "dates": []
+    },
+    "10.1016/j.jeurceramsoc.2026.118440": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S095522192600316X",
+      "dates": []
+    },
+    "10.1016/j.jeurceramsoc.2026.118321": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0955221926001974",
+      "dates": []
+    },
+    "10.1016/j.jeurceramsoc.2026.118385": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S095522192600261X",
+      "dates": []
+    },
+    "10.1016/j.jeurceramsoc.2026.118390": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0955221926002669",
+      "dates": []
+    },
+    "10.1016/j.jeurceramsoc.2026.118322": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0955221926001986",
+      "dates": []
+    },
+    "10.1016/j.jeurceramsoc.2026.118387": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0955221926002633",
+      "dates": []
+    },
+    "10.1016/j.jeurceramsoc.2026.118426": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S095522192600302X",
+      "dates": []
+    },
+    "10.1016/j.jeurceramsoc.2026.118384": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0955221926002608",
+      "dates": []
+    },
+    "10.1016/s0955-2219(26)00282-7": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0955221926002827",
+      "dates": []
+    },
+    "10.1016/s0955-2219(26)00349-3": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0955221926003493",
+      "dates": []
+    },
+    "10.1016/j.jeurceramsoc.2026.118310": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S095522192600186X",
+      "dates": []
+    },
+    "10.1016/j.jeurceramsoc.2026.118402": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0955221926002785",
+      "dates": []
+    },
+    "10.1016/j.jeurceramsoc.2026.118364": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0955221926002402",
+      "dates": []
+    },
+    "10.1016/j.jeurceramsoc.2026.118412": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0955221926002888",
+      "dates": []
+    },
+    "10.1016/j.jeurceramsoc.2026.118414": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0955221926002906",
+      "dates": []
+    },
+    "10.1016/j.jeurceramsoc.2026.118429": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0955221926003055",
+      "dates": []
+    },
+    "10.1016/j.jeurceramsoc.2026.118336": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0955221926002128",
+      "dates": []
+    },
+    "10.1016/j.jeurceramsoc.2026.118409": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0955221926002852",
+      "dates": []
+    },
+    "10.1016/j.jeurceramsoc.2026.118419": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0955221926002955",
+      "dates": []
+    },
+    "10.1016/j.jeurceramsoc.2026.118411": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0955221926002876",
+      "dates": []
+    },
+    "10.1016/j.jeurceramsoc.2026.118326": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0955221926002025",
+      "dates": []
+    },
+    "10.1016/j.jeurceramsoc.2026.118360": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0955221926002360",
+      "dates": []
+    },
+    "10.1016/j.jeurceramsoc.2026.118378": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0955221926002542",
+      "dates": []
+    },
+    "10.1016/j.jeurceramsoc.2026.118361": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0955221926002372",
+      "dates": []
+    },
+    "10.1016/j.jeurceramsoc.2026.118383": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0955221926002591",
+      "dates": []
+    },
+    "10.1016/j.jeurceramsoc.2026.118394": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0955221926002700",
+      "dates": []
+    },
+    "10.1016/j.jeurceramsoc.2026.118312": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0955221926001883",
+      "dates": []
+    },
+    "10.1016/j.jeurceramsoc.2026.118424": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0955221926003006",
+      "dates": []
+    },
+    "10.1016/j.jeurceramsoc.2026.118381": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0955221926002578",
+      "dates": []
+    },
+    "10.1016/j.jeurceramsoc.2026.118370": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0955221926002463",
+      "dates": []
+    },
+    "10.1016/j.jeurceramsoc.2026.118356": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0955221926002323",
+      "dates": []
+    },
+    "10.1016/j.jeurceramsoc.2026.118317": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0955221926001937",
+      "dates": []
+    },
+    "10.1016/j.jeurceramsoc.2026.118337": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S095522192600213X",
+      "dates": []
+    },
+    "10.1016/j.jeurceramsoc.2026.118338": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0955221926002141",
+      "dates": []
+    },
+    "10.1016/j.jeurceramsoc.2026.118437": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0955221926003134",
+      "dates": []
+    },
+    "10.1016/j.jeurceramsoc.2026.118420": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0955221926002967",
+      "dates": []
+    },
+    "10.1016/j.jeurceramsoc.2026.118423": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0955221926002992",
+      "dates": []
+    },
+    "10.1016/j.jeurceramsoc.2026.118882": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0955221926007582",
+      "dates": []
+    },
+    "10.1016/j.jeurceramsoc.2026.118307": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0955221926001834",
+      "dates": []
+    },
+    "10.1016/j.jeurceramsoc.2026.118376": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0955221926002529",
+      "dates": []
+    },
+    "10.1016/j.jeurceramsoc.2026.118280": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0955221926001561",
+      "dates": []
+    },
+    "10.1016/j.jeurceramsoc.2026.118368": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S095522192600244X",
+      "dates": []
+    },
+    "10.1016/j.jeurceramsoc.2026.118311": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0955221926001871",
+      "dates": []
+    },
+    "10.1016/j.jeurceramsoc.2026.118421": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0955221926002979",
+      "dates": []
+    },
+    "10.1016/j.jeurceramsoc.2026.118304": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0955221926001809",
+      "dates": []
+    },
+    "10.1016/j.jeurceramsoc.2026.118324": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0955221926002001",
+      "dates": []
+    },
+    "10.1016/j.jeurceramsoc.2026.118278": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0955221926001548",
+      "dates": []
+    },
+    "10.1016/j.jeurceramsoc.2026.118422": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0955221926002980",
+      "dates": []
+    },
+    "10.1016/j.jeurceramsoc.2026.118410": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0955221926002864",
+      "dates": []
+    },
+    "10.1016/j.jeurceramsoc.2026.118334": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0955221926002104",
+      "dates": []
+    },
+    "10.1016/j.jeurceramsoc.2026.118320": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0955221926001962",
+      "dates": []
+    },
+    "10.1016/j.jeurceramsoc.2026.118354": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S095522192600230X",
+      "dates": []
+    },
+    "10.1016/j.jeurceramsoc.2026.118357": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0955221926002335",
+      "dates": []
+    },
+    "10.1016/j.jeurceramsoc.2026.118359": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0955221926002359",
+      "dates": []
+    },
+    "10.1016/j.jeurceramsoc.2026.118309": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0955221926001858",
+      "dates": []
+    },
+    "10.1016/j.jeurceramsoc.2026.118371": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0955221926002475",
+      "dates": []
+    },
+    "10.1016/j.jeurceramsoc.2026.118399": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S095522192600275X",
+      "dates": []
+    },
+    "10.1016/j.jeurceramsoc.2026.118323": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0955221926001998",
+      "dates": []
+    },
+    "10.1016/j.jeurceramsoc.2026.118396": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0955221926002724",
+      "dates": []
+    },
+    "10.1016/j.jeurceramsoc.2026.118388": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0955221926002645",
+      "dates": []
+    },
+    "10.1016/j.jeurceramsoc.2026.118374": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0955221926002505",
+      "dates": []
+    },
+    "10.1016/j.jeurceramsoc.2026.118358": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0955221926002347",
+      "dates": []
+    },
+    "10.1016/j.jeurceramsoc.2026.118375": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0955221926002517",
+      "dates": []
+    },
+    "10.1016/j.jeurceramsoc.2026.118279": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S095522192600155X",
+      "dates": []
+    },
+    "10.1016/j.jeurceramsoc.2026.118392": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0955221926002682",
+      "dates": []
+    },
+    "10.1016/j.jeurceramsoc.2026.118308": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0955221926001846",
+      "dates": []
+    },
+    "10.1016/j.jeurceramsoc.2026.118331": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0955221926002074",
+      "dates": []
+    },
+    "10.1016/j.jeurceramsoc.2026.118305": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0955221926001810",
+      "dates": []
+    },
+    "10.1016/j.jeurceramsoc.2026.118362": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0955221926002384",
+      "dates": []
+    },
+    "10.1016/j.jeurceramsoc.2026.118329": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0955221926002050",
+      "dates": []
+    },
+    "10.1016/j.jeurceramsoc.2026.118441": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0955221926003171",
+      "dates": []
+    },
+    "10.1016/j.jeurceramsoc.2026.118347": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0955221926002232",
+      "dates": []
+    },
+    "10.1016/j.jeurceramsoc.2026.118314": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0955221926001901",
+      "dates": []
+    },
+    "10.1016/j.jeurceramsoc.2026.118430": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0955221926003067",
+      "dates": []
+    },
+    "10.1016/j.jeurceramsoc.2026.118395": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0955221926002712",
+      "dates": []
+    },
+    "10.1016/j.jeurceramsoc.2026.118328": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0955221926002049",
+      "dates": []
+    },
+    "10.1016/j.jeurceramsoc.2026.118352": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0955221926002281",
+      "dates": []
+    },
+    "10.1016/j.jeurceramsoc.2026.118325": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0955221926002013",
+      "dates": []
+    },
+    "10.1016/j.jeurceramsoc.2026.118379": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0955221926002554",
+      "dates": []
+    },
+    "10.1016/j.jeurceramsoc.2026.118363": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0955221926002396",
+      "dates": []
+    },
+    "10.1016/j.jeurceramsoc.2026.118351": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S095522192600227X",
+      "dates": []
+    },
+    "10.1016/j.jmbbm.2026.107520": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S175161612600189X",
+      "dates": []
+    },
+    "10.1016/j.jmbbm.2026.107528": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S1751616126001979",
+      "dates": []
+    },
+    "10.1016/j.jmbbm.2026.107508": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S1751616126001773",
+      "dates": []
+    },
+    "10.1016/j.jmbbm.2026.107504": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S1751616126001736",
+      "dates": []
+    },
+    "10.1016/j.jmbbm.2026.107527": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S1751616126001967",
+      "dates": []
+    },
+    "10.1016/j.jmbbm.2026.107514": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S1751616126001839",
+      "dates": []
+    },
+    "10.1016/j.jmbbm.2026.107482": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S1751616126001517",
+      "dates": []
+    },
+    "10.1016/j.jmbbm.2026.107512": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S1751616126001815",
+      "dates": []
+    },
+    "10.1016/j.jmbbm.2026.107489": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S175161612600158X",
+      "dates": []
+    },
+    "10.1016/j.jmbbm.2026.107522": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S1751616126001918",
+      "dates": []
+    },
+    "10.1016/j.jmbbm.2026.107510": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S1751616126001797",
+      "dates": []
+    },
+    "10.1016/j.jmbbm.2026.107486": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S1751616126001554",
+      "dates": []
+    },
+    "10.1016/j.jmbbm.2026.107518": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S1751616126001876",
+      "dates": []
+    },
+    "10.1016/j.jmbbm.2026.107515": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S1751616126001840",
+      "dates": []
+    },
+    "10.1016/s1751-6161(26)00214-6": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S1751616126002146",
+      "dates": []
+    },
+    "10.1016/j.jmbbm.2026.107501": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S1751616126001700",
+      "dates": []
+    },
+    "10.1016/j.jmbbm.2026.107513": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S1751616126001827",
+      "dates": []
+    },
+    "10.1016/j.jmbbm.2026.107525": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S1751616126001943",
+      "dates": []
+    },
+    "10.1016/j.jmbbm.2026.107521": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S1751616126001906",
+      "dates": []
+    },
+    "10.1016/j.jmbbm.2026.107502": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S1751616126001712",
+      "dates": []
+    },
+    "10.1016/j.jmbbm.2026.107505": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S1751616126001748",
+      "dates": []
+    },
+    "10.1016/j.jmbbm.2026.107517": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S1751616126001864",
+      "dates": []
+    },
+    "10.1016/j.jmbbm.2026.107519": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S1751616126001888",
+      "dates": []
+    },
+    "10.1016/j.jmbbm.2026.107526": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S1751616126001955",
+      "dates": []
+    },
+    "10.1016/j.jmbbm.2026.107479": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S1751616126001487",
+      "dates": []
+    },
+    "10.1016/j.jmbbm.2026.107488": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S1751616126001578",
+      "dates": []
+    },
+    "10.1016/j.jmbbm.2026.107487": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S1751616126001566",
+      "dates": []
+    },
+    "10.1016/j.jmbbm.2026.107511": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S1751616126001803",
+      "dates": []
+    },
+    "10.1016/j.jmbbm.2026.107496": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S1751616126001657",
+      "dates": []
+    },
+    "10.1016/j.jmbbm.2026.107516": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S1751616126001852",
+      "dates": []
+    },
+    "10.1016/j.jmbbm.2026.107509": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S1751616126001785",
+      "dates": []
+    },
+    "10.1016/j.jmbbm.2026.107503": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S1751616126001724",
+      "dates": []
+    },
+    "10.1016/j.jmbbm.2026.107506": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S175161612600175X",
+      "dates": []
+    },
+    "10.1016/j.jmbbm.2026.107507": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S1751616126001761",
+      "dates": []
+    },
+    "10.1016/j.jmbbm.2026.107478": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S1751616126001475",
+      "dates": []
+    },
+    "10.2341/25-196-l": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://operative-dentistry.kglmeridian.com/view/journals/odnt/51/5/article-p441.xml",
+      "dates": []
+    },
+    "10.2341/25-119-c": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://operative-dentistry.kglmeridian.com/view/journals/odnt/51/5/article-p402.xml",
+      "dates": []
+    },
+    "10.2341/1559-2863-51-5-ii": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://operative-dentistry.kglmeridian.com/view/journals/odnt/51/5/article-pi_2.xml",
+      "dates": []
+    },
+    "10.2341/25-139-l": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://operative-dentistry.kglmeridian.com/view/journals/odnt/51/5/article-p413.xml",
+      "dates": []
+    },
+    "10.2341/25-170-l": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://operative-dentistry.kglmeridian.com/view/journals/odnt/51/5/article-p426.xml",
+      "dates": []
+    },
+    "10.2341/1559-2863-51-5-i": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://operative-dentistry.kglmeridian.com/view/journals/odnt/51/5/article-pi_1.xml",
+      "dates": []
+    },
+    "10.2341/26-032-l": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://operative-dentistry.kglmeridian.com/view/journals/odnt/51/5/article-p465.xml",
+      "dates": []
+    },
+    "10.2341/26-034-l": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://operative-dentistry.kglmeridian.com/view/journals/odnt/51/5/article-p479.xml",
+      "dates": []
+    },
+    "10.2341/26-065-l": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://operative-dentistry.kglmeridian.com/view/journals/odnt/51/5/article-p455.xml",
+      "dates": []
+    },
+    "10.2341/25-186-t": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://operative-dentistry.kglmeridian.com/view/journals/odnt/51/5/article-p393.xml",
+      "dates": []
+    }
+  }
+}

@@ -1,0 +1,885 @@
+{
+  "month": "2026-09",
+  "journal_count": 24,
+  "all_crossref_queries_succeeded": false,
+  "all_crossref_publication_queries_succeeded": false,
+  "independently_complete": false,
+  "journals": [
+    {
+      "journal": "Journal of Dental Research",
+      "group": "Zahnmedizin",
+      "publisher_platform": "sage",
+      "crossref_api_source": "https://api.crossref.org/works",
+      "publisher_article_evidence_urls": [],
+      "publisher_listing_urls": [],
+      "publisher_verified_date_source_urls": [],
+      "publisher_confirmed_month_missing_dois": [],
+      "publisher_confirmed_month_missing_count": 0,
+      "publisher_conflicting_verified_date_dois": [],
+      "publisher_report_comparison_available": true,
+      "publisher_coverage_reason": "No independent publisher listing attempted for this journal",
+      "crossref_publication_candidates": 8,
+      "crossref_publication_query": {
+        "status": "queried",
+        "error": null
+      },
+      "crossref_online_query": {
+        "status": "not_run"
+      },
+      "publisher_listing": {
+        "status": "not_implemented"
+      },
+      "publisher_article_pages_checked": 0,
+      "publisher_online_dates_verified": 0,
+      "publisher_online_dates_with_https_source": 0,
+      "publisher_online_date_conflicts": 0,
+      "publisher_report_date_conflicts": 0,
+      "publisher_missing_without_https_source_dois": [],
+      "included_articles": 8,
+      "included_with_publisher_evidence": 0,
+      "independently_exhaustive": false,
+      "reason": "No independent publisher listing attempted for this journal"
+    },
+    {
+      "journal": "Dental Materials",
+      "group": "Zahnmedizin",
+      "publisher_platform": "elsevier_sciencedirect",
+      "crossref_api_source": "https://api.crossref.org/works",
+      "publisher_article_evidence_urls": [],
+      "publisher_listing_urls": [],
+      "publisher_verified_date_source_urls": [],
+      "publisher_confirmed_month_missing_dois": [],
+      "publisher_confirmed_month_missing_count": 0,
+      "publisher_conflicting_verified_date_dois": [],
+      "publisher_report_comparison_available": true,
+      "publisher_coverage_reason": "No independent publisher listing attempted for this journal",
+      "crossref_publication_candidates": 33,
+      "crossref_publication_query": {
+        "status": "queried",
+        "error": null
+      },
+      "crossref_online_query": {
+        "status": "not_run"
+      },
+      "publisher_listing": {
+        "status": "not_implemented"
+      },
+      "publisher_article_pages_checked": 0,
+      "publisher_online_dates_verified": 0,
+      "publisher_online_dates_with_https_source": 0,
+      "publisher_online_date_conflicts": 0,
+      "publisher_report_date_conflicts": 0,
+      "publisher_missing_without_https_source_dois": [],
+      "included_articles": 0,
+      "included_with_publisher_evidence": 0,
+      "independently_exhaustive": false,
+      "reason": "No independent publisher listing attempted for this journal"
+    },
+    {
+      "journal": "Journal of Dentistry",
+      "group": "Zahnmedizin",
+      "publisher_platform": "elsevier_sciencedirect",
+      "crossref_api_source": "https://api.crossref.org/works",
+      "publisher_article_evidence_urls": [],
+      "publisher_listing_urls": [],
+      "publisher_verified_date_source_urls": [],
+      "publisher_confirmed_month_missing_dois": [],
+      "publisher_confirmed_month_missing_count": 0,
+      "publisher_conflicting_verified_date_dois": [],
+      "publisher_report_comparison_available": true,
+      "publisher_coverage_reason": "No independent publisher listing attempted for this journal",
+      "crossref_publication_candidates": 41,
+      "crossref_publication_query": {
+        "status": "queried",
+        "error": null
+      },
+      "crossref_online_query": {
+        "status": "not_run"
+      },
+      "publisher_listing": {
+        "status": "not_implemented"
+      },
+      "publisher_article_pages_checked": 0,
+      "publisher_online_dates_verified": 0,
+      "publisher_online_dates_with_https_source": 0,
+      "publisher_online_date_conflicts": 0,
+      "publisher_report_date_conflicts": 0,
+      "publisher_missing_without_https_source_dois": [],
+      "included_articles": 0,
+      "included_with_publisher_evidence": 0,
+      "independently_exhaustive": false,
+      "reason": "No independent publisher listing attempted for this journal"
+    },
+    {
+      "journal": "American Journal of Dentistry",
+      "group": "Zahnmedizin",
+      "publisher_platform": "american_journal_of_dentistry",
+      "crossref_api_source": "https://api.crossref.org/works",
+      "publisher_article_evidence_urls": [],
+      "publisher_listing_urls": [],
+      "publisher_verified_date_source_urls": [],
+      "publisher_confirmed_month_missing_dois": [],
+      "publisher_confirmed_month_missing_count": 0,
+      "publisher_conflicting_verified_date_dois": [],
+      "publisher_report_comparison_available": true,
+      "publisher_coverage_reason": "No independent publisher listing attempted for this journal",
+      "crossref_publication_candidates": 0,
+      "crossref_publication_query": {
+        "status": "queried",
+        "error": null
+      },
+      "crossref_online_query": {
+        "status": "not_run"
+      },
+      "publisher_listing": {
+        "status": "not_implemented"
+      },
+      "publisher_article_pages_checked": 0,
+      "publisher_online_dates_verified": 0,
+      "publisher_online_dates_with_https_source": 0,
+      "publisher_online_date_conflicts": 0,
+      "publisher_report_date_conflicts": 0,
+      "publisher_missing_without_https_source_dois": [],
+      "included_articles": 0,
+      "included_with_publisher_evidence": 0,
+      "independently_exhaustive": false,
+      "reason": "No independent publisher listing attempted for this journal"
+    },
+    {
+      "journal": "Journal of Adhesive Dentistry",
+      "group": "Zahnmedizin",
+      "publisher_platform": "quintessence_publishing",
+      "crossref_api_source": "https://api.crossref.org/works",
+      "publisher_article_evidence_urls": [],
+      "publisher_listing_urls": [],
+      "publisher_verified_date_source_urls": [],
+      "publisher_confirmed_month_missing_dois": [],
+      "publisher_confirmed_month_missing_count": 0,
+      "publisher_conflicting_verified_date_dois": [],
+      "publisher_report_comparison_available": true,
+      "publisher_coverage_reason": "No independent publisher listing attempted for this journal",
+      "crossref_publication_candidates": 0,
+      "crossref_publication_query": {
+        "status": "queried",
+        "error": null
+      },
+      "crossref_online_query": {
+        "status": "not_run"
+      },
+      "publisher_listing": {
+        "status": "not_implemented"
+      },
+      "publisher_article_pages_checked": 0,
+      "publisher_online_dates_verified": 0,
+      "publisher_online_dates_with_https_source": 0,
+      "publisher_online_date_conflicts": 0,
+      "publisher_report_date_conflicts": 0,
+      "publisher_missing_without_https_source_dois": [],
+      "included_articles": 0,
+      "included_with_publisher_evidence": 0,
+      "independently_exhaustive": false,
+      "reason": "No independent publisher listing attempted for this journal"
+    },
+    {
+      "journal": "Journal of Prosthetic Dentistry",
+      "group": "Zahnmedizin",
+      "publisher_platform": "elsevier_sciencedirect",
+      "crossref_api_source": "https://api.crossref.org/works",
+      "publisher_article_evidence_urls": [],
+      "publisher_listing_urls": [],
+      "publisher_verified_date_source_urls": [],
+      "publisher_confirmed_month_missing_dois": [],
+      "publisher_confirmed_month_missing_count": 0,
+      "publisher_conflicting_verified_date_dois": [],
+      "publisher_report_comparison_available": true,
+      "publisher_coverage_reason": "No independent publisher listing attempted for this journal",
+      "crossref_publication_candidates": 66,
+      "crossref_publication_query": {
+        "status": "queried",
+        "error": null
+      },
+      "crossref_online_query": {
+        "status": "not_run"
+      },
+      "publisher_listing": {
+        "status": "not_implemented"
+      },
+      "publisher_article_pages_checked": 0,
+      "publisher_online_dates_verified": 0,
+      "publisher_online_dates_with_https_source": 0,
+      "publisher_online_date_conflicts": 0,
+      "publisher_report_date_conflicts": 0,
+      "publisher_missing_without_https_source_dois": [],
+      "included_articles": 0,
+      "included_with_publisher_evidence": 0,
+      "independently_exhaustive": false,
+      "reason": "No independent publisher listing attempted for this journal"
+    },
+    {
+      "journal": "International Journal of Prosthodontics",
+      "group": "Zahnmedizin",
+      "publisher_platform": "quintessence_publishing",
+      "crossref_api_source": "https://api.crossref.org/works",
+      "publisher_article_evidence_urls": [],
+      "publisher_listing_urls": [],
+      "publisher_verified_date_source_urls": [],
+      "publisher_confirmed_month_missing_dois": [],
+      "publisher_confirmed_month_missing_count": 0,
+      "publisher_conflicting_verified_date_dois": [],
+      "publisher_report_comparison_available": true,
+      "publisher_coverage_reason": "No independent publisher listing attempted for this journal",
+      "crossref_publication_candidates": 1,
+      "crossref_publication_query": {
+        "status": "queried",
+        "error": null
+      },
+      "crossref_online_query": {
+        "status": "not_run"
+      },
+      "publisher_listing": {
+        "status": "not_implemented"
+      },
+      "publisher_article_pages_checked": 0,
+      "publisher_online_dates_verified": 0,
+      "publisher_online_dates_with_https_source": 0,
+      "publisher_online_date_conflicts": 0,
+      "publisher_report_date_conflicts": 0,
+      "publisher_missing_without_https_source_dois": [],
+      "included_articles": 0,
+      "included_with_publisher_evidence": 0,
+      "independently_exhaustive": false,
+      "reason": "No independent publisher listing attempted for this journal"
+    },
+    {
+      "journal": "Quintessence International",
+      "group": "Zahnmedizin",
+      "publisher_platform": "quintessence_publishing",
+      "crossref_api_source": "https://api.crossref.org/works",
+      "publisher_article_evidence_urls": [],
+      "publisher_listing_urls": [],
+      "publisher_verified_date_source_urls": [],
+      "publisher_confirmed_month_missing_dois": [],
+      "publisher_confirmed_month_missing_count": 0,
+      "publisher_conflicting_verified_date_dois": [],
+      "publisher_report_comparison_available": true,
+      "publisher_coverage_reason": "No independent publisher listing attempted for this journal",
+      "crossref_publication_candidates": 0,
+      "crossref_publication_query": {
+        "status": "queried",
+        "error": null
+      },
+      "crossref_online_query": {
+        "status": "not_run"
+      },
+      "publisher_listing": {
+        "status": "not_implemented"
+      },
+      "publisher_article_pages_checked": 0,
+      "publisher_online_dates_verified": 0,
+      "publisher_online_dates_with_https_source": 0,
+      "publisher_online_date_conflicts": 0,
+      "publisher_report_date_conflicts": 0,
+      "publisher_missing_without_https_source_dois": [],
+      "included_articles": 0,
+      "included_with_publisher_evidence": 0,
+      "independently_exhaustive": false,
+      "reason": "No independent publisher listing attempted for this journal"
+    },
+    {
+      "journal": "Operative Dentistry",
+      "group": "Zahnmedizin",
+      "publisher_platform": "operative_dentistry",
+      "crossref_api_source": "https://api.crossref.org/works",
+      "publisher_article_evidence_urls": [],
+      "publisher_listing_urls": [],
+      "publisher_verified_date_source_urls": [],
+      "publisher_confirmed_month_missing_dois": [],
+      "publisher_confirmed_month_missing_count": 0,
+      "publisher_conflicting_verified_date_dois": [],
+      "publisher_report_comparison_available": true,
+      "publisher_coverage_reason": "No independent publisher listing attempted for this journal",
+      "crossref_publication_candidates": 10,
+      "crossref_publication_query": {
+        "status": "queried",
+        "error": null
+      },
+      "crossref_online_query": {
+        "status": "not_run"
+      },
+      "publisher_listing": {
+        "status": "not_implemented"
+      },
+      "publisher_article_pages_checked": 0,
+      "publisher_online_dates_verified": 0,
+      "publisher_online_dates_with_https_source": 0,
+      "publisher_online_date_conflicts": 0,
+      "publisher_report_date_conflicts": 0,
+      "publisher_missing_without_https_source_dois": [],
+      "included_articles": 0,
+      "included_with_publisher_evidence": 0,
+      "independently_exhaustive": false,
+      "reason": "No independent publisher listing attempted for this journal"
+    },
+    {
+      "journal": "Clinical Oral Investigations",
+      "group": "Zahnmedizin",
+      "publisher_platform": "springer_link",
+      "crossref_api_source": "https://api.crossref.org/works",
+      "publisher_article_evidence_urls": [],
+      "publisher_listing_urls": [
+        "https://link.springer.com/journal/784/articles?sort=PubDate&page=1"
+      ],
+      "publisher_verified_date_source_urls": [],
+      "publisher_confirmed_month_missing_dois": [],
+      "publisher_confirmed_month_missing_count": 0,
+      "publisher_conflicting_verified_date_dois": [],
+      "publisher_report_comparison_available": true,
+      "publisher_coverage_reason": "Publisher listing attempted but no DOI could be extracted; coverage unverified",
+      "crossref_publication_candidates": 70,
+      "crossref_publication_query": {
+        "status": "queried",
+        "error": null
+      },
+      "crossref_online_query": {
+        "status": "not_run"
+      },
+      "publisher_listing": {
+        "status": "unparseable_or_empty_listing",
+        "error": null,
+        "pages": [
+          {
+            "url": "https://link.springer.com/journal/784/articles?sort=PubDate&page=1",
+            "doi_count": 0
+          }
+        ],
+        "candidate_dois": [],
+        "online_first_month_verified": false,
+        "warning": "Listing may include other months; article-level first-online date must be checked."
+      },
+      "publisher_article_pages_checked": 0,
+      "publisher_online_dates_verified": 0,
+      "publisher_online_dates_with_https_source": 0,
+      "publisher_online_date_conflicts": 0,
+      "publisher_report_date_conflicts": 0,
+      "publisher_missing_without_https_source_dois": [],
+      "included_articles": 70,
+      "included_with_publisher_evidence": 0,
+      "independently_exhaustive": false,
+      "reason": "Publisher listing attempted but no DOI could be extracted; coverage unverified"
+    },
+    {
+      "journal": "European Journal of Oral Sciences",
+      "group": "Zahnmedizin",
+      "publisher_platform": "wiley_online_library",
+      "crossref_api_source": "https://api.crossref.org/works",
+      "publisher_article_evidence_urls": [],
+      "publisher_listing_urls": [],
+      "publisher_verified_date_source_urls": [],
+      "publisher_confirmed_month_missing_dois": [],
+      "publisher_confirmed_month_missing_count": 0,
+      "publisher_conflicting_verified_date_dois": [],
+      "publisher_report_comparison_available": true,
+      "publisher_coverage_reason": "No independent publisher listing attempted for this journal",
+      "crossref_publication_candidates": 16,
+      "crossref_publication_query": {
+        "status": "queried",
+        "error": null
+      },
+      "crossref_online_query": {
+        "status": "not_run"
+      },
+      "publisher_listing": {
+        "status": "not_implemented"
+      },
+      "publisher_article_pages_checked": 0,
+      "publisher_online_dates_verified": 0,
+      "publisher_online_dates_with_https_source": 0,
+      "publisher_online_date_conflicts": 0,
+      "publisher_report_date_conflicts": 0,
+      "publisher_missing_without_https_source_dois": [],
+      "included_articles": 16,
+      "included_with_publisher_evidence": 0,
+      "independently_exhaustive": false,
+      "reason": "No independent publisher listing attempted for this journal"
+    },
+    {
+      "journal": "The Journal of Esthetic and Restorative Dentistry",
+      "group": "Zahnmedizin",
+      "publisher_platform": "wiley_online_library",
+      "crossref_api_source": "https://api.crossref.org/works",
+      "publisher_article_evidence_urls": [],
+      "publisher_listing_urls": [],
+      "publisher_verified_date_source_urls": [],
+      "publisher_confirmed_month_missing_dois": [],
+      "publisher_confirmed_month_missing_count": 0,
+      "publisher_conflicting_verified_date_dois": [],
+      "publisher_report_comparison_available": true,
+      "publisher_coverage_reason": "No independent publisher listing attempted for this journal",
+      "crossref_publication_candidates": 14,
+      "crossref_publication_query": {
+        "status": "queried",
+        "error": null
+      },
+      "crossref_online_query": {
+        "status": "not_run"
+      },
+      "publisher_listing": {
+        "status": "not_implemented"
+      },
+      "publisher_article_pages_checked": 0,
+      "publisher_online_dates_verified": 0,
+      "publisher_online_dates_with_https_source": 0,
+      "publisher_online_date_conflicts": 0,
+      "publisher_report_date_conflicts": 0,
+      "publisher_missing_without_https_source_dois": [],
+      "included_articles": 14,
+      "included_with_publisher_evidence": 0,
+      "independently_exhaustive": false,
+      "reason": "No independent publisher listing attempted for this journal"
+    },
+    {
+      "journal": "International Endodontic Journal",
+      "group": "Zahnmedizin",
+      "publisher_platform": "wiley_online_library",
+      "crossref_api_source": "https://api.crossref.org/works",
+      "publisher_article_evidence_urls": [],
+      "publisher_listing_urls": [],
+      "publisher_verified_date_source_urls": [],
+      "publisher_confirmed_month_missing_dois": [],
+      "publisher_confirmed_month_missing_count": 0,
+      "publisher_conflicting_verified_date_dois": [],
+      "publisher_report_comparison_available": true,
+      "publisher_coverage_reason": "No independent publisher listing attempted for this journal",
+      "crossref_publication_candidates": 23,
+      "crossref_publication_query": {
+        "status": "queried",
+        "error": null
+      },
+      "crossref_online_query": {
+        "status": "not_run"
+      },
+      "publisher_listing": {
+        "status": "not_implemented"
+      },
+      "publisher_article_pages_checked": 0,
+      "publisher_online_dates_verified": 0,
+      "publisher_online_dates_with_https_source": 0,
+      "publisher_online_date_conflicts": 0,
+      "publisher_report_date_conflicts": 0,
+      "publisher_missing_without_https_source_dois": [],
+      "included_articles": 23,
+      "included_with_publisher_evidence": 0,
+      "independently_exhaustive": false,
+      "reason": "No independent publisher listing attempted for this journal"
+    },
+    {
+      "journal": "Journal of Endodontics",
+      "group": "Zahnmedizin",
+      "publisher_platform": "elsevier_sciencedirect",
+      "crossref_api_source": "https://api.crossref.org/works",
+      "publisher_article_evidence_urls": [],
+      "publisher_listing_urls": [],
+      "publisher_verified_date_source_urls": [],
+      "publisher_confirmed_month_missing_dois": [],
+      "publisher_confirmed_month_missing_count": 0,
+      "publisher_conflicting_verified_date_dois": [],
+      "publisher_report_comparison_available": true,
+      "publisher_coverage_reason": "No independent publisher listing attempted for this journal",
+      "crossref_publication_candidates": 37,
+      "crossref_publication_query": {
+        "status": "queried",
+        "error": null
+      },
+      "crossref_online_query": {
+        "status": "not_run"
+      },
+      "publisher_listing": {
+        "status": "not_implemented"
+      },
+      "publisher_article_pages_checked": 0,
+      "publisher_online_dates_verified": 0,
+      "publisher_online_dates_with_https_source": 0,
+      "publisher_online_date_conflicts": 0,
+      "publisher_report_date_conflicts": 0,
+      "publisher_missing_without_https_source_dois": [],
+      "included_articles": 0,
+      "included_with_publisher_evidence": 0,
+      "independently_exhaustive": false,
+      "reason": "No independent publisher listing attempted for this journal"
+    },
+    {
+      "journal": "Dental Traumatology",
+      "group": "Zahnmedizin",
+      "publisher_platform": "wiley_online_library",
+      "crossref_api_source": "https://api.crossref.org/works",
+      "publisher_article_evidence_urls": [],
+      "publisher_listing_urls": [],
+      "publisher_verified_date_source_urls": [],
+      "publisher_confirmed_month_missing_dois": [],
+      "publisher_confirmed_month_missing_count": 0,
+      "publisher_conflicting_verified_date_dois": [],
+      "publisher_report_comparison_available": true,
+      "publisher_coverage_reason": "No independent publisher listing attempted for this journal",
+      "crossref_publication_candidates": 11,
+      "crossref_publication_query": {
+        "status": "queried",
+        "error": null
+      },
+      "crossref_online_query": {
+        "status": "not_run"
+      },
+      "publisher_listing": {
+        "status": "not_implemented"
+      },
+      "publisher_article_pages_checked": 0,
+      "publisher_online_dates_verified": 0,
+      "publisher_online_dates_with_https_source": 0,
+      "publisher_online_date_conflicts": 0,
+      "publisher_report_date_conflicts": 0,
+      "publisher_missing_without_https_source_dois": [],
+      "included_articles": 11,
+      "included_with_publisher_evidence": 0,
+      "independently_exhaustive": false,
+      "reason": "No independent publisher listing attempted for this journal"
+    },
+    {
+      "journal": "International Journal of Paediatric Dentistry",
+      "group": "Zahnmedizin",
+      "publisher_platform": "wiley_online_library",
+      "crossref_api_source": "https://api.crossref.org/works",
+      "publisher_article_evidence_urls": [],
+      "publisher_listing_urls": [],
+      "publisher_verified_date_source_urls": [],
+      "publisher_confirmed_month_missing_dois": [],
+      "publisher_confirmed_month_missing_count": 0,
+      "publisher_conflicting_verified_date_dois": [],
+      "publisher_report_comparison_available": true,
+      "publisher_coverage_reason": "No independent publisher listing attempted for this journal",
+      "crossref_publication_candidates": 23,
+      "crossref_publication_query": {
+        "status": "queried",
+        "error": null
+      },
+      "crossref_online_query": {
+        "status": "not_run"
+      },
+      "publisher_listing": {
+        "status": "not_implemented"
+      },
+      "publisher_article_pages_checked": 0,
+      "publisher_online_dates_verified": 0,
+      "publisher_online_dates_with_https_source": 0,
+      "publisher_online_date_conflicts": 0,
+      "publisher_report_date_conflicts": 0,
+      "publisher_missing_without_https_source_dois": [],
+      "included_articles": 23,
+      "included_with_publisher_evidence": 0,
+      "independently_exhaustive": false,
+      "reason": "No independent publisher listing attempted for this journal"
+    },
+    {
+      "journal": "BMC Oral Health",
+      "group": "Zahnmedizin",
+      "publisher_platform": "bmc_springer_nature",
+      "crossref_api_source": "https://api.crossref.org/works",
+      "publisher_article_evidence_urls": [],
+      "publisher_listing_urls": [
+        "https://link.springer.com/journal/12903/articles?sort=PubDate&page=1"
+      ],
+      "publisher_verified_date_source_urls": [],
+      "publisher_confirmed_month_missing_dois": [],
+      "publisher_confirmed_month_missing_count": 0,
+      "publisher_conflicting_verified_date_dois": [],
+      "publisher_report_comparison_available": true,
+      "publisher_coverage_reason": "Publisher listing attempted but no DOI could be extracted; coverage unverified",
+      "crossref_publication_candidates": 274,
+      "crossref_publication_query": {
+        "status": "queried",
+        "error": null
+      },
+      "crossref_online_query": {
+        "status": "not_run"
+      },
+      "publisher_listing": {
+        "status": "unparseable_or_empty_listing",
+        "error": null,
+        "pages": [
+          {
+            "url": "https://link.springer.com/journal/12903/articles?sort=PubDate&page=1",
+            "doi_count": 0
+          }
+        ],
+        "candidate_dois": [],
+        "online_first_month_verified": false,
+        "warning": "Listing may include other months; article-level first-online date must be checked."
+      },
+      "publisher_article_pages_checked": 0,
+      "publisher_online_dates_verified": 0,
+      "publisher_online_dates_with_https_source": 0,
+      "publisher_online_date_conflicts": 0,
+      "publisher_report_date_conflicts": 0,
+      "publisher_missing_without_https_source_dois": [],
+      "included_articles": 274,
+      "included_with_publisher_evidence": 0,
+      "independently_exhaustive": false,
+      "reason": "Publisher listing attempted but no DOI could be extracted; coverage unverified"
+    },
+    {
+      "journal": "Journal of the Mechanical Behavior of Biomedical Materials",
+      "group": "Biomaterialien",
+      "publisher_platform": "elsevier_sciencedirect",
+      "crossref_api_source": "https://api.crossref.org/works",
+      "publisher_article_evidence_urls": [],
+      "publisher_listing_urls": [],
+      "publisher_verified_date_source_urls": [],
+      "publisher_confirmed_month_missing_dois": [],
+      "publisher_confirmed_month_missing_count": 0,
+      "publisher_conflicting_verified_date_dois": [],
+      "publisher_report_comparison_available": true,
+      "publisher_coverage_reason": "No independent publisher listing attempted for this journal",
+      "crossref_publication_candidates": 35,
+      "crossref_publication_query": {
+        "status": "queried",
+        "error": null
+      },
+      "crossref_online_query": {
+        "status": "not_run"
+      },
+      "publisher_listing": {
+        "status": "not_implemented"
+      },
+      "publisher_article_pages_checked": 0,
+      "publisher_online_dates_verified": 0,
+      "publisher_online_dates_with_https_source": 0,
+      "publisher_online_date_conflicts": 0,
+      "publisher_report_date_conflicts": 0,
+      "publisher_missing_without_https_source_dois": [],
+      "included_articles": 0,
+      "included_with_publisher_evidence": 0,
+      "independently_exhaustive": false,
+      "reason": "No independent publisher listing attempted for this journal"
+    },
+    {
+      "journal": "Journal of Materials Science: Materials in Medicine",
+      "group": "Biomaterialien",
+      "publisher_platform": "springer_link",
+      "crossref_api_source": "https://api.crossref.org/works",
+      "publisher_article_evidence_urls": [],
+      "publisher_listing_urls": [
+        "https://link.springer.com/journal/10856/articles?sort=PubDate&page=1"
+      ],
+      "publisher_verified_date_source_urls": [],
+      "publisher_confirmed_month_missing_dois": [],
+      "publisher_confirmed_month_missing_count": 0,
+      "publisher_conflicting_verified_date_dois": [],
+      "publisher_report_comparison_available": true,
+      "publisher_coverage_reason": "Publisher listing attempted but no DOI could be extracted; coverage unverified",
+      "crossref_publication_candidates": 2,
+      "crossref_publication_query": {
+        "status": "queried",
+        "error": null
+      },
+      "crossref_online_query": {
+        "status": "not_run"
+      },
+      "publisher_listing": {
+        "status": "unparseable_or_empty_listing",
+        "error": null,
+        "pages": [
+          {
+            "url": "https://link.springer.com/journal/10856/articles?sort=PubDate&page=1",
+            "doi_count": 0
+          }
+        ],
+        "candidate_dois": [],
+        "online_first_month_verified": false,
+        "warning": "Listing may include other months; article-level first-online date must be checked."
+      },
+      "publisher_article_pages_checked": 0,
+      "publisher_online_dates_verified": 0,
+      "publisher_online_dates_with_https_source": 0,
+      "publisher_online_date_conflicts": 0,
+      "publisher_report_date_conflicts": 0,
+      "publisher_missing_without_https_source_dois": [],
+      "included_articles": 2,
+      "included_with_publisher_evidence": 0,
+      "independently_exhaustive": false,
+      "reason": "Publisher listing attempted but no DOI could be extracted; coverage unverified"
+    },
+    {
+      "journal": "Acta Biomaterialia",
+      "group": "Biomaterialien",
+      "publisher_platform": "elsevier_sciencedirect",
+      "crossref_api_source": "https://api.crossref.org/works",
+      "publisher_article_evidence_urls": [],
+      "publisher_listing_urls": [],
+      "publisher_verified_date_source_urls": [],
+      "publisher_confirmed_month_missing_dois": [],
+      "publisher_confirmed_month_missing_count": 0,
+      "publisher_conflicting_verified_date_dois": [],
+      "publisher_report_comparison_available": true,
+      "publisher_coverage_reason": "No independent publisher listing attempted for this journal",
+      "crossref_publication_candidates": 68,
+      "crossref_publication_query": {
+        "status": "queried",
+        "error": null
+      },
+      "crossref_online_query": {
+        "status": "not_run"
+      },
+      "publisher_listing": {
+        "status": "not_implemented"
+      },
+      "publisher_article_pages_checked": 0,
+      "publisher_online_dates_verified": 0,
+      "publisher_online_dates_with_https_source": 0,
+      "publisher_online_date_conflicts": 0,
+      "publisher_report_date_conflicts": 0,
+      "publisher_missing_without_https_source_dois": [],
+      "included_articles": 0,
+      "included_with_publisher_evidence": 0,
+      "independently_exhaustive": false,
+      "reason": "No independent publisher listing attempted for this journal"
+    },
+    {
+      "journal": "Journal of Oral Rehabilitation",
+      "group": "Biomaterialien",
+      "publisher_platform": "wiley_online_library",
+      "crossref_api_source": "https://api.crossref.org/works",
+      "publisher_article_evidence_urls": [],
+      "publisher_listing_urls": [],
+      "publisher_verified_date_source_urls": [],
+      "publisher_confirmed_month_missing_dois": [],
+      "publisher_confirmed_month_missing_count": 0,
+      "publisher_conflicting_verified_date_dois": [],
+      "publisher_report_comparison_available": true,
+      "publisher_coverage_reason": "No independent publisher listing attempted for this journal",
+      "crossref_publication_candidates": 28,
+      "crossref_publication_query": {
+        "status": "queried",
+        "error": null
+      },
+      "crossref_online_query": {
+        "status": "not_run"
+      },
+      "publisher_listing": {
+        "status": "not_implemented"
+      },
+      "publisher_article_pages_checked": 0,
+      "publisher_online_dates_verified": 0,
+      "publisher_online_dates_with_https_source": 0,
+      "publisher_online_date_conflicts": 0,
+      "publisher_report_date_conflicts": 0,
+      "publisher_missing_without_https_source_dois": [],
+      "included_articles": 28,
+      "included_with_publisher_evidence": 0,
+      "independently_exhaustive": false,
+      "reason": "No independent publisher listing attempted for this journal"
+    },
+    {
+      "journal": "Journal of the American Ceramic Society",
+      "group": "Engineering",
+      "publisher_platform": "wiley_online_library",
+      "crossref_api_source": "https://api.crossref.org/works",
+      "publisher_article_evidence_urls": [],
+      "publisher_listing_urls": [],
+      "publisher_verified_date_source_urls": [],
+      "publisher_confirmed_month_missing_dois": [],
+      "publisher_confirmed_month_missing_count": 0,
+      "publisher_conflicting_verified_date_dois": [],
+      "publisher_report_comparison_available": true,
+      "publisher_coverage_reason": "No independent publisher listing attempted for this journal",
+      "crossref_publication_candidates": 93,
+      "crossref_publication_query": {
+        "status": "queried",
+        "error": null
+      },
+      "crossref_online_query": {
+        "status": "not_run"
+      },
+      "publisher_listing": {
+        "status": "not_implemented"
+      },
+      "publisher_article_pages_checked": 0,
+      "publisher_online_dates_verified": 0,
+      "publisher_online_dates_with_https_source": 0,
+      "publisher_online_date_conflicts": 0,
+      "publisher_report_date_conflicts": 0,
+      "publisher_missing_without_https_source_dois": [],
+      "included_articles": 93,
+      "included_with_publisher_evidence": 0,
+      "independently_exhaustive": false,
+      "reason": "No independent publisher listing attempted for this journal"
+    },
+    {
+      "journal": "Journal of the European Ceramic Society",
+      "group": "Engineering",
+      "publisher_platform": "elsevier_sciencedirect",
+      "crossref_api_source": "https://api.crossref.org/works",
+      "publisher_article_evidence_urls": [],
+      "publisher_listing_urls": [],
+      "publisher_verified_date_source_urls": [],
+      "publisher_confirmed_month_missing_dois": [],
+      "publisher_confirmed_month_missing_count": 0,
+      "publisher_conflicting_verified_date_dois": [],
+      "publisher_report_comparison_available": true,
+      "publisher_coverage_reason": "No independent publisher listing attempted for this journal",
+      "crossref_publication_candidates": 109,
+      "crossref_publication_query": {
+        "status": "queried",
+        "error": null
+      },
+      "crossref_online_query": {
+        "status": "not_run"
+      },
+      "publisher_listing": {
+        "status": "not_implemented"
+      },
+      "publisher_article_pages_checked": 0,
+      "publisher_online_dates_verified": 0,
+      "publisher_online_dates_with_https_source": 0,
+      "publisher_online_date_conflicts": 0,
+      "publisher_report_date_conflicts": 0,
+      "publisher_missing_without_https_source_dois": [],
+      "included_articles": 0,
+      "included_with_publisher_evidence": 0,
+      "independently_exhaustive": false,
+      "reason": "No independent publisher listing attempted for this journal"
+    },
+    {
+      "journal": "Journal of Biomechanics",
+      "group": "Engineering",
+      "publisher_platform": "elsevier_sciencedirect",
+      "crossref_api_source": "https://api.crossref.org/works",
+      "publisher_article_evidence_urls": [],
+      "publisher_listing_urls": [],
+      "publisher_verified_date_source_urls": [],
+      "publisher_confirmed_month_missing_dois": [],
+      "publisher_confirmed_month_missing_count": 0,
+      "publisher_conflicting_verified_date_dois": [],
+      "publisher_report_comparison_available": true,
+      "publisher_coverage_reason": "No independent publisher listing attempted for this journal",
+      "crossref_publication_candidates": 63,
+      "crossref_publication_query": {
+        "status": "queried",
+        "error": null
+      },
+      "crossref_online_query": {
+        "status": "not_run"
+      },
+      "publisher_listing": {
+        "status": "not_implemented"
+      },
+      "publisher_article_pages_checked": 0,
+      "publisher_online_dates_verified": 0,
+      "publisher_online_dates_with_https_source": 0,
+      "publisher_online_date_conflicts": 0,
+      "publisher_report_date_conflicts": 0,
+      "publisher_missing_without_https_source_dois": [],
+      "included_articles": 0,
+      "included_with_publisher_evidence": 0,
+      "independently_exhaustive": false,
+      "reason": "No independent publisher listing attempted for this journal"
+    }
+  ]
+}
