@@ -1,0 +1,39 @@
+{
+  "month": "2026-11",
+  "source": "Crossref journal-article queries using publication/online-publication month filters",
+  "checked": 24,
+  "errors": {},
+  "counts": {
+    "Journal of Dental Research": 20,
+    "Dental Materials": 32,
+    "Journal of Dentistry": 62,
+    "American Journal of Dentistry": 0,
+    "Journal of Adhesive Dentistry": 0,
+    "Journal of Prosthetic Dentistry": 64,
+    "International Journal of Prosthodontics": 0,
+    "Quintessence International": 0,
+    "Operative Dentistry": 9,
+    "Clinical Oral Investigations": 73,
+    "European Journal of Oral Sciences": 14,
+    "The Journal of Esthetic and Restorative Dentistry": 9,
+    "International Endodontic Journal": 14,
+    "Journal of Endodontics": 55,
+    "Dental Traumatology": 15,
+    "International Journal of Paediatric Dentistry": 4,
+    "BMC Oral Health": 207,
+    "Journal of the Mechanical Behavior of Biomedical Materials": 33,
+    "Journal of Materials Science: Materials in Medicine": 20,
+    "Acta Biomaterialia": 115,
+    "Journal of Oral Rehabilitation": 31,
+    "Journal of the American Ceramic Society": 109,
+    "Journal of the European Ceramic Society": 47,
+    "Journal of Biomechanics": 32
+  },
+  "title_fallback_truncated": [
+    "American Journal of Dentistry",
+    "International Journal of Prosthodontics",
+    "Quintessence International"
+  ],
+  "distinct_doi_in_register": 88577,
+  "warning": "Published date alone is NOT confirmed online-first; publication dates can be updated."
+}
