@@ -6,10 +6,10 @@
   "counts": {
     "Journal of Dental Research": 20,
     "Dental Materials": 32,
-    "Journal of Dentistry": 62,
+    "Journal of Dentistry": 55,
     "American Journal of Dentistry": 0,
     "Journal of Adhesive Dentistry": 0,
-    "Journal of Prosthetic Dentistry": 64,
+    "Journal of Prosthetic Dentistry": 63,
     "International Journal of Prosthodontics": 0,
     "Quintessence International": 0,
     "Operative Dentistry": 9,
@@ -21,19 +21,19 @@
     "Dental Traumatology": 15,
     "International Journal of Paediatric Dentistry": 4,
     "BMC Oral Health": 207,
-    "Journal of the Mechanical Behavior of Biomedical Materials": 33,
+    "Journal of the Mechanical Behavior of Biomedical Materials": 32,
     "Journal of Materials Science: Materials in Medicine": 20,
-    "Acta Biomaterialia": 115,
+    "Acta Biomaterialia": 66,
     "Journal of Oral Rehabilitation": 31,
     "Journal of the American Ceramic Society": 109,
-    "Journal of the European Ceramic Society": 47,
-    "Journal of Biomechanics": 32
+    "Journal of the European Ceramic Society": 40,
+    "Journal of Biomechanics": 28
   },
   "title_fallback_truncated": [
     "American Journal of Dentistry",
     "International Journal of Prosthodontics",
     "Quintessence International"
   ],
-  "distinct_doi_in_register": 88577,
+  "distinct_doi_in_register": 93532,
   "warning": "Published date alone is NOT confirmed online-first; publication dates can be updated."
 }

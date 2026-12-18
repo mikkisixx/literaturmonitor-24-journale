@@ -1,6 +1,6 @@
 {
   "month": "2026-11",
-  "source": "Springer Nature journal article listings (independent of Crossref)",
+  "source": "Publisher article listings (independent of Crossref)",
   "coverage_complete": false,
   "journals": {
     "Clinical Oral Investigations": {
@@ -41,6 +41,18 @@
       "candidate_dois": [],
       "online_first_month_verified": false,
       "warning": "Listing may include other months; article-level first-online date must be checked."
+    },
+    "European Journal of Oral Sciences": {
+      "status": "fetch_error",
+      "error": "HTTP Error 403: Forbidden",
+      "pages": [
+        {
+          "url": "https://onlinelibrary.wiley.com/toc/16000722/0/0"
+        }
+      ],
+      "candidate_dois": [],
+      "online_first_month_verified": false,
+      "warning": "Current Early View only; older articles may have moved into issues."
     }
   }
 }

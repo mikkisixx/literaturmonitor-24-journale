@@ -1238,11 +1238,6 @@
       "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S030057122600566X",
       "dates": []
     },
-    "10.1016/j.jdent.2026.107210": {
-      "status": "no_explicit_online_date",
-      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0300571226008791",
-      "dates": []
-    },
     "10.1016/j.jdent.2026.106874": {
       "status": "no_explicit_online_date",
       "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0300571226005440",
@@ -1251,6 +1246,11 @@
     "10.1016/j.jdent.2026.107199": {
       "status": "no_explicit_online_date",
       "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0300571226008614",
+      "dates": []
+    },
+    "10.1016/j.jdent.2026.107210": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0300571226008791",
       "dates": []
     },
     "10.1016/j.jdent.2026.106869": {
@@ -1938,14 +1938,14 @@
       "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0955221926003754",
       "dates": []
     },
-    "10.1016/j.jeurceramsoc.2026.119084": {
-      "status": "no_explicit_online_date",
-      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S095522192600960X",
-      "dates": []
-    },
     "10.1016/j.jeurceramsoc.2026.118503": {
       "status": "no_explicit_online_date",
       "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0955221926003791",
+      "dates": []
+    },
+    "10.1016/j.jeurceramsoc.2026.119084": {
+      "status": "no_explicit_online_date",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S095522192600960X",
       "dates": []
     },
     "10.1016/j.jeurceramsoc.2026.118500": {
