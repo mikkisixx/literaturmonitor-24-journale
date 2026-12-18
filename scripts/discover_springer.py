@@ -50,13 +50,25 @@ def parse_dois(html, journal):
                 result.add(match.lower().rstrip("/"))
     return sorted(result)
 
-def discover(month, pages=5, fetch=None):
+class WileyLinks(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.dois = set()
+    def handle_starttag(self, tag, attrs):
+        if tag != "a":
+            return
+        href = urllib.parse.unquote(dict(attrs).get("href") or "")
+        match = re.search(r"10\.1111/eos\.[0-9]+(?=$|[/?#])", href, re.I)
+        if match:
+            self.dois.add(match.group().lower())
+
+def discover(month, pages=5, fetch=None, include_wiley=False):
     if fetch is None:
         def fetch(url):
             req = urllib.request.Request(url, headers={"User-Agent": "Literaturmonitor/0.2 (research metadata; https://github.com/mikkisixx/literaturmonitor-24-journale)", "Accept": "text/html"})
             with urllib.request.urlopen(req, timeout=25) as response:
                 return response.read().decode("utf-8", errors="replace")
-    output = {"month": month, "source": "Springer Nature journal article listings (independent of Crossref)", "coverage_complete": False, "journals": {}}
+    output = {"month": month, "source": "Publisher article listings (independent of Crossref)", "coverage_complete": False, "journals": {}}
     for name, jid in JOURNALS.items():
         found = set()
         status = "partial_listing"
@@ -86,6 +98,22 @@ def discover(month, pages=5, fetch=None):
                                    "candidate_dois": sorted(found),
                                    "online_first_month_verified": False,
                                    "warning": "Listing may include other months; article-level first-online date must be checked."}
+    if not include_wiley:
+        return output
+    # Wiley Early View is a partial independent listing, not a historical archive.
+    name = "European Journal of Oral Sciences"
+    url = "https://onlinelibrary.wiley.com/toc/16000722/0/0"
+    row = {"status": "fetch_error", "error": None, "pages": [{"url": url}], "candidate_dois": [], "online_first_month_verified": False, "warning": "Current Early View only; older articles may have moved into issues."}
+    try:
+        html = fetch(url)
+        parser = WileyLinks()
+        parser.feed(html)
+        row["candidate_dois"] = sorted(parser.dois)
+        row["pages"][0]["doi_count"] = len(parser.dois)
+        row["status"] = "partial_listing" if parser.dois else "unparseable_or_empty_listing"
+    except Exception as exc:
+        row["error"] = str(exc)[:250]
+    output["journals"][name] = row
     return output
 
 def main():
@@ -96,7 +124,7 @@ def main():
     dt.date.fromisoformat(args.month + "-01")
     if not 1 <= args.pages <= 30:
         p.error("--pages must be between 1 and 30")
-    result = discover(args.month, args.pages)
+    result = discover(args.month, args.pages, include_wiley=True)
     path = ROOT / "data" / "publisher-inventory" / (args.month + ".json")
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(json.dumps(result, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
