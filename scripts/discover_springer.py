@@ -51,14 +51,15 @@ def parse_dois(html, journal):
     return sorted(result)
 
 class WileyLinks(HTMLParser):
-    def __init__(self):
+    def __init__(self, prefix="eos"):
         super().__init__()
         self.dois = set()
+        self.prefix = prefix
     def handle_starttag(self, tag, attrs):
         if tag != "a":
             return
         href = urllib.parse.unquote(dict(attrs).get("href") or "")
-        match = re.search(r"10\.1111/eos\.[0-9]+(?=$|[/?#])", href, re.I)
+        match = re.search(rf"10\.1111/{re.escape(self.prefix)}\.[0-9]+(?=$|[/?#])", href, re.I)
         if match:
             self.dois.add(match.group().lower())
 
@@ -101,19 +102,35 @@ def discover(month, pages=5, fetch=None, include_wiley=False):
     if not include_wiley:
         return output
     # Wiley Early View is a partial independent listing, not a historical archive.
-    name = "European Journal of Oral Sciences"
-    url = "https://onlinelibrary.wiley.com/toc/16000722/0/0"
-    row = {"status": "fetch_error", "error": None, "pages": [{"url": url}], "candidate_dois": [], "online_first_month_verified": False, "warning": "Current Early View only; older articles may have moved into issues."}
-    try:
-        html = fetch(url)
-        parser = WileyLinks()
-        parser.feed(html)
-        row["candidate_dois"] = sorted(parser.dois)
-        row["pages"][0]["doi_count"] = len(parser.dois)
-        row["status"] = "partial_listing" if parser.dois else "unparseable_or_empty_listing"
-    except Exception as exc:
-        row["error"] = str(exc)[:250]
-    output["journals"][name] = row
+    for name, issn, prefix in [
+        ("European Journal of Oral Sciences", "16000722", "eos"),
+        ("Journal of Esthetic and Restorative Dentistry", "17088240", "jerd"),
+    ]:
+        row = {"status": "page_limit_reached", "error": None, "pages": [], "candidate_dois": [], "online_first_month_verified": False, "warning": "Current Early View only; older articles may have moved into issues. DOI candidates are not month-filtered."}
+        found = set()
+        for page in range(1, pages + 1):
+            url = f"https://onlinelibrary.wiley.com/toc/{issn}/0/0"
+            if page > 1:
+                url += f"?page={page}"
+            entry = {"url": url}
+            row["pages"].append(entry)
+            try:
+                parser = WileyLinks(prefix)
+                parser.feed(fetch(url))
+                entry["doi_count"] = len(parser.dois)
+                if not parser.dois:
+                    row["status"] = "unparseable_or_empty_listing"
+                    break
+                if parser.dois <= found:
+                    row["status"] = "repeated_listing_page"
+                    break
+                found.update(parser.dois)
+            except Exception as exc:
+                row["status"] = "fetch_error"
+                row["error"] = str(exc)[:250]
+                break
+        row["candidate_dois"] = sorted(found)
+        output["journals"][name] = row
     return output
 
 def main():
