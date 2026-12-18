@@ -22,7 +22,7 @@ Der Workflow ist unter [monthly-report.yml](.github/workflows/monthly-report.yml
 
 - **Crossref** liefert DOI und Online-Publikationsmetadaten; nur Einträge mit zum gewählten Monat passendem `online_date` und ausgewiesener Datumsbasis (`crossref_online` oder `publisher_online`) werden im Leser-HTML ausgegeben. Ein Print-/Heftdatum ist kein Ersatz.
 - Ergänzende Verlagsdaten und Datumsabweichungen werden gesondert geprüft. Das bedeutet **nicht**, dass jede Verlagsartikelliste vollständig durchsucht wurde.
-- Für **alle 24 Journale** stehen Quellen- und Abdeckungsinformationen in `data/coverage/YYYY-MM.json` und `data/publisher-inventory/YYYY-MM.json`; Prüfinformationen stehen in `data/quality/YYYY-MM.json` und `data/publisher-checks/`.
+- `data/coverage/YYYY-MM.json` dokumentiert die Abdeckung der 24 Journale. `data/publisher-inventory/YYYY-MM.json` kann dagegen unvollständig sein: die überprüfte Oktober-Datei enthält nur drei Springer-Nature-Journale, jeweils ohne auswertbare DOI-Liste; die übrigen 21 sind dort nicht inventarisiert. Prüfinformationen stehen in `data/quality/YYYY-MM.json` und `data/publisher-checks/`. Fehlende Inventurzeilen sind keine Nulltreffer und kein Vollständigkeitsnachweis.
 - **Null Treffer** bedeutet nur, dass keine entsprechend datierten und bestätigten Artikel erfasst wurden. Es beweist nicht, dass keine Artikel erschienen sind.
 - Bekannte, anhand von Verlagsdaten belegte, aber im Monatsbestand fehlende Artikel werden als Lücken ausgewiesen, **nicht** stillschweigend als vollständig recherchiert deklariert.
 - `publication_ready: false` und `release_status: review_required` sind absichtliche redaktionelle Sperren, solange die Vollständigkeit nicht unabhängig nachgewiesen ist.
