@@ -104,7 +104,7 @@ def discover(month, pages=5, fetch=None, include_wiley=False):
     # Wiley Early View is a partial independent listing, not a historical archive.
     for name, issn, prefix in [
         ("European Journal of Oral Sciences", "16000722", "eos"),
-        ("Journal of Esthetic and Restorative Dentistry", "17088240", "jerd"),
+        ("The Journal of Esthetic and Restorative Dentistry", "17088240", "jerd"),
     ]:
         row = {"status": "page_limit_reached", "error": None, "pages": [], "candidate_dois": [], "online_first_month_verified": False, "warning": "Current Early View only; older articles may have moved into issues. DOI candidates are not month-filtered."}
         found = set()
