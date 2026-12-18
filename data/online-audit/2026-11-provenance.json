@@ -400,7 +400,7 @@
         ],
         "candidate_dois": [],
         "online_first_month_verified": false,
-        "warning": "Current Early View only; older articles may have moved into issues."
+        "warning": "Current Early View only; older articles may have moved into issues. DOI candidates are not month-filtered."
       },
       "publisher_article_pages_checked": 0,
       "publisher_online_dates_verified": 0,
