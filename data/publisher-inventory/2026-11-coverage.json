@@ -342,8 +342,10 @@
       "journal": "The Journal of Esthetic and Restorative Dentistry",
       "group": "Zahnmedizin",
       "publisher_platform": "wiley_online_library",
-      "publisher_listing_status": "not_implemented",
-      "publisher_listing_urls": [],
+      "publisher_listing_status": "fetch_error",
+      "publisher_listing_urls": [
+        "https://onlinelibrary.wiley.com/toc/17088240/0/0"
+      ],
       "publisher_verified_date_source_urls": [],
       "publisher_candidate_count": 0,
       "publisher_candidates_absent_from_monthly_report": [],
@@ -366,7 +368,7 @@
       "publisher_report_online_date_conflict_count": 0,
       "confirmed_month_missing_without_https_source_dois": [],
       "publisher_coverage_verified": false,
-      "publisher_coverage_reason": "No independent publisher listing attempted for this journal"
+      "publisher_coverage_reason": "Publisher listing not proven exhaustive and first-online dates not fully inventoried"
     },
     {
       "journal": "International Endodontic Journal",

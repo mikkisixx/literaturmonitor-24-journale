@@ -21,12 +21,9 @@
     "Journal of the European Ceramic Society",
     "Journal of the Mechanical Behavior of Biomedical Materials",
     "Operative Dentistry",
-    "Quintessence International",
-    "The Journal of Esthetic and Restorative Dentistry"
+    "Quintessence International"
   ],
-  "unexpected_journals": [
-    "Journal of Esthetic and Restorative Dentistry"
-  ],
+  "unexpected_journals": [],
   "journals": {
     "Clinical Oral Investigations": {
       "listing_status": "unparseable_or_empty_listing",
@@ -72,7 +69,7 @@
       "verified_missing_from_report": 0,
       "warning": "Publisher listing is not proven exhaustive; candidate dates are article-level checks only."
     },
-    "Journal of Esthetic and Restorative Dentistry": {
+    "The Journal of Esthetic and Restorative Dentistry": {
       "listing_status": "fetch_error",
       "publisher_listing_urls": [
         "https://onlinelibrary.wiley.com/toc/17088240/0/0"

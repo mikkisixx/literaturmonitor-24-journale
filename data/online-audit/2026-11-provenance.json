@@ -419,13 +419,15 @@
       "publisher_platform": "wiley_online_library",
       "crossref_api_source": "https://api.crossref.org/works",
       "publisher_article_evidence_urls": [],
-      "publisher_listing_urls": [],
+      "publisher_listing_urls": [
+        "https://onlinelibrary.wiley.com/toc/17088240/0/0"
+      ],
       "publisher_verified_date_source_urls": [],
       "publisher_confirmed_month_missing_dois": [],
       "publisher_confirmed_month_missing_count": 0,
       "publisher_conflicting_verified_date_dois": [],
       "publisher_report_comparison_available": true,
-      "publisher_coverage_reason": "No independent publisher listing attempted for this journal",
+      "publisher_coverage_reason": "Publisher listing not proven exhaustive and first-online dates not fully inventoried",
       "crossref_publication_candidates": 9,
       "crossref_publication_query": {
         "status": "queried",
@@ -435,7 +437,16 @@
         "status": "not_run"
       },
       "publisher_listing": {
-        "status": "not_implemented"
+        "status": "fetch_error",
+        "error": "HTTP Error 403: Forbidden",
+        "pages": [
+          {
+            "url": "https://onlinelibrary.wiley.com/toc/17088240/0/0"
+          }
+        ],
+        "candidate_dois": [],
+        "online_first_month_verified": false,
+        "warning": "Current Early View only; older articles may have moved into issues. DOI candidates are not month-filtered."
       },
       "publisher_article_pages_checked": 0,
       "publisher_online_dates_verified": 0,
@@ -446,7 +457,7 @@
       "included_articles": 9,
       "included_with_publisher_evidence": 0,
       "independently_exhaustive": false,
-      "reason": "No independent publisher listing attempted for this journal"
+      "reason": "Publisher listing not proven exhaustive and first-online dates not fully inventoried"
     },
     {
       "journal": "International Endodontic Journal",
