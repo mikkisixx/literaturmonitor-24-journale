@@ -105,6 +105,8 @@ def discover(month, pages=5, fetch=None, include_wiley=False):
     for name, issn, prefix in [
         ("European Journal of Oral Sciences", "16000722", "eos"),
         ("The Journal of Esthetic and Restorative Dentistry", "17088240", "jerd"),
+        ("International Endodontic Journal", "13652591", "iej"),
+        ("Dental Traumatology", "16009657", "edt"),
     ]:
         row = {"status": "page_limit_reached", "error": None, "pages": [], "candidate_dois": [], "online_first_month_verified": False, "warning": "Current Early View only; older articles may have moved into issues. DOI candidates are not month-filtered."}
         found = set()
