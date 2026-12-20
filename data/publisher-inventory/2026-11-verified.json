@@ -6,14 +6,12 @@
     "Acta Biomaterialia",
     "American Journal of Dentistry",
     "Dental Materials",
-    "International Journal of Paediatric Dentistry",
     "International Journal of Prosthodontics",
     "Journal of Adhesive Dentistry",
     "Journal of Biomechanics",
     "Journal of Dental Research",
     "Journal of Dentistry",
     "Journal of Endodontics",
-    "Journal of Oral Rehabilitation",
     "Journal of Prosthetic Dentistry",
     "Journal of the American Ceramic Society",
     "Journal of the European Ceramic Society",
@@ -93,6 +91,28 @@
       "listing_status": "fetch_error",
       "publisher_listing_urls": [
         "https://onlinelibrary.wiley.com/toc/16009657/0/0"
+      ],
+      "coverage_verified": false,
+      "candidate_count": 0,
+      "records": [],
+      "verified_missing_from_report": 0,
+      "warning": "Publisher listing is not proven exhaustive; candidate dates are article-level checks only."
+    },
+    "International Journal of Paediatric Dentistry": {
+      "listing_status": "fetch_error",
+      "publisher_listing_urls": [
+        "https://onlinelibrary.wiley.com/toc/1365263X/0/0"
+      ],
+      "coverage_verified": false,
+      "candidate_count": 0,
+      "records": [],
+      "verified_missing_from_report": 0,
+      "warning": "Publisher listing is not proven exhaustive; candidate dates are article-level checks only."
+    },
+    "Journal of Oral Rehabilitation": {
+      "listing_status": "fetch_error",
+      "publisher_listing_urls": [
+        "https://onlinelibrary.wiley.com/toc/13652842/0/0"
       ],
       "coverage_verified": false,
       "candidate_count": 0,

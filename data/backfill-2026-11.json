@@ -27,13 +27,13 @@
     "Journal of Oral Rehabilitation": 31,
     "Journal of the American Ceramic Society": 109,
     "Journal of the European Ceramic Society": 40,
-    "Journal of Biomechanics": 28
+    "Journal of Biomechanics": 27
   },
   "title_fallback_truncated": [
     "American Journal of Dentistry",
     "International Journal of Prosthodontics",
     "Quintessence International"
   ],
-  "distinct_doi_in_register": 93532,
+  "distinct_doi_in_register": 93834,
   "warning": "Published date alone is NOT confirmed online-first; publication dates can be updated."
 }

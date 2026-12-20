@@ -309,11 +309,13 @@
       "title_fallback_truncated": false,
       "publisher_coverage_verified": false,
       "publisher_platform": "wiley_online_library",
-      "publisher_listing_status": "not_implemented",
+      "publisher_listing_status": "fetch_error",
       "publisher_candidate_count": 0,
       "publisher_article_dates_verified": 0,
-      "publisher_listing_urls": [],
-      "publisher_coverage_reason": "No independent publisher listing attempted for this journal",
+      "publisher_listing_urls": [
+        "https://onlinelibrary.wiley.com/toc/1365263X/0/0"
+      ],
+      "publisher_coverage_reason": "Publisher listing not proven exhaustive and first-online dates not fully inventoried",
       "publisher_examples_missing": 0
     },
     {
@@ -403,11 +405,13 @@
       "title_fallback_truncated": false,
       "publisher_coverage_verified": false,
       "publisher_platform": "wiley_online_library",
-      "publisher_listing_status": "not_implemented",
+      "publisher_listing_status": "fetch_error",
       "publisher_candidate_count": 0,
       "publisher_article_dates_verified": 0,
-      "publisher_listing_urls": [],
-      "publisher_coverage_reason": "No independent publisher listing attempted for this journal",
+      "publisher_listing_urls": [
+        "https://onlinelibrary.wiley.com/toc/13652842/0/0"
+      ],
+      "publisher_coverage_reason": "Publisher listing not proven exhaustive and first-online dates not fully inventoried",
       "publisher_examples_missing": 0
     },
     {
@@ -449,7 +453,7 @@
     {
       "journal": "Journal of Biomechanics",
       "group": "Engineering",
-      "crossref_query_count": 28,
+      "crossref_query_count": 27,
       "crossref_online": 0,
       "other_candidates": 32,
       "status": "source_completeness_unverified",
