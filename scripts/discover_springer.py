@@ -109,14 +109,16 @@ def discover(month, pages=5, fetch=None, include_wiley=False):
         ("Dental Traumatology", "16009657", "edt"),
         ("International Journal of Paediatric Dentistry", "1365263X", "ipd"),
         ("Journal of Oral Rehabilitation", "13652842", "joor"),
-        ("Journal of Clinical Periodontology", "1600051x", "jcpe"),
+        ("Journal of the American Ceramic Society", "15512916", "jace"),
     ]:
         row = {"status": "page_limit_reached", "error": None, "pages": [], "candidate_dois": [], "online_first_month_verified": False, "warning": "Current Early View only; older articles may have moved into issues. DOI candidates are not month-filtered."}
         found = set()
         for page in range(1, pages + 1):
             url = f"https://onlinelibrary.wiley.com/toc/{issn}/0/0"
+            if prefix == "jace":
+                url = f"https://ceramics.onlinelibrary.wiley.com/toc/{issn}/0/0"
             if page > 1:
-                url += f"?page={page}"
+                url += f"?page={page-1}"
             entry = {"url": url}
             row["pages"].append(entry)
             try:
