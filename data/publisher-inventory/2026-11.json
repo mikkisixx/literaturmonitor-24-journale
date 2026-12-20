@@ -113,6 +113,18 @@
       "candidate_dois": [],
       "online_first_month_verified": false,
       "warning": "Current Early View only; older articles may have moved into issues. DOI candidates are not month-filtered."
+    },
+    "Journal of Clinical Periodontology": {
+      "status": "fetch_error",
+      "error": "HTTP Error 403: Forbidden",
+      "pages": [
+        {
+          "url": "https://onlinelibrary.wiley.com/toc/1600051x/0/0"
+        }
+      ],
+      "candidate_dois": [],
+      "online_first_month_verified": false,
+      "warning": "Current Early View only; older articles may have moved into issues. DOI candidates are not month-filtered."
     }
   }
 }
