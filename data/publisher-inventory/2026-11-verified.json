@@ -13,15 +13,12 @@
     "Journal of Dentistry",
     "Journal of Endodontics",
     "Journal of Prosthetic Dentistry",
-    "Journal of the American Ceramic Society",
     "Journal of the European Ceramic Society",
     "Journal of the Mechanical Behavior of Biomedical Materials",
     "Operative Dentistry",
     "Quintessence International"
   ],
-  "unexpected_journals": [
-    "Journal of Clinical Periodontology"
-  ],
+  "unexpected_journals": [],
   "journals": {
     "Clinical Oral Investigations": {
       "listing_status": "unparseable_or_empty_listing",
@@ -122,10 +119,10 @@
       "verified_missing_from_report": 0,
       "warning": "Publisher listing is not proven exhaustive; candidate dates are article-level checks only."
     },
-    "Journal of Clinical Periodontology": {
+    "Journal of the American Ceramic Society": {
       "listing_status": "fetch_error",
       "publisher_listing_urls": [
-        "https://onlinelibrary.wiley.com/toc/1600051x/0/0"
+        "https://ceramics.onlinelibrary.wiley.com/toc/15512916/0/0"
       ],
       "coverage_verified": false,
       "candidate_count": 0,

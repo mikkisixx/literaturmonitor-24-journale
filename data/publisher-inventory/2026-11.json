@@ -114,12 +114,12 @@
       "online_first_month_verified": false,
       "warning": "Current Early View only; older articles may have moved into issues. DOI candidates are not month-filtered."
     },
-    "Journal of Clinical Periodontology": {
+    "Journal of the American Ceramic Society": {
       "status": "fetch_error",
       "error": "HTTP Error 403: Forbidden",
       "pages": [
         {
-          "url": "https://onlinelibrary.wiley.com/toc/1600051x/0/0"
+          "url": "https://ceramics.onlinelibrary.wiley.com/toc/15512916/0/0"
         }
       ],
       "candidate_dois": [],
