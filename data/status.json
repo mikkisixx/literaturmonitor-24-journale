@@ -1,20 +1,20 @@
 {
-  "updated": "2026-12-21T13:33:15.429909+00:00",
+  "updated": "2026-12-22T13:19:06.067665+00:00",
   "source": "Crossref indexed records (last 45 days)",
   "journal_count": 24,
   "checked": 24,
   "errors": {},
   "counts": {
     "Journal of Dental Research": {
-      "indexed_records": 2734,
+      "indexed_records": 2723,
       "issn": "0022-0345"
     },
     "Dental Materials": {
-      "indexed_records": 1985,
+      "indexed_records": 1997,
       "issn": "0109-5641"
     },
     "Journal of Dentistry": {
-      "indexed_records": 2626,
+      "indexed_records": 2648,
       "issn": "0300-5712"
     },
     "American Journal of Dentistry": {
@@ -26,7 +26,7 @@
       "issn": "1461-5185"
     },
     "Journal of Prosthetic Dentistry": {
-      "indexed_records": 3117,
+      "indexed_records": 3179,
       "issn": "0022-3913"
     },
     "International Journal of Prosthodontics": {
@@ -42,67 +42,67 @@
       "issn": "0361-7734"
     },
     "Clinical Oral Investigations": {
-      "indexed_records": 1318,
+      "indexed_records": 1322,
       "issn": "1432-6981"
     },
     "European Journal of Oral Sciences": {
-      "indexed_records": 676,
+      "indexed_records": 673,
       "issn": "0909-8836"
     },
     "The Journal of Esthetic and Restorative Dentistry": {
-      "indexed_records": 996,
+      "indexed_records": 1013,
       "issn": "1496-4155"
     },
     "International Endodontic Journal": {
-      "indexed_records": 1776,
+      "indexed_records": 1779,
       "issn": "0143-2885"
     },
     "Journal of Endodontics": {
-      "indexed_records": 3219,
+      "indexed_records": 1193,
       "issn": "0099-2399"
     },
     "Dental Traumatology": {
-      "indexed_records": 813,
+      "indexed_records": 815,
       "issn": "1600-4469"
     },
     "International Journal of Paediatric Dentistry": {
-      "indexed_records": 684,
+      "indexed_records": 688,
       "issn": "0960-7439"
     },
     "BMC Oral Health": {
-      "indexed_records": 4496,
+      "indexed_records": 2988,
       "issn": "1472-6831"
     },
     "Journal of the Mechanical Behavior of Biomedical Materials": {
-      "indexed_records": 2356,
+      "indexed_records": 395,
       "issn": "1751-6161"
     },
     "Journal of Materials Science: Materials in Medicine": {
-      "indexed_records": 930,
+      "indexed_records": 938,
       "issn": "0957-4530"
     },
     "Acta Biomaterialia": {
-      "indexed_records": 5132,
+      "indexed_records": 5135,
       "issn": "1742-7061"
     },
     "Journal of Oral Rehabilitation": {
-      "indexed_records": 1589,
+      "indexed_records": 1587,
       "issn": "0305-182X"
     },
     "Journal of the American Ceramic Society": {
-      "indexed_records": 6573,
+      "indexed_records": 6626,
       "issn": "0002-7820"
     },
     "Journal of the European Ceramic Society": {
-      "indexed_records": 5205,
+      "indexed_records": 5240,
       "issn": "0955-2219"
     },
     "Journal of Biomechanics": {
-      "indexed_records": 3683,
+      "indexed_records": 1584,
       "issn": "0021-9290"
     }
   },
-  "unique_observed_doi": 94936,
-  "undated_in_latest_window": 28673,
+  "unique_observed_doi": 95341,
+  "undated_in_latest_window": 22721,
   "warning": "Technische Datensammlung; kein Nachweis vollständiger Online-First-Erfassung. Datumsfelder und Verlagsquellen sind noch nicht validiert."
 }
