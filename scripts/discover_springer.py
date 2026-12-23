@@ -29,7 +29,7 @@ class Links(HTMLParser):
     def handle_starttag(self, tag, attrs):
         if tag != "a":
             return
-        href = dict(attrs).get("href", "")
+        href = dict(attrs).get("href") or ""
         if "/article/" in href:
             self.links.append(href)
 
@@ -64,6 +64,9 @@ class WileyLinks(HTMLParser):
             self.dois.add(match.group().lower())
 
 def discover(month, pages=5, fetch=None, include_wiley=False):
+    dt.date.fromisoformat(month + "-01")
+    if not 1 <= pages <= 30:
+        raise ValueError("pages must be between 1 and 30")
     if fetch is None:
         def fetch(url):
             req = urllib.request.Request(url, headers={"User-Agent": "Literaturmonitor/0.2 (research metadata; https://github.com/mikkisixx/literaturmonitor-24-journale)", "Accept": "text/html"})
