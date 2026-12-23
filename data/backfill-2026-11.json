@@ -6,7 +6,7 @@
   "counts": {
     "Journal of Dental Research": 20,
     "Dental Materials": 32,
-    "Journal of Dentistry": 55,
+    "Journal of Dentistry": 54,
     "American Journal of Dentistry": 0,
     "Journal of Adhesive Dentistry": 0,
     "Journal of Prosthetic Dentistry": 63,
@@ -34,6 +34,6 @@
     "International Journal of Prosthodontics",
     "Quintessence International"
   ],
-  "distinct_doi_in_register": 94286,
+  "distinct_doi_in_register": 95341,
   "warning": "Published date alone is NOT confirmed online-first; publication dates can be updated."
 }

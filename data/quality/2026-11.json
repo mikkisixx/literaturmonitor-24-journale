@@ -8,17 +8,17 @@
   "online_dates_not_corroborrated": 116,
   "candidate_count": 449,
   "candidate_status_counts": {
-    "europe_pmc_electronic_other_month": 253,
-    "europe_pmc_electronic_month_match": 113,
-    "needs_manual_review": 83
+    "europe_pmc_electronic_other_month": 254,
+    "europe_pmc_electronic_month_match": 114,
+    "needs_manual_review": 81
   },
   "candidate_journals": {
     "Acta Biomaterialia": {
       "total": 115,
       "statuses": {
-        "europe_pmc_electronic_other_month": 58,
+        "europe_pmc_electronic_other_month": 59,
         "europe_pmc_electronic_month_match": 49,
-        "needs_manual_review": 8
+        "needs_manual_review": 7
       }
     },
     "Dental Materials": {
@@ -33,8 +33,8 @@
       "total": 32,
       "statuses": {
         "europe_pmc_electronic_other_month": 26,
-        "needs_manual_review": 2,
-        "europe_pmc_electronic_month_match": 4
+        "needs_manual_review": 1,
+        "europe_pmc_electronic_month_match": 5
       }
     },
     "Journal of Dentistry": {
@@ -647,13 +647,16 @@
       "doi": "10.1016/j.actbio.2026.09.056",
       "journal": "Acta Biomaterialia",
       "title": "Cooperative poly(ethylene glycol) dehydration and ion-dependent electrostatic interactions drive thermally irreversible polyion complex flower micelle hydrogels",
-      "source": "Crossref DOI API",
-      "status": "needs_manual_review",
-      "online_date": null,
-      "reason": "No explicit online-first date in monthly data",
+      "source": "Europe PMC electronicPublicationDate",
+      "status": "europe_pmc_electronic_other_month",
+      "online_date": "2026-10-01",
+      "reason": "Europe PMC electronic publication date; check publisher for original first-online event",
       "europe_pmc": {
-        "status": "lookup_failed",
-        "error": "HTTP Error 503: "
+        "source": "MED",
+        "id": "42822745",
+        "electronic_publication_date": "2026-10-01",
+        "first_publication_date": "2026-10-01",
+        "electronic_date_month_match": false
       }
     },
     {
@@ -2800,12 +2803,16 @@
       "doi": "10.1016/j.jbiomech.2026.113697",
       "journal": "Journal of Biomechanics",
       "title": "Temporal dynamics of power in vertical jumping: effects of pre-stretch and load analysed with a mass-spring-damper-model",
-      "source": "Crossref DOI API",
-      "status": "needs_manual_review",
-      "online_date": null,
-      "reason": "No explicit online-first date in monthly data",
+      "source": "Europe PMC electronicPublicationDate",
+      "status": "europe_pmc_electronic_month_match",
+      "online_date": "2026-11-20",
+      "reason": "Europe PMC electronic publication date; check publisher for original first-online event",
       "europe_pmc": {
-        "status": "not_indexed_by_exact_doi"
+        "source": "MED",
+        "id": "43216387",
+        "electronic_publication_date": "2026-11-20",
+        "first_publication_date": "2026-11-20",
+        "electronic_date_month_match": true
       }
     },
     {
@@ -5496,7 +5503,7 @@
       "source": "Crossref DOI API",
       "status": "needs_manual_review",
       "online_date": null,
-      "reason": "No explicit online-first date in monthly data",
+      "reason": "Crossref recheck failed: HTTP Error 429: Too Many Requests",
       "europe_pmc": {
         "status": "not_indexed_by_exact_doi"
       }
@@ -5864,7 +5871,7 @@
       "source": "Crossref DOI API",
       "status": "needs_manual_review",
       "online_date": null,
-      "reason": "No explicit online-first date in monthly data",
+      "reason": "Crossref recheck failed: HTTP Error 429: Too Many Requests",
       "europe_pmc": {
         "status": "not_indexed_by_exact_doi"
       }
@@ -6068,7 +6075,7 @@
       "source": "Crossref DOI API",
       "status": "needs_manual_review",
       "online_date": null,
-      "reason": "Crossref recheck failed: HTTP Error 429: Too Many Requests",
+      "reason": "No explicit online-first date in monthly data",
       "europe_pmc": {
         "status": "not_indexed_by_exact_doi"
       }
@@ -6140,7 +6147,7 @@
       "source": "Crossref DOI API",
       "status": "needs_manual_review",
       "online_date": null,
-      "reason": "Crossref recheck failed: HTTP Error 429: Too Many Requests",
+      "reason": "No explicit online-first date in monthly data",
       "europe_pmc": {
         "status": "not_indexed_by_exact_doi"
       }
@@ -6248,7 +6255,7 @@
       "source": "Crossref DOI API",
       "status": "needs_manual_review",
       "online_date": null,
-      "reason": "No explicit online-first date in monthly data",
+      "reason": "Crossref recheck failed: HTTP Error 429: Too Many Requests",
       "europe_pmc": {
         "status": "not_indexed_by_exact_doi"
       }
@@ -6940,7 +6947,7 @@
       "source": "Crossref DOI API",
       "status": "needs_manual_review",
       "online_date": null,
-      "reason": "Crossref recheck failed: HTTP Error 429: Too Many Requests",
+      "reason": "No explicit online-first date in monthly data",
       "europe_pmc": {
         "status": "not_indexed_by_exact_doi"
       }
