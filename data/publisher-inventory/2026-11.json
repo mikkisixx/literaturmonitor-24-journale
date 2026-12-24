@@ -4,40 +4,25 @@
   "coverage_complete": false,
   "journals": {
     "Clinical Oral Investigations": {
-      "status": "unparseable_or_empty_listing",
-      "error": null,
-      "pages": [
-        {
-          "url": "https://link.springer.com/journal/784/articles?sort=PubDate&page=1",
-          "doi_count": 0
-        }
-      ],
+      "status": "fetch_error",
+      "error": "HTTP Error 502: Bad Gateway",
+      "pages": [],
       "candidate_dois": [],
       "online_first_month_verified": false,
       "warning": "Listing may include other months; article-level first-online date must be checked."
     },
     "Journal of Materials Science: Materials in Medicine": {
-      "status": "unparseable_or_empty_listing",
-      "error": null,
-      "pages": [
-        {
-          "url": "https://link.springer.com/journal/10856/articles?sort=PubDate&page=1",
-          "doi_count": 0
-        }
-      ],
+      "status": "fetch_error",
+      "error": "HTTP Error 502: Bad Gateway",
+      "pages": [],
       "candidate_dois": [],
       "online_first_month_verified": false,
       "warning": "Listing may include other months; article-level first-online date must be checked."
     },
     "BMC Oral Health": {
-      "status": "unparseable_or_empty_listing",
-      "error": null,
-      "pages": [
-        {
-          "url": "https://link.springer.com/journal/12903/articles?sort=PubDate&page=1",
-          "doi_count": 0
-        }
-      ],
+      "status": "fetch_error",
+      "error": "HTTP Error 502: Bad Gateway",
+      "pages": [],
       "candidate_dois": [],
       "online_first_month_verified": false,
       "warning": "Listing may include other months; article-level first-online date must be checked."
@@ -108,18 +93,6 @@
       "pages": [
         {
           "url": "https://onlinelibrary.wiley.com/toc/13652842/0/0"
-        }
-      ],
-      "candidate_dois": [],
-      "online_first_month_verified": false,
-      "warning": "Current Early View only; older articles may have moved into issues. DOI candidates are not month-filtered."
-    },
-    "Journal of Clinical Periodontology": {
-      "status": "fetch_error",
-      "error": "HTTP Error 403: Forbidden",
-      "pages": [
-        {
-          "url": "https://onlinelibrary.wiley.com/toc/1600051x/0/0"
         }
       ],
       "candidate_dois": [],

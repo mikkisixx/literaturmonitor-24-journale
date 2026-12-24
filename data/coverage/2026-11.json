@@ -191,13 +191,11 @@
       "title_fallback_truncated": false,
       "publisher_coverage_verified": false,
       "publisher_platform": "springer_link",
-      "publisher_listing_status": "unparseable_or_empty_listing",
+      "publisher_listing_status": "fetch_error",
       "publisher_candidate_count": 0,
       "publisher_article_dates_verified": 0,
-      "publisher_listing_urls": [
-        "https://link.springer.com/journal/784/articles?sort=PubDate&page=1"
-      ],
-      "publisher_coverage_reason": "Publisher listing attempted but no DOI could be extracted; coverage unverified",
+      "publisher_listing_urls": [],
+      "publisher_coverage_reason": "Publisher listing not proven exhaustive and first-online dates not fully inventoried",
       "publisher_examples_missing": 0
     },
     {
@@ -329,13 +327,11 @@
       "title_fallback_truncated": false,
       "publisher_coverage_verified": false,
       "publisher_platform": "bmc_springer_nature",
-      "publisher_listing_status": "unparseable_or_empty_listing",
+      "publisher_listing_status": "fetch_error",
       "publisher_candidate_count": 0,
       "publisher_article_dates_verified": 0,
-      "publisher_listing_urls": [
-        "https://link.springer.com/journal/12903/articles?sort=PubDate&page=1"
-      ],
-      "publisher_coverage_reason": "Publisher listing attempted but no DOI could be extracted; coverage unverified",
+      "publisher_listing_urls": [],
+      "publisher_coverage_reason": "Publisher listing not proven exhaustive and first-online dates not fully inventoried",
       "publisher_examples_missing": 0
     },
     {
@@ -367,13 +363,11 @@
       "title_fallback_truncated": false,
       "publisher_coverage_verified": false,
       "publisher_platform": "springer_link",
-      "publisher_listing_status": "unparseable_or_empty_listing",
+      "publisher_listing_status": "fetch_error",
       "publisher_candidate_count": 0,
       "publisher_article_dates_verified": 0,
-      "publisher_listing_urls": [
-        "https://link.springer.com/journal/10856/articles?sort=PubDate&page=1"
-      ],
-      "publisher_coverage_reason": "Publisher listing attempted but no DOI could be extracted; coverage unverified",
+      "publisher_listing_urls": [],
+      "publisher_coverage_reason": "Publisher listing not proven exhaustive and first-online dates not fully inventoried",
       "publisher_examples_missing": 0
     },
     {
