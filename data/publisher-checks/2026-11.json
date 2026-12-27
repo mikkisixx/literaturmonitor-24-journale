@@ -2,7 +2,7 @@
   "10.1186/s12903-026-10377-4": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-03",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -10,7 +10,7 @@
   "10.1186/s12903-026-10358-7": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-03",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -26,7 +26,7 @@
   "10.1186/s12903-026-10079-x": {
     "status": "pubmed_date_match",
     "crossref_online_date": "2026-11-03",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "date_match",
       "dates": [
@@ -41,7 +41,7 @@
   "10.1186/s12903-026-09913-z": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-03",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -49,7 +49,7 @@
   "10.1186/s12903-026-10388-1": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-03",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -57,7 +57,7 @@
   "10.1186/s12903-026-10359-6": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-03",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -65,7 +65,7 @@
   "10.1186/s12903-026-09981-1": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-03",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -73,7 +73,7 @@
   "10.1186/s12903-026-10392-5": {
     "status": "pubmed_date_match",
     "crossref_online_date": "2026-11-03",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "date_match",
       "dates": [
@@ -88,7 +88,7 @@
   "10.1186/s12903-026-10391-6": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-03",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -96,7 +96,7 @@
   "10.1186/s12903-026-10057-3": {
     "status": "pubmed_date_match",
     "crossref_online_date": "2026-11-03",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "date_match",
       "dates": [
@@ -119,7 +119,7 @@
   "10.1186/s12903-026-10365-8": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-03",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -142,7 +142,7 @@
   "10.1186/s12903-026-10394-3": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-03",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -150,7 +150,7 @@
   "10.1186/s12903-026-10387-2": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-03",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -158,7 +158,7 @@
   "10.1186/s12903-026-09960-6": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-03",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -166,7 +166,7 @@
   "10.1186/s12903-026-10361-y": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-03",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -174,7 +174,7 @@
   "10.1186/s12903-026-10349-8": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-03",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -182,7 +182,7 @@
   "10.1186/s12903-026-10389-0": {
     "status": "pubmed_date_match",
     "crossref_online_date": "2026-11-03",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "date_match",
       "dates": [
@@ -197,7 +197,7 @@
   "10.1186/s12903-026-10040-y": {
     "status": "pubmed_date_match",
     "crossref_online_date": "2026-11-03",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "date_match",
       "dates": [
@@ -212,7 +212,7 @@
   "10.1186/s12903-026-10340-3": {
     "status": "pubmed_date_match",
     "crossref_online_date": "2026-11-03",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "date_match",
       "dates": [
@@ -227,7 +227,7 @@
   "10.1186/s12903-026-10381-8": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-03",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -235,7 +235,7 @@
   "10.1186/s12903-026-10375-6": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-03",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -243,7 +243,7 @@
   "10.1186/s12903-026-10348-9": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-03",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -251,7 +251,7 @@
   "10.1186/s12903-026-10396-1": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-03",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -259,7 +259,7 @@
   "10.1186/s12903-026-10345-y": {
     "status": "pubmed_date_match",
     "crossref_online_date": "2026-11-04",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "date_match",
       "dates": [
@@ -282,7 +282,7 @@
   "10.1186/s12903-026-10245-1": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-04",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -290,7 +290,7 @@
   "10.1186/s12903-026-10298-2": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-04",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -298,7 +298,7 @@
   "10.1186/s12903-026-10366-7": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-04",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -306,7 +306,7 @@
   "10.1186/s12903-026-10186-9": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-04",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -314,7 +314,7 @@
   "10.1186/s12903-026-10360-z": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-04",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -322,7 +322,7 @@
   "10.1186/s12903-026-10076-0": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-04",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -330,7 +330,7 @@
   "10.1186/s12903-026-09659-8": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-04",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -338,7 +338,7 @@
   "10.1186/s12903-026-10398-z": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-04",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -346,7 +346,7 @@
   "10.1186/s12903-026-10072-4": {
     "status": "pubmed_date_match",
     "crossref_online_date": "2026-11-04",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "date_match",
       "dates": [
@@ -361,7 +361,7 @@
   "10.1186/s12903-026-10399-y": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-04",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -369,7 +369,7 @@
   "10.1186/s12903-026-10336-z": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-04",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -377,7 +377,7 @@
   "10.1186/s12903-026-10372-9": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-04",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -385,7 +385,7 @@
   "10.1186/s12903-026-10293-7": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-04",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -393,7 +393,7 @@
   "10.1186/s12903-026-09916-w": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-04",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -401,7 +401,7 @@
   "10.1186/s12903-026-10322-5": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-05",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -409,7 +409,7 @@
   "10.1186/s12903-026-10373-8": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-05",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -417,7 +417,7 @@
   "10.1186/s12903-026-09973-1": {
     "status": "pubmed_date_match",
     "crossref_online_date": "2026-11-05",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "date_match",
       "dates": [
@@ -432,7 +432,7 @@
   "10.1186/s12903-026-10102-1": {
     "status": "pubmed_date_match",
     "crossref_online_date": "2026-11-05",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "date_match",
       "dates": [
@@ -462,7 +462,7 @@
   "10.1186/s12903-026-10327-0": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-05",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -470,7 +470,7 @@
   "10.1186/s12903-026-10091-1": {
     "status": "pubmed_date_match",
     "crossref_online_date": "2026-11-05",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "date_match",
       "dates": [
@@ -485,7 +485,7 @@
   "10.1186/s12903-026-10380-9": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-05",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -493,7 +493,7 @@
   "10.1186/s12903-026-10312-7": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-05",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -501,7 +501,7 @@
   "10.1186/s12903-026-10123-w": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-05",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -509,7 +509,7 @@
   "10.1186/s12903-026-09883-2": {
     "status": "pubmed_date_match",
     "crossref_online_date": "2026-11-05",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "date_match",
       "dates": [
@@ -524,7 +524,7 @@
   "10.1186/s12903-026-10397-0": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-06",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -548,7 +548,7 @@
   "10.1186/s12903-026-10217-5": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-06",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -556,7 +556,7 @@
   "10.1186/s12903-026-10401-7": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-06",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -564,7 +564,7 @@
   "10.1186/s12903-026-10404-4": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-06",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -572,7 +572,7 @@
   "10.1186/s12903-026-10422-2": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-07",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -580,7 +580,7 @@
   "10.1186/s12903-026-10273-x": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-07",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -588,7 +588,7 @@
   "10.1186/s12903-026-10333-2": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-07",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -596,7 +596,7 @@
   "10.1186/s12903-026-10436-w": {
     "status": "pubmed_date_match",
     "crossref_online_date": "2026-11-07",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "date_match",
       "dates": [
@@ -611,7 +611,7 @@
   "10.1186/s12903-026-10295-5": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-09",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -619,7 +619,7 @@
   "10.1186/s12903-026-10181-0": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-09",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -627,7 +627,7 @@
   "10.1186/s12903-026-10294-6": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-09",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -643,7 +643,7 @@
   "10.1186/s12903-026-10416-0": {
     "status": "pubmed_date_match",
     "crossref_online_date": "2026-11-09",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "date_match",
       "dates": [
@@ -658,7 +658,7 @@
   "10.1186/s12903-026-10353-y": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-09",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -666,7 +666,7 @@
   "10.1186/s12903-026-10413-3": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-09",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -674,7 +674,7 @@
   "10.1186/s12903-026-10283-9": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-09",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -682,7 +682,7 @@
   "10.1186/s12903-026-10302-9": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-09",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -690,7 +690,7 @@
   "10.1186/s12903-026-10331-4": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-09",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -698,7 +698,7 @@
   "10.1186/s12903-026-10109-8": {
     "status": "pubmed_date_match",
     "crossref_online_date": "2026-11-10",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "date_match",
       "dates": [
@@ -713,7 +713,7 @@
   "10.1186/s12903-026-10120-z": {
     "status": "pubmed_date_match",
     "crossref_online_date": "2026-11-10",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "date_match",
       "dates": [
@@ -728,7 +728,7 @@
   "10.1186/s12903-026-10386-3": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-10",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -736,7 +736,7 @@
   "10.1186/s12903-026-10426-y": {
     "status": "pubmed_date_match",
     "crossref_online_date": "2026-11-11",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "date_match",
       "dates": [
@@ -751,7 +751,7 @@
   "10.1186/s12903-026-10433-z": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-11",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -759,7 +759,7 @@
   "10.1186/s12903-026-10207-7": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-11",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -767,7 +767,7 @@
   "10.1186/s12903-026-10193-w": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-11",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -775,7 +775,7 @@
   "10.1186/s12903-026-10351-0": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-11",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -783,7 +783,7 @@
   "10.1186/s12903-026-10258-w": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-11",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -791,7 +791,7 @@
   "10.1186/s12903-026-10341-2": {
     "status": "pubmed_date_match",
     "crossref_online_date": "2026-11-12",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "date_match",
       "dates": [
@@ -806,7 +806,7 @@
   "10.1186/s12903-026-10339-w": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-12",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -814,7 +814,7 @@
   "10.1186/s12903-026-10369-4": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-13",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -822,7 +822,7 @@
   "10.1186/s12903-026-10424-0": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-13",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -830,7 +830,7 @@
   "10.1186/s12903-026-10417-z": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-13",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -838,7 +838,7 @@
   "10.1186/s12903-026-10151-6": {
     "status": "pubmed_date_match",
     "crossref_online_date": "2026-11-13",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "date_match",
       "dates": [
@@ -853,7 +853,7 @@
   "10.1186/s12903-026-10406-2": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-13",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -861,7 +861,7 @@
   "10.1186/s12903-026-10448-6": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-13",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -869,7 +869,7 @@
   "10.1186/s12903-026-10403-5": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-13",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -877,7 +877,7 @@
   "10.1186/s12903-026-10405-3": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-13",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -885,7 +885,7 @@
   "10.1186/s12903-026-10437-9": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-13",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -893,7 +893,7 @@
   "10.1186/s12903-026-10452-w": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-13",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -901,7 +901,7 @@
   "10.1186/s12903-026-10395-2": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-13",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -909,7 +909,7 @@
   "10.1186/s12903-026-10032-y": {
     "status": "pubmed_date_match",
     "crossref_online_date": "2026-11-13",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "date_match",
       "dates": [
@@ -924,7 +924,7 @@
   "10.1186/s12903-026-10429-9": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-13",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -932,7 +932,7 @@
   "10.1186/s12903-026-10418-y": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-13",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -940,7 +940,7 @@
   "10.1186/s12903-026-10357-8": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-13",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -948,7 +948,7 @@
   "10.1186/s12903-026-10423-1": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-13",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -956,7 +956,7 @@
   "10.1186/s12903-026-10449-5": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-13",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -964,7 +964,7 @@
   "10.1186/s12903-026-10435-x": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-13",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -972,7 +972,7 @@
   "10.1186/s12903-026-10438-8": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-13",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -980,7 +980,7 @@
   "10.1186/s12903-026-10412-4": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-13",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -996,7 +996,7 @@
   "10.1186/s12903-026-10304-7": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-14",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -1004,7 +1004,7 @@
   "10.1186/s12903-026-10434-y": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-14",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -1012,7 +1012,7 @@
   "10.1186/s12903-026-10420-4": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-14",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -1020,7 +1020,7 @@
   "10.1186/s12903-026-10443-x": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-14",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -1028,7 +1028,7 @@
   "10.1186/s12903-026-10451-x": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-14",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -1036,7 +1036,7 @@
   "10.1186/s12903-026-10465-5": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-14",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -1044,7 +1044,7 @@
   "10.1186/s12903-026-10354-x": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-14",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -1052,7 +1052,7 @@
   "10.1186/s12903-026-10430-2": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-14",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -1060,7 +1060,7 @@
   "10.1186/s12903-026-10414-2": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-14",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -1068,7 +1068,7 @@
   "10.1186/s12903-026-10305-6": {
     "status": "pubmed_date_match",
     "crossref_online_date": "2026-11-14",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "date_match",
       "dates": [
@@ -1083,7 +1083,7 @@
   "10.1186/s12903-026-10313-6": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-14",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -1091,7 +1091,7 @@
   "10.1186/s12903-026-10419-x": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-14",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -1099,7 +1099,7 @@
   "10.1186/s12903-026-10445-9": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-14",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -1107,7 +1107,7 @@
   "10.1186/s12903-026-10174-z": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-14",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -1115,7 +1115,7 @@
   "10.1186/s12903-026-10368-5": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-16",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -1123,7 +1123,7 @@
   "10.1186/s12903-026-10444-w": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-16",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -1131,7 +1131,7 @@
   "10.1186/s12903-026-10132-9": {
     "status": "pubmed_date_match",
     "crossref_online_date": "2026-11-16",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "date_match",
       "dates": [
@@ -1146,7 +1146,7 @@
   "10.1186/s12903-026-10362-x": {
     "status": "pubmed_date_match",
     "crossref_online_date": "2026-11-16",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "date_match",
       "dates": [
@@ -1161,7 +1161,7 @@
   "10.1186/s12903-026-10441-z": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-16",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -1185,7 +1185,7 @@
   "10.1186/s12903-026-10150-7": {
     "status": "pubmed_date_match",
     "crossref_online_date": "2026-11-16",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "date_match",
       "dates": [
@@ -1200,7 +1200,7 @@
   "10.1186/s12903-026-10376-5": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-16",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -1208,7 +1208,7 @@
   "10.1186/s12903-026-10455-7": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-16",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -1216,7 +1216,7 @@
   "10.1186/s12903-026-10155-2": {
     "status": "pubmed_date_match",
     "crossref_online_date": "2026-11-16",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "date_match",
       "dates": [
@@ -1231,7 +1231,7 @@
   "10.1186/s12903-026-10425-z": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-16",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -1239,7 +1239,7 @@
   "10.1186/s12903-026-10488-y": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-16",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -1247,7 +1247,7 @@
   "10.1186/s12903-026-10178-9": {
     "status": "pubmed_date_match",
     "crossref_online_date": "2026-11-17",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "date_match",
       "dates": [
@@ -1277,7 +1277,7 @@
   "10.1186/s12903-026-10427-x": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-17",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -1285,7 +1285,7 @@
   "10.1186/s12903-026-10459-3": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-18",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -1293,7 +1293,7 @@
   "10.1186/s12903-026-10472-6": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-18",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -1301,7 +1301,7 @@
   "10.1186/s12903-026-10480-6": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-18",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -1309,7 +1309,7 @@
   "10.1186/s12903-026-10175-y": {
     "status": "pubmed_date_match",
     "crossref_online_date": "2026-11-18",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "date_match",
       "dates": [
@@ -1324,7 +1324,7 @@
   "10.1186/s12903-026-10479-z": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-18",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -1332,7 +1332,7 @@
   "10.1186/s12903-026-10421-3": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-18",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -1340,7 +1340,7 @@
   "10.1186/s12903-026-10382-7": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-18",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -1348,7 +1348,7 @@
   "10.1186/s12903-026-10453-9": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-18",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -1356,7 +1356,7 @@
   "10.1186/s12903-026-10457-5": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-19",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -1364,7 +1364,7 @@
   "10.1186/s12903-026-10511-2": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-19",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -1372,7 +1372,7 @@
   "10.1186/s12903-026-10482-4": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-19",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -1388,7 +1388,7 @@
   "10.1186/s12903-026-10481-5": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-19",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -1396,7 +1396,7 @@
   "10.1186/s12903-026-10428-w": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-19",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -1404,7 +1404,7 @@
   "10.1186/s12903-026-10208-6": {
     "status": "pubmed_date_match",
     "crossref_online_date": "2026-11-20",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "date_match",
       "dates": [
@@ -1419,7 +1419,7 @@
   "10.1186/s12903-026-10202-y": {
     "status": "pubmed_date_match",
     "crossref_online_date": "2026-11-20",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "date_match",
       "dates": [
@@ -1434,7 +1434,7 @@
   "10.1186/s12903-026-10509-w": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-20",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -1442,7 +1442,7 @@
   "10.1186/s12903-026-10508-x": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-20",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -1450,7 +1450,7 @@
   "10.1186/s12903-026-10450-y": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-20",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -1458,7 +1458,7 @@
   "10.1186/s12903-026-10494-0": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-20",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -1466,7 +1466,7 @@
   "10.1186/s12903-026-10471-7": {
     "status": "pubmed_date_match",
     "crossref_online_date": "2026-11-21",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "date_match",
       "dates": [
@@ -1481,7 +1481,7 @@
   "10.1186/s12903-026-10500-5": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-21",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -1489,7 +1489,7 @@
   "10.1186/s12903-026-10512-1": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-21",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -1497,7 +1497,7 @@
   "10.1186/s12903-026-10467-3": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-21",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -1505,7 +1505,7 @@
   "10.1186/s12903-026-10498-w": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-21",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -1513,7 +1513,7 @@
   "10.1186/s12903-026-10485-1": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-21",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -1521,7 +1521,7 @@
   "10.1186/s12903-026-10203-x": {
     "status": "pubmed_date_match",
     "crossref_online_date": "2026-11-23",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "date_match",
       "dates": [
@@ -1536,7 +1536,7 @@
   "10.1186/s12903-026-10521-0": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-23",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -1544,7 +1544,7 @@
   "10.1186/s12903-026-10383-6": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-23",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -1552,7 +1552,7 @@
   "10.1186/s12903-026-10463-7": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-24",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -1560,7 +1560,7 @@
   "10.1186/s12903-026-10337-y": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-24",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -1568,7 +1568,7 @@
   "10.1186/s12903-026-10513-0": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-24",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -1576,7 +1576,7 @@
   "10.1186/s12903-026-10532-x": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-25",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -1584,7 +1584,7 @@
   "10.1186/s12903-026-10454-8": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-25",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -1592,7 +1592,7 @@
   "10.1186/s12903-026-10533-w": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-25",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -1608,7 +1608,7 @@
   "10.1186/s12903-026-10538-5": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-26",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -1616,7 +1616,7 @@
   "10.1186/s12903-026-10553-6": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-26",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -1624,7 +1624,7 @@
   "10.1186/s12903-026-10466-4": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-26",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -1632,7 +1632,7 @@
   "10.1186/s12903-026-10456-6": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-26",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -1640,7 +1640,7 @@
   "10.1186/s12903-026-10402-6": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-26",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -1648,7 +1648,7 @@
   "10.1186/s12903-026-10442-y": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-26",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -1664,7 +1664,7 @@
   "10.1186/s12903-026-10484-2": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-26",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -1672,7 +1672,7 @@
   "10.1186/s12903-026-10502-3": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-26",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -1680,7 +1680,7 @@
   "10.1186/s12903-026-10547-4": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-26",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -1688,7 +1688,7 @@
   "10.1186/s12903-026-10493-1": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-26",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -1696,7 +1696,7 @@
   "10.1186/s12903-026-10462-8": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-27",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -1704,7 +1704,7 @@
   "10.1186/s12903-026-10504-1": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-27",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -1712,7 +1712,7 @@
   "10.1186/s12903-026-10468-2": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-27",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -1720,7 +1720,7 @@
   "10.1186/s12903-026-10520-1": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-27",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -1728,7 +1728,7 @@
   "10.1186/s12903-026-10408-0": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-27",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -1736,7 +1736,7 @@
   "10.1186/s12903-026-10535-8": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-28",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -1744,7 +1744,7 @@
   "10.1186/s12903-026-10539-4": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-28",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -1752,7 +1752,7 @@
   "10.1186/s12903-026-10483-3": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-28",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -1760,7 +1760,7 @@
   "10.1186/s12903-026-10586-x": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-28",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -1768,7 +1768,7 @@
   "10.1186/s12903-026-10549-2": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-28",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -1776,7 +1776,7 @@
   "10.1186/s12903-026-10431-1": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-28",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -1784,7 +1784,7 @@
   "10.1186/s12903-026-10077-z": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-28",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -1792,7 +1792,7 @@
   "10.1186/s12903-026-10220-w": {
     "status": "pubmed_date_match",
     "crossref_online_date": "2026-11-28",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "date_match",
       "dates": [
@@ -1807,7 +1807,7 @@
   "10.1186/s12903-026-10516-x": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-28",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -1815,7 +1815,7 @@
   "10.1186/s12903-026-10495-z": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-28",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -1823,7 +1823,7 @@
   "10.1186/s12903-026-10570-5": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-30",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -1831,7 +1831,7 @@
   "10.1186/s12903-026-10440-0": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-30",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -1839,7 +1839,7 @@
   "10.1186/s12903-026-10160-5": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-30",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -1847,7 +1847,7 @@
   "10.1186/s12903-026-10236-2": {
     "status": "pubmed_date_match",
     "crossref_online_date": "2026-11-30",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "date_match",
       "dates": [
@@ -1862,7 +1862,7 @@
   "10.1186/s12903-026-10528-7": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-30",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -1878,7 +1878,7 @@
   "10.1186/s12903-026-10290-w": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-30",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -1886,7 +1886,7 @@
   "10.1186/s12903-026-10519-8": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-30",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -1894,7 +1894,7 @@
   "10.1186/s12903-026-10527-8": {
     "status": "pubmed_date_match",
     "crossref_online_date": "2026-11-30",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "date_match",
       "dates": [
@@ -1909,7 +1909,7 @@
   "10.1186/s12903-026-10505-0": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-30",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -1932,7 +1932,7 @@
   "10.1007/s00784-026-07240-9": {
     "status": "pubmed_date_match",
     "crossref_online_date": "2026-11-04",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "date_match",
       "dates": [
@@ -1947,7 +1947,7 @@
   "10.1007/s00784-026-07246-3": {
     "status": "pubmed_date_match",
     "crossref_online_date": "2026-11-05",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "date_match",
       "dates": [
@@ -1977,7 +1977,7 @@
   "10.1007/s00784-026-07209-8": {
     "status": "pubmed_date_match",
     "crossref_online_date": "2026-11-05",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "date_match",
       "dates": [
@@ -1992,7 +1992,7 @@
   "10.1007/s00784-026-07237-4": {
     "status": "pubmed_date_match",
     "crossref_online_date": "2026-11-05",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "date_match",
       "dates": [
@@ -2037,7 +2037,7 @@
   "10.1007/s00784-026-07249-0": {
     "status": "pubmed_date_match",
     "crossref_online_date": "2026-11-06",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "date_match",
       "dates": [
@@ -2052,7 +2052,7 @@
   "10.1007/s00784-026-07245-4": {
     "status": "pubmed_date_match",
     "crossref_online_date": "2026-11-06",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "date_match",
       "dates": [
@@ -2067,7 +2067,7 @@
   "10.1007/s00784-026-07236-5": {
     "status": "pubmed_date_match",
     "crossref_online_date": "2026-11-07",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "date_match",
       "dates": [
@@ -2097,7 +2097,7 @@
   "10.1007/s00784-026-07244-5": {
     "status": "pubmed_date_match",
     "crossref_online_date": "2026-11-09",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "date_match",
       "dates": [
@@ -2112,7 +2112,7 @@
   "10.1007/s00784-026-07252-5": {
     "status": "pubmed_date_match",
     "crossref_online_date": "2026-11-09",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "date_match",
       "dates": [
@@ -2127,7 +2127,7 @@
   "10.1007/s00784-026-07259-y": {
     "status": "pubmed_date_match",
     "crossref_online_date": "2026-11-10",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "date_match",
       "dates": [
@@ -2142,7 +2142,7 @@
   "10.1007/s00784-026-07254-3": {
     "status": "pubmed_date_match",
     "crossref_online_date": "2026-11-10",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "date_match",
       "dates": [
@@ -2157,7 +2157,7 @@
   "10.1007/s00784-026-07238-3": {
     "status": "pubmed_date_match",
     "crossref_online_date": "2026-11-10",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "date_match",
       "dates": [
@@ -2172,7 +2172,7 @@
   "10.1007/s00784-026-07210-1": {
     "status": "pubmed_date_match",
     "crossref_online_date": "2026-11-10",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "date_match",
       "dates": [
@@ -2187,7 +2187,7 @@
   "10.1007/s00784-026-07247-2": {
     "status": "pubmed_date_match",
     "crossref_online_date": "2026-11-11",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "date_match",
       "dates": [
@@ -2202,7 +2202,7 @@
   "10.1007/s00784-026-07260-5": {
     "status": "pubmed_date_match",
     "crossref_online_date": "2026-11-11",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "date_match",
       "dates": [
@@ -2217,7 +2217,7 @@
   "10.1007/s00784-026-07248-1": {
     "status": "pubmed_date_match",
     "crossref_online_date": "2026-11-11",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "date_match",
       "dates": [
@@ -2232,7 +2232,7 @@
   "10.1007/s00784-026-07278-9": {
     "status": "pubmed_date_match",
     "crossref_online_date": "2026-11-14",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "date_match",
       "dates": [
@@ -2247,7 +2247,7 @@
   "10.1007/s00784-026-07263-2": {
     "status": "pubmed_date_match",
     "crossref_online_date": "2026-11-14",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "date_match",
       "dates": [
@@ -2262,7 +2262,7 @@
   "10.1007/s00784-026-07275-y": {
     "status": "pubmed_date_match",
     "crossref_online_date": "2026-11-14",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "date_match",
       "dates": [
@@ -2277,7 +2277,7 @@
   "10.1007/s00784-026-07264-1": {
     "status": "pubmed_date_match",
     "crossref_online_date": "2026-11-14",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "date_match",
       "dates": [
@@ -2292,7 +2292,7 @@
   "10.1007/s00784-026-07258-z": {
     "status": "pubmed_date_match",
     "crossref_online_date": "2026-11-14",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "date_match",
       "dates": [
@@ -2307,7 +2307,7 @@
   "10.1007/s00784-026-07277-w": {
     "status": "pubmed_date_match",
     "crossref_online_date": "2026-11-14",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "date_match",
       "dates": [
@@ -2322,7 +2322,7 @@
   "10.1007/s00784-026-07253-4": {
     "status": "pubmed_date_match",
     "crossref_online_date": "2026-11-14",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "date_match",
       "dates": [
@@ -2337,7 +2337,7 @@
   "10.1007/s00784-026-07283-y": {
     "status": "pubmed_date_match",
     "crossref_online_date": "2026-11-14",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "date_match",
       "dates": [
@@ -2352,7 +2352,7 @@
   "10.1007/s00784-026-07269-w": {
     "status": "pubmed_date_match",
     "crossref_online_date": "2026-11-14",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "date_match",
       "dates": [
@@ -2367,7 +2367,7 @@
   "10.1007/s00784-026-07261-4": {
     "status": "pubmed_date_match",
     "crossref_online_date": "2026-11-14",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "date_match",
       "dates": [
@@ -2382,7 +2382,7 @@
   "10.1007/s00784-026-07282-z": {
     "status": "pubmed_date_match",
     "crossref_online_date": "2026-11-14",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "date_match",
       "dates": [
@@ -2397,7 +2397,7 @@
   "10.1007/s00784-026-07255-2": {
     "status": "pubmed_date_match",
     "crossref_online_date": "2026-11-16",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "date_match",
       "dates": [
@@ -2412,7 +2412,7 @@
   "10.1007/s00784-026-07265-0": {
     "status": "pubmed_date_match",
     "crossref_online_date": "2026-11-16",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "date_match",
       "dates": [
@@ -2427,7 +2427,7 @@
   "10.1007/s00784-026-07281-0": {
     "status": "pubmed_date_match",
     "crossref_online_date": "2026-11-17",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "date_match",
       "dates": [
@@ -2442,7 +2442,7 @@
   "10.1007/s00784-026-07271-2": {
     "status": "pubmed_date_match",
     "crossref_online_date": "2026-11-17",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "date_match",
       "dates": [
@@ -2457,7 +2457,7 @@
   "10.1007/s00784-026-07276-x": {
     "status": "pubmed_date_match",
     "crossref_online_date": "2026-11-17",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "date_match",
       "dates": [
@@ -2472,7 +2472,7 @@
   "10.1007/s00784-026-07287-8": {
     "status": "pubmed_date_match",
     "crossref_online_date": "2026-11-17",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "date_match",
       "dates": [
@@ -2487,7 +2487,7 @@
   "10.1007/s00784-026-07267-y": {
     "status": "pubmed_date_match",
     "crossref_online_date": "2026-11-17",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "date_match",
       "dates": [
@@ -2502,7 +2502,7 @@
   "10.1007/s00784-026-07291-y": {
     "status": "pubmed_date_match",
     "crossref_online_date": "2026-11-18",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "date_match",
       "dates": [
@@ -2547,7 +2547,7 @@
   "10.1007/s00784-026-07268-x": {
     "status": "pubmed_date_match",
     "crossref_online_date": "2026-11-19",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "date_match",
       "dates": [
@@ -2562,7 +2562,7 @@
   "10.1007/s00784-026-07257-0": {
     "status": "pubmed_date_match",
     "crossref_online_date": "2026-11-19",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "date_match",
       "dates": [
@@ -2577,7 +2577,7 @@
   "10.1007/s00784-026-07274-z": {
     "status": "pubmed_date_match",
     "crossref_online_date": "2026-11-19",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "date_match",
       "dates": [
@@ -2592,7 +2592,7 @@
   "10.1007/s00784-026-07270-3": {
     "status": "pubmed_date_match",
     "crossref_online_date": "2026-11-19",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "date_match",
       "dates": [
@@ -2607,7 +2607,7 @@
   "10.1007/s00784-026-07279-8": {
     "status": "pubmed_date_match",
     "crossref_online_date": "2026-11-20",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "date_match",
       "dates": [
@@ -2622,7 +2622,7 @@
   "10.1007/s00784-026-07272-1": {
     "status": "pubmed_date_match",
     "crossref_online_date": "2026-11-20",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "date_match",
       "dates": [
@@ -2652,7 +2652,7 @@
   "10.1007/s00784-026-07284-x": {
     "status": "pubmed_date_match",
     "crossref_online_date": "2026-11-20",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "date_match",
       "dates": [
@@ -2667,7 +2667,7 @@
   "10.1007/s00784-026-07300-0": {
     "status": "pubmed_date_match",
     "crossref_online_date": "2026-11-21",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "date_match",
       "dates": [
@@ -2682,7 +2682,7 @@
   "10.1007/s00784-026-07286-9": {
     "status": "pubmed_date_match",
     "crossref_online_date": "2026-11-21",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "date_match",
       "dates": [
@@ -2697,7 +2697,7 @@
   "10.1007/s00784-026-07296-7": {
     "status": "pubmed_date_match",
     "crossref_online_date": "2026-11-21",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "date_match",
       "dates": [
@@ -2727,7 +2727,7 @@
   "10.1007/s00784-026-07297-6": {
     "status": "pubmed_date_match",
     "crossref_online_date": "2026-11-23",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "date_match",
       "dates": [
@@ -2742,7 +2742,7 @@
   "10.1007/s00784-026-07299-4": {
     "status": "pubmed_date_match",
     "crossref_online_date": "2026-11-23",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "date_match",
       "dates": [
@@ -2757,7 +2757,7 @@
   "10.1007/s00784-026-07295-8": {
     "status": "pubmed_date_match",
     "crossref_online_date": "2026-11-23",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "date_match",
       "dates": [
@@ -2772,7 +2772,7 @@
   "10.1007/s00784-026-07256-1": {
     "status": "pubmed_date_match",
     "crossref_online_date": "2026-11-24",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "date_match",
       "dates": [
@@ -2787,7 +2787,7 @@
   "10.1007/s00784-026-07262-3": {
     "status": "pubmed_date_match",
     "crossref_online_date": "2026-11-24",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "date_match",
       "dates": [
@@ -2802,7 +2802,7 @@
   "10.1007/s00784-026-07292-x": {
     "status": "pubmed_date_match",
     "crossref_online_date": "2026-11-24",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "date_match",
       "dates": [
@@ -2817,7 +2817,7 @@
   "10.1007/s00784-026-07280-1": {
     "status": "pubmed_date_match",
     "crossref_online_date": "2026-11-24",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "date_match",
       "dates": [
@@ -2847,7 +2847,7 @@
   "10.1007/s00784-026-07301-z": {
     "status": "pubmed_date_match",
     "crossref_online_date": "2026-11-25",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "date_match",
       "dates": [
@@ -2862,7 +2862,7 @@
   "10.1007/s00784-026-07306-8": {
     "status": "pubmed_date_match",
     "crossref_online_date": "2026-11-26",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "date_match",
       "dates": [
@@ -2877,7 +2877,7 @@
   "10.1007/s00784-026-07307-7": {
     "status": "pubmed_date_match",
     "crossref_online_date": "2026-11-26",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "date_match",
       "dates": [
@@ -2892,7 +2892,7 @@
   "10.1007/s00784-026-07309-5": {
     "status": "pubmed_date_match",
     "crossref_online_date": "2026-11-26",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "date_match",
       "dates": [
@@ -2907,7 +2907,7 @@
   "10.1007/s00784-026-07304-w": {
     "status": "pubmed_date_match",
     "crossref_online_date": "2026-11-26",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "date_match",
       "dates": [
@@ -2922,7 +2922,7 @@
   "10.1007/s00784-026-07311-x": {
     "status": "pubmed_date_match",
     "crossref_online_date": "2026-11-27",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "date_match",
       "dates": [
@@ -2937,7 +2937,7 @@
   "10.1007/s00784-026-07302-y": {
     "status": "pubmed_date_match",
     "crossref_online_date": "2026-11-27",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "date_match",
       "dates": [
@@ -2952,7 +2952,7 @@
   "10.1007/s00784-026-07308-6": {
     "status": "pubmed_date_match",
     "crossref_online_date": "2026-11-27",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "date_match",
       "dates": [
@@ -2967,7 +2967,7 @@
   "10.1007/s00784-026-07310-y": {
     "status": "pubmed_date_match",
     "crossref_online_date": "2026-11-28",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "date_match",
       "dates": [
@@ -2982,7 +2982,7 @@
   "10.1007/s00784-026-07313-9": {
     "status": "pubmed_date_match",
     "crossref_online_date": "2026-11-28",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "date_match",
       "dates": [
@@ -2997,7 +2997,7 @@
   "10.1007/s00784-026-07294-9": {
     "status": "pubmed_date_match",
     "crossref_online_date": "2026-11-30",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "date_match",
       "dates": [
@@ -3983,7 +3983,7 @@
   "10.1007/s10856-026-07132-0": {
     "status": "pubmed_date_match",
     "crossref_online_date": "2026-11-03",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "date_match",
       "dates": [
@@ -3998,7 +3998,7 @@
   "10.1007/s10856-026-07121-3": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-04",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -4006,7 +4006,7 @@
   "10.1007/s10856-026-07125-z": {
     "status": "pubmed_date_match",
     "crossref_online_date": "2026-11-05",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "date_match",
       "dates": [
@@ -4021,7 +4021,7 @@
   "10.1007/s10856-026-07124-0": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-05",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -4029,7 +4029,7 @@
   "10.1007/s10856-026-07126-y": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-06",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -4037,7 +4037,7 @@
   "10.1007/s10856-026-07123-1": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-06",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -4045,7 +4045,7 @@
   "10.1007/s10856-026-07142-y": {
     "status": "pubmed_date_match",
     "crossref_online_date": "2026-11-13",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "date_match",
       "dates": [
@@ -4060,7 +4060,7 @@
   "10.1007/s10856-026-07128-w": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-14",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -4068,7 +4068,7 @@
   "10.1007/s10856-026-07136-w": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-14",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -4076,7 +4076,7 @@
   "10.1007/s10856-026-07134-y": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-14",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -4084,7 +4084,7 @@
   "10.1007/s10856-026-07140-0": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-14",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -4100,7 +4100,7 @@
   "10.1007/s10856-026-07127-x": {
     "status": "pubmed_date_match",
     "crossref_online_date": "2026-11-17",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "date_match",
       "dates": [
@@ -4115,7 +4115,7 @@
   "10.1007/s10856-026-07157-5": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-23",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -4123,7 +4123,7 @@
   "10.1007/s10856-026-07131-1": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-23",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -4154,7 +4154,7 @@
   "10.1007/s10856-026-07120-4": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-27",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -4162,7 +4162,7 @@
   "10.1007/s10856-026-07145-9": {
     "status": "unavailable",
     "crossref_online_date": "2026-11-28",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "not_indexed"
     }
@@ -4170,7 +4170,7 @@
   "10.1007/s10856-026-07137-9": {
     "status": "pubmed_date_match",
     "crossref_online_date": "2026-11-30",
-    "reason": "HTTP Error 502: Bad Gateway",
+    "reason": "HTTP Error 503: Backend is unhealthy",
     "pubmed": {
       "status": "date_match",
       "dates": [

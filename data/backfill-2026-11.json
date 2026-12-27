@@ -17,7 +17,7 @@
     "European Journal of Oral Sciences": 14,
     "The Journal of Esthetic and Restorative Dentistry": 9,
     "International Endodontic Journal": 14,
-    "Journal of Endodontics": 55,
+    "Journal of Endodontics": 54,
     "Dental Traumatology": 15,
     "International Journal of Paediatric Dentistry": 4,
     "BMC Oral Health": 207,
@@ -34,6 +34,6 @@
     "International Journal of Prosthodontics",
     "Quintessence International"
   ],
-  "distinct_doi_in_register": 95888,
+  "distinct_doi_in_register": 98082,
   "warning": "Published date alone is NOT confirmed online-first; publication dates can be updated."
 }

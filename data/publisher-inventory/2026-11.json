@@ -5,7 +5,7 @@
   "journals": {
     "Clinical Oral Investigations": {
       "status": "fetch_error",
-      "error": "HTTP Error 502: Bad Gateway",
+      "error": "HTTP Error 503: Backend is unhealthy",
       "pages": [],
       "candidate_dois": [],
       "online_first_month_verified": false,
@@ -13,7 +13,7 @@
     },
     "Journal of Materials Science: Materials in Medicine": {
       "status": "fetch_error",
-      "error": "HTTP Error 502: Bad Gateway",
+      "error": "HTTP Error 503: Backend is unhealthy",
       "pages": [],
       "candidate_dois": [],
       "online_first_month_verified": false,
@@ -21,7 +21,7 @@
     },
     "BMC Oral Health": {
       "status": "fetch_error",
-      "error": "HTTP Error 502: Bad Gateway",
+      "error": "HTTP Error 503: Backend is unhealthy",
       "pages": [],
       "candidate_dois": [],
       "online_first_month_verified": false,
@@ -81,6 +81,18 @@
       "pages": [
         {
           "url": "https://onlinelibrary.wiley.com/toc/1365263X/0/0"
+        }
+      ],
+      "candidate_dois": [],
+      "online_first_month_verified": false,
+      "warning": "Current Early View only; older articles may have moved into issues. DOI candidates are not month-filtered."
+    },
+    "Journal of Clinical Periodontology": {
+      "status": "fetch_error",
+      "error": "HTTP Error 403: Forbidden",
+      "pages": [
+        {
+          "url": "https://onlinelibrary.wiley.com/toc/1600051x/0/0"
         }
       ],
       "candidate_dois": [],

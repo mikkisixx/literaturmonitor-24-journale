@@ -343,7 +343,7 @@
       },
       "publisher_listing": {
         "status": "fetch_error",
-        "error": "HTTP Error 502: Bad Gateway",
+        "error": "HTTP Error 503: Backend is unhealthy",
         "pages": [],
         "candidate_dois": [],
         "online_first_month_verified": false,
@@ -511,7 +511,7 @@
       "publisher_conflicting_verified_date_dois": [],
       "publisher_report_comparison_available": true,
       "publisher_coverage_reason": "No independent publisher listing attempted for this journal",
-      "crossref_publication_candidates": 55,
+      "crossref_publication_candidates": 54,
       "crossref_publication_query": {
         "status": "queried",
         "error": null
@@ -648,7 +648,7 @@
       },
       "publisher_listing": {
         "status": "fetch_error",
-        "error": "HTTP Error 502: Bad Gateway",
+        "error": "HTTP Error 503: Backend is unhealthy",
         "pages": [],
         "candidate_dois": [],
         "online_first_month_verified": false,
@@ -723,7 +723,7 @@
       },
       "publisher_listing": {
         "status": "fetch_error",
-        "error": "HTTP Error 502: Bad Gateway",
+        "error": "HTTP Error 503: Backend is unhealthy",
         "pages": [],
         "candidate_dois": [],
         "online_first_month_verified": false,
