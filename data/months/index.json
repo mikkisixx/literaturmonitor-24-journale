@@ -2,7 +2,7 @@
   "months": [
     {
       "month": "2026-01",
-      "count": 204
+      "count": 206
     },
     {
       "month": "2026-02",
@@ -10,15 +10,15 @@
     },
     {
       "month": "2026-03",
-      "count": 217
+      "count": 220
     },
     {
       "month": "2026-04",
-      "count": 216
+      "count": 218
     },
     {
       "month": "2026-05",
-      "count": 220
+      "count": 223
     },
     {
       "month": "2026-06",
@@ -46,7 +46,7 @@
     },
     {
       "month": "2026-12",
-      "count": 447
+      "count": 451
     }
   ],
   "warning": "Ungeprüfte Crossref-Kandidaten werden getrennt angezeigt. Der Filtertreffer allein bestätigt kein Online-First-Datum."
